@@ -1,0 +1,129 @@
+{#
+/**
+ * @file
+ * Переопределение шаблона для вывода одной страницы.
+ *
+ * Теги doctype, html, head и body находятся не в этом шаблоне, а в шаблоне
+ * html.html.twig в этой же директории.
+ *
+ * Доступные переменные:
+ *
+ * Общие служебные переменные:
+ * - base_path: базовый URL-путь установки Drupal. Обычно «/», если только
+ *   Drupal не установлен в подкаталоге.
+ * - is_front: флаг, показывающий, является ли текущая страница главной.
+ * - logged_in: флаг, показывающий, что пользователь зарегистрирован и вошёл.
+ * - is_admin: флаг, показывающий, что у пользователя есть доступ
+ *   к административным страницам.
+ *
+ * Идентификация сайта:
+ * - front_page: URL главной страницы. Используйте её вместо base_path
+ *   для ссылок на главную. Включает домен или префикс языка.
+ *
+ * Содержимое страницы (в порядке появления в стандартном page.html.twig):
+ * - node: полностью загруженная нода, если со страницей связана
+ *   автоматически загруженная нода и ID ноды — второй аргумент пути
+ *   (например, node/12345 и node/12345/revisions, но не comment/reply/12345).
+ *
+ * Регионы:
+ * - page.header: содержимое региона шапки.
+ * - page.primary_menu: содержимое региона основного меню.
+ * - page.secondary_menu: содержимое региона дополнительного меню.
+ * - page.highlighted: содержимое выделенного региона.
+ * - page.help: динамическая справка, в основном для админ-страниц.
+ * - page.content: основное содержимое текущей страницы.
+ * - page.sidebar_first: содержимое первой боковой панели.
+ * - page.sidebar_second: содержимое второй боковой панели.
+ * - page.footer: содержимое региона подвала.
+ * - page.breadcrumb: содержимое региона хлебных крошек.
+ *
+ * @see \Drupal\Core\Theme\ThemePreprocess::preprocessPage()
+ * @see html.html.twig
+ */
+#}
+{{ page.system_top }}
+<div class="topbar">
+  <div class="container">
+    <div class="topbar__wrap">
+      <div class="topbar__item">
+        <svg class="topbar__icon" aria-hidden="true" width="15" height="15">
+          <use href="{{ base_path ~ directory }}/images/icons/sprite.svg#location"></use>
+        </svg>
+        {{ mri_settings.topbar_addr.value | check_markup(mri_settings.topbar_addr.format) }}
+      </div>
+
+      <div class="topbar__item topbar__item--hours">
+        <svg class="topbar__icon" aria-hidden="true" width="15" height="15">
+          <use href="{{ base_path ~ directory }}/images/icons/sprite.svg#clock"></use>
+        </svg>
+        Ежедневно 9:00-22:00
+      </div>
+
+      <a href="{{ mri_settings.max_chat }}" class="topbar__messenger">
+        <svg class="topbar__icon" aria-hidden="true" width="15" height="15">
+          <use href="{{ base_path ~ directory }}/images/icons/sprite.svg#chat"></use>
+        </svg>
+        Написать в MAX
+      </a>
+    </div>
+  </div>
+</div>
+
+<header class="header">
+  <div class="container">
+    <div class="header__inner">
+      <a class="logo header__logo" href="/" title="Центр КТ и МРТ {{ mri_settings.site_name }} — на главную">
+        <svg class="logo__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214.48 188.5" width="40" height="35.5" aria-hidden="true" focusable="false">
+          <g class="logo__mark" fill="currentColor">
+            <path d="M53.26 73.5 A54.5 54.5 0 0 1 161.22 73.5 L146.02 73.5 A39.5 39.5 0 0 0 68.46 73.5 Z"/>
+            <path d="M26.59 73.5 A81 81 0 0 1 187.89 73.5 L172.81 73.5 A66 66 0 0 0 41.67 73.5 Z"/>
+          </g>
+          <g class="logo__mark-accent" fill="currentColor">
+            <path d="M214.48 88.5 A107.5 107.5 0 0 1 0 88.5 L15.04 88.5 A92.5 92.5 0 0 0 199.44 88.5 Z"/>
+            <path d="M85.24 81 A22 22 0 1 0 129.24 81 A22 22 0 1 0 85.24 81 Z"/>
+          </g>
+        </svg>
+        <span class="logo__name">КТ МРТ</span>
+        <span class="logo__caption">
+          <span class="logo__caption-title">{{ mri_settings.site_name }}</span>
+          <span class="logo__caption-text">сеть диагностических центров ДоброСкан</span>
+        </span>
+      </a>
+      {% if page.nav_main %}
+        {{ page.nav_main }}
+      {% endif %}
+      <div class="header__cta">
+        <a class="header__phone" href="tel:{{ mri_settings.tel }}"
+           title="Позвонить нам"><span class="header__phone-label">Запись на МРТ и КТ</span>{{ mri_settings.phone }}</a>
+        <button data-dialog-url="/form/appointment" title="Онлайн-запись на МРТ и КТ"
+                type="button" class="btn btn--cta header__action">Записаться</button>
+      </div>
+      <a class="header__btn header__btn--call" href="tel:{{ mri_settings.tel }}"
+         title="Позвонить нам"
+         aria-label="Позвонить нам"><svg class="header__icon"
+                                                                        aria-hidden="true" width="20" height="20">
+          <use href="{{ base_path ~ directory }}/images/icons/sprite.svg#phone"></use>
+        </svg></a>
+      <button class="header__btn header__btn--burger" type="button" title="Открыть меню" aria-label="Открыть меню"
+              aria-expanded="false" aria-controls="mnav"><svg class="header__icon"
+                                                              aria-hidden="true" width="20" height="20">
+          <use href="{{ base_path ~ directory }}/images/icons/sprite.svg#burger"></use>
+        </svg></button>
+    </div>
+  </div>
+</header>
+
+{{ page.breadcrumb }}
+
+{{ page.highlighted }}
+
+{% if page.help %}
+  <div class="help">
+    {{ page.help }}
+  </div>
+{% endif %}
+
+<main role="main">
+  <div class="visually-hidden"><span id="main-content" tabindex="-1"></span></div>
+  {{ page.content }}
+</main>

@@ -1,0 +1,19 @@
+<?php
+
+/**
+ * @file
+ * Hooks implementation for the Max Webform Handler module.
+ */
+
+/**
+ * Implements hook_theme().
+ */
+function max_webform_handler_theme() {
+  $info = [
+    'webform_handler_max_bot_post_summary' => [
+      'variables' => ['settings' => NULL, 'handler' => NULL],
+    ],
+  ];
+
+  return $info;
+}

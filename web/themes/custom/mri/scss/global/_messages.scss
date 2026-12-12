@@ -1,0 +1,146 @@
+.messages {
+  position: relative;
+  overflow: hidden;
+  padding: 1rem 1.25rem;
+  margin-bottom: $spacer;
+  border-radius: $border-radius;
+  font-size: .9375rem;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    inset-inline-start: 0;
+    height: 100%;
+    width: 4px;
+    background: transparent;
+  }
+
+  // Скрытый h2 ядра не должен добавлять высоты.
+  .visually-hidden { margin: 0; }
+
+  &-layout {
+    margin-block: $spacer * 1.5 $spacer;
+  }
+
+  &--dismissing {
+    opacity: 0;
+    transform: translateY(-4px);
+    transition: opacity .3s ease, transform .3s ease;
+    pointer-events: none;
+  }
+
+  .button--dismiss {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-end: 0;
+    z-index: 1;
+    width: 1.8125rem;
+    height: 1.8125rem;
+    margin: $spacer * 0.5;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: $border-radius-sm;
+    background-color: transparent;
+    color: transparent;
+    transition: border-color .15s ease-in-out;
+
+    &:focus {
+      outline: 2px solid var(--bs-secondary);
+      outline-offset: 1;
+    }
+
+    &:hover:not(:focus) {
+      color: transparent;
+      border-color: rgba(var(--bs-dark-rgb), 0.75);
+    }
+
+    .icon-close {
+      position: absolute;
+      inset: 0;
+      background-color: var(--bs-dark);
+      -webkit-mask-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414z'/%3e%3c/svg%3e");
+      mask-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414z'/%3e%3c/svg%3e");
+      -webkit-mask-size: 16px 16px;
+      mask-size: 16px 16px;
+      -webkit-mask-repeat: no-repeat;
+      mask-repeat: no-repeat;
+      -webkit-mask-position: center;
+      mask-position: center;
+      pointer-events: none;
+    }
+
+    @media (forced-colors: active) {
+      .icon-close {
+        background-color: ButtonText;
+      }
+    }
+  }
+}
+
+// Светлая тема — как было: плотный текст shade-color, пастельная подложка.
+.messages--error {
+  color: $form-invalid-color;
+  background-color: rgba($form-invalid-color, .075);
+
+  &::before {
+    background: $form-invalid-border-color;
+  }
+}
+
+.messages--warning {
+  color: shade-color($warning, 60%);
+  background-color: rgba($warning, .12);
+
+  &::before {
+    background: rgba($warning, .4);
+  }
+}
+
+.messages--status {
+  color: shade-color($success, 60%);
+  background-color: rgba($success, .12);
+
+  &::before {
+    background: rgba($success, .4);
+  }
+}
+
+.messages--info {
+  color: shade-color($primary, 60%);
+  background-color: rgba($primary, .12);
+
+  &::before {
+    background: rgba($primary, .4);
+  }
+}
+
+// Тёмная тема — на subtle-токенах BS 5.3: тёмная подложка, светлый текст.
+[data-bs-theme="dark"] {
+  .messages--error {
+    color: var(--bs-danger-emphasis);
+    background-color: var(--bs-danger-bg-subtle);
+
+    &::before {
+      background: var(--bs-danger-border-subtle);
+    }
+  }
+
+  .messages--warning {
+    color: var(--bs-warning-emphasis);
+    background-color: var(--bs-warning-bg-subtle);
+
+    &::before {
+      background: var(--bs-warning-border-subtle);
+    }
+  }
+
+  .messages--status {
+    color: var(--bs-success-emphasis);
+    background-color: var(--bs-success-bg-subtle);
+
+    &::before {
+      background: var(--bs-success-border-subtle);
+    }
+  }
+}

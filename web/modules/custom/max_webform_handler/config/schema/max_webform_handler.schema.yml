@@ -1,0 +1,16 @@
+max_webform_handler.handler.max_bot_post:
+  type: mapping
+  label: 'Max bot post'
+  mapping:
+    bot_token:
+      label: 'Bot token'
+      type: string
+    chat_id:
+      label: 'Chat ID'
+      type: string
+    excluded_data:
+      type: sequence
+      label: 'Excluded data'
+      sequence:
+        type: string
+        label: 'Data name'

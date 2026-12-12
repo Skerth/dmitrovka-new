@@ -1,0 +1,21 @@
+{#
+/**
+ * @file
+ * Default theme implementation for a summary of a webform debug handler.
+ *
+ * Available variables:
+ * - settings: The current configuration for this debug handler.
+ * - handler: The debug handler.
+ *
+ * @ingroup themeable
+ */
+#}
+
+
+<b>{{ 'Bot token'|t }}:</b>
+{% if settings.bot_token %}
+  {{ settings.bot_token|slice(0, 6) }}*******<br />
+{% else %}
+  —<br />
+{% endif %}
+<b>{{ 'Chat ID'|t }}:</b> {{ settings.chat_id }}

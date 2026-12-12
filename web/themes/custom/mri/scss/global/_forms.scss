@@ -1,0 +1,127 @@
+// Мост друпал-разметки к компоненту форм Bootstrap (импортируется в styles.scss).
+// Внешний вид инпутов правится в custom-variables через $input-*/$form-*.
+
+// ---------- Маппинг друпал-хуков на BS-компоненты ----------
+
+// Префиксы input./textarea обязательны: у BS .form-text — класс подсказки,
+// голый селектор задел бы описания полей.
+input.form-text,
+input.form-tel,
+input.form-email,
+input.form-number,
+input.form-date,
+textarea.form-textarea {
+  @extend .form-control;
+}
+
+textarea.form-textarea {
+  resize: vertical;
+}
+
+input.form-checkbox,
+input.form-radio {
+  @extend .form-check-input;
+}
+
+// BS уточняет радиус через [type="radio"], друпал-инпут имеет только базовый класс.
+input.form-radio {
+  border-radius: $form-check-radio-border-radius;
+}
+
+// Селект маппинга не требует: Drupal сам вешает .form-select.
+
+.form-item__description {
+  @extend .form-text;
+}
+
+// ---------- Друпал-обёртки ----------
+
+.form-item {
+  margin-bottom: $spacer;
+}
+
+.form-item > label {
+  @extend .form-label;
+}
+
+// Ядро рисует маркер required фоновым SVG (красным) — подменяем текстовой
+// звёздочкой фирменного цвета.
+.form-required {
+  &::after {
+    content: "*";
+    background: none;
+    color: var(--bs-red);
+    font-weight: 700;
+    margin: 0 .15em;
+  }
+}
+
+// ---------- Валидация ----------
+// Серверная: Drupal вешает form-item--error на обёртку.
+// Клиентская (jQuery Validate): обёртку не трогает, класс .error и
+// aria-invalid получает сам инпут — ловим по атрибутам.
+input.error,
+input[aria-invalid="true"],
+select.error,
+.form-item--error .form-control,
+.form-item--error .form-select {
+  border-color: $form-invalid-border-color;
+}
+
+// Инлайновое сообщение jQuery Validate — <label class="error"> рядом с полем.
+// НЕ extend .invalid-feedback: у того display: none, показ управляется
+// не классом, а соседством.
+label.error {
+  display: block;
+  color: $form-invalid-color;
+  font-size: $form-feedback-font-size;
+  margin-top: $form-feedback-margin-top;
+}
+
+// Сообщение серверной валидации.
+.form-item--error-message {
+  color: $form-invalid-color;
+  font-size: $form-feedback-font-size;
+  margin-top: $form-feedback-margin-top;
+}
+
+.form-actions {
+  margin: 0;
+}
+
+// ---------- Согласие на обработку данных ----------
+// Webform-чекбокс без лейбла: гасим float и отрицательный отступ,
+// унаследованные от .form-check-input, раскладку держит flex.
+
+.form-item-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: .5rem;
+  margin-bottom: $spacer * 1.25;
+
+  input.form-checkbox {
+    float: none;
+    margin: .15rem 0 0; // центр по первой строке текста
+    flex: 0 0 auto;
+    width: 22px;
+    height: 22px;
+    accent-color: var(--bs-primary);
+  }
+
+  // Полноцветный текст со ссылками, а не серая подсказка .form-text.
+  .webform-element-description {
+    margin-bottom: 0;
+    color: var(--bs-body-color);
+    font-size: .9375rem;
+    line-height: 1.5;
+
+    a {
+      color: var(--bs-link-color);
+      text-decoration: underline;
+
+      &:hover {
+        color: var(--bs-link-hover-color);
+      }
+    }
+  }
+}

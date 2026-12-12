@@ -1,0 +1,30 @@
+// Миксин принимает цвета спиннера, чтобы каждый компонент
+// мог переопределить их под свою тему кнопки
+@mixin throbber-state($track: rgba(#fff, 0.35), $bar: #fff) {
+  position: relative;
+
+  &[aria-disabled='true'] {
+    cursor: progress;
+  }
+
+  &.is-loading {
+    color: transparent;
+
+    > * {
+      visibility: hidden;
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      width: 1.25em;
+      height: 1.25em;
+      border: 2px solid $track;
+      border-top-color: $bar;
+      border-radius: 50%;
+      animation: btn-spin 0.75s linear infinite;
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{#
+/**
+ * @file
+ * Theme override of the system menu block.
+ */
+#}
+{%
+  set heading_id = attributes.id ~ '-menu'
+%}
+{%
+  set classes = [
+  'main-menu-nav',
+]
+%}
+<nav{{ attributes.addClass(classes).setAttribute('aria-labelledby', heading_id) }}>
+  {{ title_prefix }}
+  {% if label %}
+    <h2 class="visually-hidden" id="{{ heading_id }}">{{ label }}</h2>
+  {% endif %}
+  {{ content }}
+  {{ title_suffix }}
+</nav>

@@ -1,0 +1,6 @@
+name: Token Embed Views
+type: module
+description: Embed views using tokens.
+core_version_requirement: ^10 || ^11
+version: '1.1'
+package: token

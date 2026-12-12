@@ -1,0 +1,46 @@
+services:
+  breads.services_breadcrumb:
+    class: Drupal\breads\ServicesBreadcrumbBuilder
+    arguments: []
+    tags:
+      - { name: breadcrumb_builder, priority: 10 }
+  breads.articles_breadcrumb:
+    class: Drupal\breads\ArticlesBreadcrumbBuilder
+    arguments: []
+    tags:
+      - { name: breadcrumb_builder, priority: 10 }
+  breads.doctors_breadcrumb:
+    class: Drupal\breads\DoctorsBreadcrumbBuilder
+    arguments: []
+    tags:
+      - { name: breadcrumb_builder, priority: 10 }
+  breads.pages_breadcrumb:
+    class: Drupal\breads\PagesBreadcrumbBuilder
+    arguments: []
+    tags:
+      - { name: breadcrumb_builder, priority: 10 }
+  breads.promo_pages_breadcrumb:
+    class: Drupal\breads\PromoPagesBreadcrumbBuilder
+    arguments: []
+    tags:
+      - { name: breadcrumb_builder, priority: 10 }
+  breads.composite_page_breadcrumb:
+    class: Drupal\breads\CompositePageBreadcrumbBuilder
+    arguments: []
+    tags:
+      - { name: breadcrumb_builder, priority: 10 }
+  breads.services_term_breadcrumb:
+    class: Drupal\breads\ServicesTermBreadcrumbBuilder
+    arguments: []
+    tags:
+      - { name: breadcrumb_builder, priority: 10002 }
+  breads.services_kt_term_breadcrumb:
+    class: Drupal\breads\ServicesKtTermBreadcrumbBuilder
+    arguments: []
+    tags:
+      - { name: breadcrumb_builder, priority: 10002 }
+  breads.tags_term_breadcrumb:
+    class: Drupal\breads\TagsTermBreadcrumbBuilder
+    arguments: []
+    tags:
+      - { name: breadcrumb_builder, priority: 10002 }

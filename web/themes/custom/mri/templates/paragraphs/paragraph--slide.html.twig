@@ -1,0 +1,18 @@
+{% set p_class = paragraph.field_class.value|default('')|trim %}
+
+{%
+set classes = [
+  'slide',
+  not paragraph.isPublished() ? 'paragraph--unpublished',
+  p_class ? p_class
+]
+%}
+
+{% set file_uri = paragraph.field_slide_bg.entity.field_media_image.entity.fileuri %}
+{% if file_uri %}
+  {% set attributes = attributes.setAttribute('style', '--slide-bg: url(' ~ file_url(file_uri) ~ ')') %}
+{% endif %}
+
+<div{{ attributes.addClass(classes) }}>
+  {{ content.field_slide_text }}
+</div>

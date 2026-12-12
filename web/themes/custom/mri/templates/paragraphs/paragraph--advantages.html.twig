@@ -1,0 +1,33 @@
+{%
+  set classes = [
+  'sadv',
+  not paragraph.isPublished() ? 'paragraph--unpublished'
+]
+%}
+
+<div{{ attributes.addClass(classes) }}>
+  <a class="sadv-item" href="/dms" title="Диагностика в рамках ДМС">
+    <svg class="sadv-icon" aria-hidden="true" focusable="false">
+      <use href="/{{ base_path ~ directory }}/images/icons/sadv-sprite.svg#wallet"></use>
+    </svg>
+    Работаем по полису ДМС
+  </a>
+  <a class="sadv-item" href="/akcii" title="Скидки и акции">
+    <svg class="sadv-icon" aria-hidden="true" focusable="false">
+      <use href="/{{ base_path ~ directory }}/images/icons/sadv-sprite.svg#sale"></use>
+    </svg>
+    Социальная скидка&nbsp;5%
+  </a>
+  <a class="sadv-item" href="/o-centre/faq" title="Частые вопросы">
+    <svg class="sadv-icon" aria-hidden="true" focusable="false">
+      <use href="/{{ base_path ~ directory }}/images/icons/sadv-sprite.svg#doc"></use>
+    </svg>
+    Результат в день визита
+  </a>
+  <a class="sadv-item" href="/kontakty" title="Контактная информация">
+    <svg class="sadv-icon" aria-hidden="true" focusable="false">
+      <use href="/{{ base_path ~ directory }}/images/icons/sadv-sprite.svg#clock"></use>
+    </svg>
+    Ежедневно с&nbsp;9:00&nbsp;до&nbsp;21:00
+  </a>
+</div>

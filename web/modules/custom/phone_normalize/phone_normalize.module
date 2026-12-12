@@ -1,0 +1,25 @@
+<?php
+
+use Drupal\webform\WebformSubmissionInterface;
+use libphonenumber\NumberParseException;
+use libphonenumber\PhoneNumberFormat;
+use libphonenumber\PhoneNumberUtil;
+
+/**
+ * Implements hook_ENTITY_TYPE_presave() for webform_submission.
+ */
+function phone_normalize_webform_submission_presave(WebformSubmissionInterface $submission) {
+  $phone = $submission->getElementData('phone');
+  if (!$phone || !is_string($phone)) {
+    return;
+  }
+
+  try {
+    $util = PhoneNumberUtil::getInstance();
+    $number = $util->parse($phone, 'RU');
+    $submission->setElementData('phone', $util->format($number, PhoneNumberFormat::INTERNATIONAL));
+  }
+  catch (NumberParseException $e) {
+    \Drupal::logger('phone_normalize')->error('Parse failed: @msg', ['@msg' => $e->getMessage()]);
+  }
+}

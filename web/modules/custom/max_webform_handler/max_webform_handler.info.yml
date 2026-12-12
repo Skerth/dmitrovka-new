@@ -1,0 +1,8 @@
+name: Max Webform Handler
+description: Sends webform submission to MAX messager via webhook
+package: Webform
+core_version_requirement: ^10 || ^11
+version: '1.1'
+type: module
+dependencies:
+  - webform:webform

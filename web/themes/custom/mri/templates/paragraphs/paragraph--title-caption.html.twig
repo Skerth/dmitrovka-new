@@ -1,0 +1,23 @@
+{% set p_title = paragraph.field_title.value|default('')|trim %}
+{% set p_tag = paragraph.field_tag.value|trim %}
+{% set p_caption = paragraph.field_caption.processed|default('') %}
+{% set p_class = paragraph.field_class.value|default('')|trim %}
+
+{%
+  set classes = [
+  'paragraph--type--' ~ paragraph.bundle|clean_class,
+  not paragraph.isPublished() ? 'paragraph--unpublished',
+  p_class ? p_class
+]
+%}
+
+<div{{ attributes.addClass(classes) }}>
+  {% block content %}
+  <{{ p_tag }} class="title">{{ p_title }}</{{ p_tag }}>
+  {% if p_caption %}
+    <div class="caption">
+      {{ p_caption }}
+    </div>
+  {% endif %}
+  {% endblock %}
+</div>

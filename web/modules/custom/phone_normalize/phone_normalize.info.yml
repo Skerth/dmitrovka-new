@@ -1,0 +1,7 @@
+name: Phone normalize
+description: Приводит номера телефонов в сабмишенах вебформ к единому формату E164 (+7XXXXXXXXXX) с помощью libphonenumber.
+type: module
+core_version_requirement: ^11
+dependencies:
+  - webform
+  - telephone_validation

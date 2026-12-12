@@ -1,0 +1,123 @@
+/**
+ * @file
+ * Presentational styles for Drupal dialogs.
+ */
+.ui-widget-overlay {
+  background: rgba(10,26,40,.55);
+  backdrop-filter: blur(3px);
+}
+
+.ui-dialog {
+  position: absolute;
+  overflow: hidden;
+  z-index: 1260;
+  color: #000;
+  border-radius: 24px;
+  padding: 24px;
+  background: #fff;
+  box-shadow: 0 30px 80px rgba(8,22,36,.35);
+}
+
+@media all and (max-width: 992px) {
+  .ui-dialog {
+    width: 92% !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .ui-dialog {
+    padding: 32px;
+  }
+}
+
+.ui-dialog .ui-dialog-titlebar {
+  margin-bottom: 14px;
+  border-radius: 0;
+  font-weight: bold;
+}
+.ui-dialog .ui-dialog-title {
+  width: 90%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  color: #296a98;
+}
+@media all and (max-width: 768px) {
+  .ui-dialog .ui-dialog-title {
+    white-space: inherit;
+    overflow: auto;
+  }
+}
+.ui-dialog .ui-dialog-titlebar-close {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  width: 42px;
+  height: 42px;
+  margin: 0;
+  border-radius: 50%;
+  border: 0;
+  background: #e9ecef;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  opacity: 1;
+}
+.ui-dialog .ui-dialog-titlebar-close .ui-icon {
+  position: absolute;
+  margin-top: -8px;
+  margin-left: -8px;
+  width: 15px;
+  height: 15px;
+  background: linear-gradient(45deg,transparent calc(50% - 1px),#212529 calc(50% - 1px),#212529 calc(50% + 1px),transparent calc(50% + 1px)),linear-gradient(-45deg,transparent calc(50% - 1px),#212529 calc(50% - 1px),#212529 calc(50% + 1px),transparent calc(50% + 1px)) !important;
+}
+.ui-dialog .ui-dialog-content {
+  position: relative;
+  border: 0;
+  margin: 0 -0.5em;
+  padding: 0 0.5em;
+  overflow: auto;
+}
+.ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset {
+  padding: 0;
+}
+.ui-dialog .ui-dialog-buttonpane button {
+  margin: 0;
+}
+.ui-dialog .ui-dialog-buttonpane .ui-button-text-only .ui-button-text {
+  padding: 0;
+}
+
+/* Form action buttons are moved in dialogs. Remove empty space. */
+.ui-dialog .ui-dialog-content .form-actions {
+  margin: 0;
+  padding: 0;
+}
+.ui-dialog .ajax-progress-throbber {
+  position: fixed;
+  z-index: 1000;
+  top: 50%;
+  left: 50%;
+  width: 50px;
+  height: 50px;
+  padding: 4px;
+  opacity: 0.9;
+  border-radius: 25px;
+  transform: translate(-50%, -50%);
+  background-color: #232323;
+  background-image: url(../../images/icons/loading-small.gif);
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+.ui-dialog .ajax-progress-throbber .throbber,
+.ui-dialog .ajax-progress-throbber .message {
+  display: none;
+}
+
+.ui-dialog .quiz {
+  border: none;
+  padding: 0;
+}

@@ -1,0 +1,6 @@
+name: Twig Functions
+description: 'Additional twig functions'
+type: module
+core_version_requirement: ^10 || ^11
+version: '1.1'
+package: Custom

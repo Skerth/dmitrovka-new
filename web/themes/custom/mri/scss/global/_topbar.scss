@@ -1,0 +1,63 @@
+.topbar {
+  display: none;
+  background: var(--bs-dark);
+  color: var(--bs-light);
+  font-size: $font-size-sm;
+
+  @include media-breakpoint-up(sm) {
+    display: block;
+  }
+
+  &__wrap {
+    display: flex;
+    gap: $spacer * 2;
+    align-items: center;
+    min-height: 36px;
+  }
+
+  &__item,
+  &__messenger {
+    display: inline-flex;
+    gap: $icon-link-gap;
+    align-items: center;
+  }
+
+  &__item--hours {
+    display: none;
+
+    @include media-breakpoint-up(lg) {
+      display: inline-flex;
+    }
+  }
+
+  &__messenger,
+  &__text-link {
+    color: var(--bs-white);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--bs-yellow);
+    }
+  }
+
+  &__messenger {
+    display: none;
+    font-weight: 700;
+    margin-left: auto;
+
+    @include media-breakpoint-up(md) {
+      display: inline-flex;
+    }
+  }
+
+  &__text-link {
+    // подтягиваем ссылку к разделителю «·» — компенсируем половину gap в __item
+    margin-left: -$icon-link-gap * 0.5;
+  }
+
+  &__icon {
+    width: 15px;
+    height: 15px;
+    color: var(--bs-blue);
+  }
+}

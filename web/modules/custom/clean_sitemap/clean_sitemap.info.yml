@@ -1,0 +1,8 @@
+name: Clean Sitemap plugin
+type: module
+description: Clean sitemap type plugin
+core_version_requirement: ^10 || ^11
+version: '1.1'
+package: simple_sitemap
+dependencies:
+  - simple_sitemap

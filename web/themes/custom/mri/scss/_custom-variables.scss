@@ -1,0 +1,32 @@
+$blue: #00aeef;
+$primary: #0072A8;
+$secondary: #2d4359;
+$red: #e0464e;
+$black: #000000;
+
+$dark: #12273a;
+$light: #a9bed0;
+$light-100: #f6f9fb;
+$light-200: #e3f6fd;
+
+$font-family-sans-serif: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+$font-family-plex: 'IBM Plex Sans Variable', $font-family-sans-serif;
+
+$btn-transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out, transform .15s ease-in-out;
+$transition-border-color: border-color .2s ease-in-out;
+$transition-bg-color: background-color .2s ease-in-out;
+$transition-box-shadow: box-shadow .2s ease-in-out;
+$transition-color: color .2s ease-in-out;
+$transition-text-decoration-color: text-decoration-color .2s ease-in-out;
+$transition-box-shadow: box-shadow .2s ease-in-out;
+
+$body-color: $dark;
+
+$spacer: 1rem;
+
+$input-padding-y: .75rem;
+
+$form-label-margin-bottom: $spacer * .25;      // 6px вместо дефолтных .5rem
+$form-label-font-size:     .9375rem;           // 15px
+$form-label-font-weight:   700;  // 700
+$form-label-color:         var(--bs-dark);

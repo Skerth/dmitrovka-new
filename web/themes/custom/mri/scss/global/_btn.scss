@@ -1,0 +1,60 @@
+$cta-shadow: 0 10px 24px rgba(224, 70, 78, 0.30);
+$cta-shadow-hover: 0 14px 30px rgba(224, 70, 78, 0.36);
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 50px;
+  padding: 0 24px;
+  border-radius: 999px;
+  border: 1.5px solid transparent;
+  font-weight: 800;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: $btn-transition;
+
+  &:active {
+    transform: translateY(0);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--bs-red);
+    outline-offset: 3px;
+  }
+
+  &--sm {
+    min-height: 44px;
+    padding: 0 20px;
+    font-size: 15px;
+  }
+
+  &--cta {
+    background: var(--bs-red);
+    color: #fff;
+    box-shadow: $cta-shadow;
+
+    // Подъём — только для устройств с настоящим ховером
+    // и для тех, кто не просил меньше анимации
+    @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+      &:hover {
+        background: var(--bs-red-dark);
+        box-shadow: $cta-shadow-hover;
+        transform: translateY(-1px);
+      }
+
+      &.is-loading:hover {
+        background: var(--bs-red);
+        box-shadow: $cta-shadow;
+        transform: none;
+      }
+    }
+  }
+}
+
+[data-dialog-url^='/form/'] {
+  @include throbber-state;
+}

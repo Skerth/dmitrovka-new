@@ -1,0 +1,188 @@
+// ==========================================================================
+// cookie-banner.scss — баннер согласия (opt-in). Mobile-first:
+// база — мобильный экран, десктоп — через media-breakpoint-up.
+// Геометрию скрытого/открытого состояния ставит CSS, движение —
+// переход transform с длительностью из --eucc-popup-delay (ставит JS).
+// ==========================================================================
+
+$cookie-banner-zindex: $zindex-fixed + 10;
+$cookie-banner-bg: $dark;
+$cookie-banner-color: $light;
+$cookie-banner-shadow-up:   0 -.25rem  .5rem rgba($black, 0.15);
+$cookie-banner-shadow-down:  0  .25rem  .5rem rgba($black, 0.15);
+
+// --- Обёртка (создаётся JS) ------------------------------------------------
+
+.cookie-banner-wrap {
+  position: fixed;
+  left: 0;
+  right: 0;
+  z-index: $cookie-banner-zindex;
+  // Скрытое состояние — базовое: за краем экрана и недоступно.
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    transform var(--eucc-popup-delay, 200ms) ease-in-out,
+    visibility 0s linear var(--eucc-popup-delay, 200ms);
+
+  // Скрытая геометрия живёт здесь, JS её не трогает.
+  &--top {
+    top: 0;
+    transform: translateY(-100%);
+    box-shadow: $cookie-banner-shadow-down;
+  }
+
+  &--bottom {
+    bottom: 0;
+    transform: translateY(100%);
+    box-shadow: $cookie-banner-shadow-up;
+  }
+
+  &--open {
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+    transition-delay: 0s; // видимость включаем сразу, движение — через transform
+  }
+}
+
+// --- Баннер (из шаблона) и элементы -----------------------------------------
+
+.cookie-banner {
+  background-color: $cookie-banner-bg;
+  color: $cookie-banner-color;
+
+  &__content {
+    padding-block: $spacer * 0.75;
+  }
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: $spacer * 2;
+  }
+
+  &__message {
+    margin: 0;
+    font-weight: 500;
+  }
+
+  &__buttons {
+    display: flex;
+    flex-direction: column; // мобильный: кнопки на всю ширину в столбик
+    gap: $spacer * 1.5;
+  }
+
+  &__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__btn--agree,
+  &__btn--decline {
+    white-space: nowrap;
+  }
+
+  &__btn--agree {
+    min-height: 38px;
+    border: 0;
+    border-radius: 30px;
+    padding: 0 24px;
+    background: var(--bs-white);
+    color: var(--bs-dark);
+    font-weight: 700;
+    text-align: center;
+    transition: $transition-bg-color, $transition-box-shadow;
+    box-shadow: 0 10px 24px transparent;
+
+    &:hover,
+    &:focus {
+      background: var(--bs-yellow);
+      box-shadow: 0 10px 24px rgba($yellow, 0.15);
+      transform: translateY(-1px);
+    }
+  }
+
+  &__btn--decline {
+    border: 0;
+    padding: 0;
+    background: none;
+    color: var(--bs-white);
+    transition: $transition-color;
+
+    &:hover,
+    &:focus {
+      color: var(--bs-yellow);
+    }
+  }
+
+  // «Политика…» — инлайн-ссылка внутри сообщения, не выглядит кнопкой.
+  &__btn--more {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: $white;
+    font-size: inherit;
+    text-align: left;
+    text-decoration: $link-decoration;
+    text-decoration-color: rgba($white, 0.5);
+    transition: $transition-color, $transition-text-decoration-color;
+
+    &:hover,
+    &:focus {
+      color: $yellow;
+      text-decoration-color: currentcolor;
+    }
+  }
+
+  // Фокус только по клавиатуре — tabindex JS переключает по состоянию.
+  &__btn:focus-visible {
+    outline: $focus-ring-width solid $focus-ring-color;
+    outline-offset: $focus-ring-width;
+  }
+}
+
+// --- Десктоп (sm и шире) ----------------------------------------------------
+
+@include media-breakpoint-up(sm) {
+  .cookie-banner__buttons {
+    flex: 0 0 auto;
+    width: auto;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+    gap: $spacer * 2;
+  }
+}
+
+@include media-breakpoint-up(md) {
+  .cookie-banner__inner {
+    flex-direction: row;
+    align-items: center;
+    gap: $spacer;
+  }
+
+  .cookie-banner__buttons {
+    flex-wrap: nowrap;
+    flex-shrink: 1;
+    gap: $spacer;
+  }
+
+  .cookie-banner__btn--agree,
+  .cookie-banner__btn--decline {
+    width: auto;
+    white-space: nowrap;
+  }
+}
+
+// --- Доступность ------------------------------------------------------------
+
+// Кто просит меньше движения — тот его и не получает.
+@media (prefers-reduced-motion: reduce) {
+  .cookie-banner-wrap {
+    transition: none;
+  }
+}

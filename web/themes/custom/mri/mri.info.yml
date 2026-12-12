@@ -1,0 +1,51 @@
+name: MRI
+type: theme
+'base theme': false
+version: 1.0.0
+libraries:
+  - mri/global-styling
+  - mri/global-scripts
+#libraries-extend:
+#  core/drupal.dialog:
+#    - mri/dialog
+  #core/drupal.progress:
+  #  - mri/progress
+description: ''
+core_version_requirement: '^11.4'
+generator: 'starterkit_theme:11.4.14'
+
+regions:
+  system_top: System top
+  nav_main: Main navigation
+  breadcrumb: Breadcrumbs
+  highlighted: Highlighted
+  help: Help
+  pre_content: Pre-content
+  content: Content
+
+libraries-override:
+  core/drupal.dialog:
+    css:
+      component:
+        assets/vendor/jquery.ui/themes/base/dialog.css: false
+        assets/vendor/jquery.ui/themes/base/resizable.css: false
+
+  core/internal.jquery_ui:
+    css:
+      theme:
+        assets/vendor/jquery.ui/themes/base/theme.css: false
+
+  eu_cookie_compliance/eu_cookie_compliance: mri/cookie_banner
+
+  eu_cookie_compliance/eu_cookie_compliance_default:
+    css:
+      state:
+        css/eu_cookie_compliance.css: false
+  eu_cookie_compliance/eu_cookie_compliance_bare:
+    css:
+      state:
+        css/eu_cookie_compliance.bare.css: false
+  eu_cookie_compliance/eu_cookie_compliance_olivero:
+    css:
+      state:
+        css/eu_cookie_compliance_olivero.css: false

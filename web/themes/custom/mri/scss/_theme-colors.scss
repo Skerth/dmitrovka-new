@@ -1,0 +1,7 @@
+$custom-colors: (
+  "red-dark": shade-color($red, 10%),
+  "light-100": $light-100,
+  "light-200": $light-200,
+);
+
+$theme-colors: map-merge($theme-colors, $custom-colors);

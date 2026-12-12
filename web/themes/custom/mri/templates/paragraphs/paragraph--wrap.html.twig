@@ -1,0 +1,18 @@
+{% set p_tag = paragraph.field_tag.value|trim %}
+{% set p_class = paragraph.field_class.value|default('')|trim %}
+
+{%
+  set classes = [
+  'paragraph--type--' ~ paragraph.bundle|clean_class,
+  not paragraph.isPublished() ? 'paragraph--unpublished',
+  p_class ? p_class
+]
+%}
+
+{% block paragraph %}
+<{{ p_tag }}{{ attributes.addClass(classes) }}>
+  {% block content %}
+    {{ content|without('field_tag')|without('field_class') }}
+  {% endblock %}
+  </{{ p_tag }}>
+{% endblock paragraph %}

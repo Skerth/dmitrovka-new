@@ -1,0 +1,15 @@
+{% set p_class = paragraph.field_class.value|default('')|trim %}
+
+{%
+  set classes = [
+  not paragraph.isPublished() ? 'paragraph--unpublished',
+  p_class ? p_class,
+  'container'
+]
+%}
+
+<div{{ attributes.addClass(classes) }}>
+  {% block content %}
+    {{ content|without('field_class') }}
+  {% endblock %}
+</div>

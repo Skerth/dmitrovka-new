@@ -1,0 +1,40 @@
+{#
+ * @file
+ * Баннер согласия. БЭМ-блок: cookie-banner.
+ * Фиксированная верстка под метод opt-in без категорий и вкладок.
+ #}
+
+{% set classes = [
+  'cookie-banner',
+  'cookie-banner--info',
+  'cookie-banner--' ~ method|clean_class,
+] %}
+
+<div aria-labelledby="popup-text" {{ attributes.addClass(classes) }}>
+  <div class="cookie-banner__content container">
+    <div class="cookie-banner__inner">
+      <div id="popup-text" class="cookie-banner__message">
+        {{ message }}
+
+        {% if more_info_button %}
+          <button type="button"
+                  class="cookie-banner__btn cookie-banner__btn--more">
+            {{ more_info_button }}
+          </button>
+        {% endif %}
+      </div>
+
+      <div id="popup-buttons" class="cookie-banner__buttons">
+        <button type="button"
+                class="cookie-banner__btn cookie-banner__btn--decline">
+          {{ secondary_button_label }}
+        </button>
+
+        <button type="button"
+                class="cookie-banner__btn cookie-banner__btn--agree">
+          {{ agree_button }}
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
