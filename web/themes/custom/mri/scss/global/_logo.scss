@@ -1,65 +1,42 @@
 .logo {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  font-family: $font-family-plex;
+  gap: 12px;
   text-decoration: none;
-}
-
-.logo__icon {
+  color: var(--bs-dark);
   flex: none;
-  width: 40px;
-  height: 35.5px;
-}
+  font-family: $font-family-plex;
 
-.logo__mark {
-  color: var(--bs-primary);
-}
+  &__icon {
+    width: 45px;
+    height: 40px;
+    color: var(--bs-blue);
+    flex: none;
+  }
 
-.logo__mark-accent {
-  color: var(--bs-dark);
-  transition: $transition-color;
-}
+  &__text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.05;
+  }
 
-.logo__name {
-  font-size: 24px;
-  font-weight: 800;
-  letter-spacing: .025em;
-  color: var(--bs-dark);
-  white-space: nowrap;
-}
+  &__name {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -.02em;
+  }
 
-.logo__caption {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-  padding-left: 6px;
-  border-left: 1px solid var(--bs-gray-200);
-}
+  &__desc {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--bs-gray-600);
+  }
 
-.logo__caption-title {
-  font-size: .875rem;
-  font-weight: $font-weight-medium;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: var(--bs-dark);
-  transition: $transition-color;
-}
+  &__smile {
+    transition: $transition-color;
+  }
 
-.logo__caption-text {
-  white-space: nowrap;
-  font-size: .675rem;
-  font-weight: $font-weight-normal;
-  color: var(--bs-gray-600);
-}
-
-.logo {
-  &:hover,
-  &:focus-within {
-    .logo__mark-accent,
-    .logo__caption-title {
-      color: var(--bs-red);
-    }
-
+  &:hover &__smile {
+    color: $red;
   }
 }

@@ -73,21 +73,21 @@
   <div class="container">
     <div class="header__inner">
       <a class="logo header__logo" href="/" title="Центр КТ и МРТ {{ mri_settings.site_name }} — на главную">
-        <svg class="logo__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214.48 188.5" width="40" height="35.5" aria-hidden="true" focusable="false">
+        <svg class="logo__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214.48 188.5" width="45" height="40" aria-hidden="true" focusable="false">
           <g class="logo__mark" fill="currentColor">
             <path d="M53.26 73.5 A54.5 54.5 0 0 1 161.22 73.5 L146.02 73.5 A39.5 39.5 0 0 0 68.46 73.5 Z"/>
             <path d="M26.59 73.5 A81 81 0 0 1 187.89 73.5 L172.81 73.5 A66 66 0 0 0 41.67 73.5 Z"/>
           </g>
-          <g class="logo__mark-accent" fill="currentColor">
+          <g class="logo__mark-accent">
             <path d="M214.48 88.5 A107.5 107.5 0 0 1 0 88.5 L15.04 88.5 A92.5 92.5 0 0 0 199.44 88.5 Z"/>
             <path d="M85.24 81 A22 22 0 1 0 129.24 81 A22 22 0 1 0 85.24 81 Z"/>
           </g>
         </svg>
-        <span class="logo__name">КТ МРТ</span>
-        <span class="logo__caption">
-          <span class="logo__caption-title">{{ mri_settings.site_name }}</span>
-          <span class="logo__caption-text">сеть диагностических центров ДоброСкан</span>
-        </span>
+
+        <span class="logo__text">
+        <span class="logo__name">КТ и МРТ</span>
+        <span class="logo__desc">{{ mri_settings.site_name }}</span>
+      </span>
       </a>
       {% if page.nav_main %}
         {{ page.nav_main }}

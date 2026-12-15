@@ -10,7 +10,7 @@
   &__inner {
     display: flex;
     align-items: center;
-    gap: $spacer*0.75;
+    gap: $spacer*0.5;
     min-height: 78px;
   }
 
@@ -85,6 +85,10 @@
   }
 }
 
+.toolbar-fixed .header {
+  top: 39px;
+}
+
 @include media-breakpoint-up(sm) {
   .heade__inner {
     gap: $spacer;
@@ -99,7 +103,13 @@
   }
 }
 
-@include media-breakpoint-up(xxl) {
+@include media-breakpoint-up(md) {
+  .toolbar-fixed .header {
+    top: 79px;
+  }
+}
+
+@include media-breakpoint-up(xl) {
   .header__btn--burger {
     display: none;
   }
@@ -107,6 +117,6 @@
 
 @include media-breakpoint-up(xxl) {
   .header__action {
-    //display: inline-flex;
+    display: inline-flex;
   }
 }
