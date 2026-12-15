@@ -22,10 +22,12 @@
   text-decoration: none;
   white-space: nowrap;
   background: transparent;
+  transition: $transition-color, $transition-bg-color;
 
   &:hover,
   &:focus-visible {
     background: var(--bs-light-100);
+    color: var(--bs-primary);
   }
 
   &.is-active,

@@ -4591,7 +4591,7 @@ button {
 }
 
 .header__phone:hover {
-  color: var(--bs-red);
+  color: var(--bs-primary);
 }
 
 .header__action {
@@ -4653,7 +4653,14 @@ button {
   width: 45px;
   height: 40px;
   color: var(--bs-blue);
-  flex: none;
+}
+
+.logo__mark {
+  color: var(--bs-primary);
+}
+
+.logo__mark-accent {
+  color: var(--bs-dark);
 }
 
 .logo__text {
@@ -4666,6 +4673,7 @@ button {
   font-size: 24px;
   font-weight: 700;
   letter-spacing: -0.02em;
+  transition: color 0.2s ease-in-out;
 }
 
 .logo__desc {
@@ -4674,12 +4682,8 @@ button {
   color: var(--bs-gray-600);
 }
 
-.logo__smile {
-  transition: color 0.2s ease-in-out;
-}
-
-.logo:hover .logo__smile {
-  color: #e0464e;
+.logo:hover .logo__name {
+  color: var(--bs-primary);
 }
 
 .main-menu {
@@ -4706,11 +4710,13 @@ button {
   text-decoration: none;
   white-space: nowrap;
   background: transparent;
+  transition: color 0.2s ease-in-out, background-color 0.2s ease-in-out;
 }
 
 .main-menu__link:hover,
 .main-menu__link:focus-visible {
   background: var(--bs-light-100);
+  color: var(--bs-primary);
 }
 
 .main-menu__link.is-active,

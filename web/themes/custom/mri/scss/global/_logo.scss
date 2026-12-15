@@ -11,7 +11,14 @@
     width: 45px;
     height: 40px;
     color: var(--bs-blue);
-    flex: none;
+  }
+
+  &__mark {
+    color: var(--bs-primary);
+  }
+
+  &__mark-accent {
+    color: var(--bs-dark);
   }
 
   &__text {
@@ -24,6 +31,7 @@
     font-size: 24px;
     font-weight: 700;
     letter-spacing: -.02em;
+    transition: $transition-color;
   }
 
   &__desc {
@@ -32,11 +40,9 @@
     color: var(--bs-gray-600);
   }
 
-  &__smile {
-    transition: $transition-color;
-  }
-
-  &:hover &__smile {
-    color: $red;
+  &:hover {
+    .logo__name {
+      color: var(--bs-primary);
+    }
   }
 }
