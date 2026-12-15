@@ -1,0 +1,27 @@
+html[data-bs-theme='dark'] {
+  /* Тёмная схема для модуля Navigation (топбар и сайдбар) */
+  --drupal-admin-color-white: #23272f;    /* фон топбара, сайдбара, контента */
+  --drupal-admin-color-gray-990: #e6e9ee; /* основной текст */
+  --drupal-admin-color-gray-900: #d5d9e0;
+  --drupal-admin-color-gray-800: #b8bfc9; /* вторичный текст */
+  --drupal-admin-color-gray-700: #9aa2ae;
+  --drupal-admin-color-gray-600: #7d8593; /* приглушённый текст */
+  --drupal-admin-color-gray-020: #1b1f26; /* «светлые» подложки — наоборот тёмные */
+  --drupal-admin-color-gray-050: #20242c;
+  --drupal-admin-color-gray-070: #262b33;
+  --drupal-admin-color-gray-100: #2c323b;
+  --drupal-admin-color-gray-200: #3a414c;
+  --drupal-admin-color-gray-300: #4a525f; /* бордеры */
+  --drupal-admin-color-expanded: rgba(35, 39, 47, 0.5); /* фон раскрытого пункта */
+  --drupal-admin-color-blue-070: #16203a;  /* подложки ховеров — тёмные */
+  --drupal-admin-color-blue-100: #1a2644;
+  --drupal-admin-color-blue-200: #203054;
+  --drupal-admin-color-blue-300: #293d6b;
+  --drupal-admin-color-blue-400: #6e97ff;  /* активный акцент — светлее */
+  --drupal-admin-color-blue-450: #a8c1ff;  /* фон primary-кнопки */
+  --drupal-admin-color-blue-500: #b9ccff;  /* hover primary */
+  --drupal-admin-color-blue-600: #7d9cf5;
+  --drupal-admin-color-blue-650: #4d6fb8;
+  --drupal-admin-color-blue-700: #2a4a9e;
+  --drupal-admin-color-blue-800: #0b1a3a;  /* текст на светло-синих подложках */
+}

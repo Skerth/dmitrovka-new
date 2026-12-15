@@ -9,6 +9,8 @@ use Drupal\Core\Hook\Attribute\Hook;
 use Drupal\Core\Routing\RouteMatchInterface;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 use Symfony\Component\HttpFoundation\RequestStack;
+use Drupal\Core\Extension\ModuleHandlerInterface;
+use Drupal\Core\Session\AccountProxyInterface;
 
 /**
  * Hook implementations for MRI.
@@ -18,6 +20,8 @@ class MriHooks implements ContainerInjectionInterface {
     private readonly ThemeSettingsProvider $settingsProvider,
     private readonly RequestStack $requestStack,
     private readonly RouteMatchInterface $routeMatch,
+    private readonly ModuleHandlerInterface $moduleHandler,
+    private readonly AccountProxyInterface $currentUser,
   ) {}
 
   public static function create(ContainerInterface $container): static {
@@ -34,6 +38,13 @@ class MriHooks implements ContainerInjectionInterface {
   #[Hook('page_attachments_alter')]
   public function pageAttachmentsAlter(array &$page): void {
     $page['#attached']['library'][] = 'mri/init';
+
+    // Стили Navigation — только если бары реально рендерятся.
+    if ($this->moduleHandler->moduleExists('navigation')
+      && $this->currentUser->hasPermission('access navigation')) {
+      $page['#attached']['library'][] = 'mri/navigation';
+      $page['#cache']['contexts'][] = 'user.permissions';
+    }
   }
 
   /**

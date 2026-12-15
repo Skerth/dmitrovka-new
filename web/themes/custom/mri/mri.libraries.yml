@@ -39,3 +39,9 @@ messages:
   dependencies:
     - core/drupal
     - core/once
+
+navigation:
+  css:
+    theme:
+      css/components/navigation.css: {}
+
