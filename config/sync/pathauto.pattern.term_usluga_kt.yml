@@ -1,0 +1,23 @@
+uuid: e1bd6600-16e6-4ef3-8f01-d87f4ce60553
+langcode: ru
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.services_kt
+  module:
+    - taxonomy
+id: term_usluga_kt
+label: '[term] Услуга КТ'
+type: 'canonical_entities:taxonomy_term'
+pattern: '/uslugi/[term:name]'
+selection_criteria:
+  e082eaa8-b822-48c6-b83c-3d931899324c:
+    id: 'entity_bundle:taxonomy_term'
+    negate: false
+    context_mapping:
+      taxonomy_term: taxonomy_term
+    bundles:
+      services_kt: services_kt
+selection_logic: and
+weight: -5
+relationships: {  }

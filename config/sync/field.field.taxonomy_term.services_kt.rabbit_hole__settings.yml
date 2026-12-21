@@ -1,0 +1,21 @@
+uuid: f1829922-4887-4908-94c3-eb41149f949f
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.rabbit_hole__settings
+    - taxonomy.vocabulary.services_kt
+  module:
+    - rabbit_hole
+id: taxonomy_term.services_kt.rabbit_hole__settings
+field_name: rabbit_hole__settings
+entity_type: taxonomy_term
+bundle: services_kt
+label: 'Rabbit Hole settings'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: rabbit_hole

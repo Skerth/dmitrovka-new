@@ -1,0 +1,21 @@
+uuid: 5edfbeeb-ee52-4b6e-90a3-07aeb97ae837
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_promo_category
+    - node.type.promo_pages
+  module:
+    - options
+id: node.promo_pages.field_promo_category
+field_name: field_promo_category
+entity_type: node
+bundle: promo_pages
+label: Раздел
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

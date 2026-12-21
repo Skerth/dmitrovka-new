@@ -1,0 +1,8 @@
+uuid: 48fc71b4-ed25-4c81-b67b-7d6e1cc546c4
+langcode: ru
+status: true
+dependencies: {  }
+id: taxonomy_term__services
+label: 'Taxonomy term: Услуги МРТ'
+tags:
+  og_type: product

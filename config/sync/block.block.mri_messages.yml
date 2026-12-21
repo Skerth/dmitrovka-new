@@ -1,0 +1,20 @@
+uuid: f7babe75-4607-4416-b12e-fcf130580ed5
+langcode: ru
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - mri
+id: mri_messages
+theme: mri
+region: highlighted
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: Сообщения
+  label_display: '0'
+  provider: system
+visibility: {  }

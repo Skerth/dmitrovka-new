@@ -1,0 +1,18 @@
+uuid: 0270bced-7784-46bf-9edd-3674d63712d5
+langcode: ru
+status: true
+dependencies: {  }
+id: price
+label: Прайс-лист
+channel_entity_type: node
+channel_bundle: prays_list
+channel_langcode: und
+channel_filters: null
+channel_groups: null
+channel_sorts: {  }
+channel_searches: null
+channel_maxsize: 50
+access_by_permission: false
+authorized_roles: {  }
+authorized_users:
+  106fc815-58db-4021-a9fb-3ad7e4c41043: 106fc815-58db-4021-a9fb-3ad7e4c41043

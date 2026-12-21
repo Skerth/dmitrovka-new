@@ -1,0 +1,31 @@
+uuid: c2938834-b66e-4a2f-8076-2f6fd731da42
+langcode: ru
+status: true
+dependencies:
+  config:
+    - block_content.type.composite_block
+    - block_content.type.custom_block
+    - field.storage.paragraph.field_container_block
+    - paragraphs.paragraphs_type.block_container
+id: paragraph.block_container.field_container_block
+field_name: field_container_block
+entity_type: paragraph
+bundle: block_container
+label: Блок
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      custom_block: custom_block
+      composite_block: composite_block
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: custom_block
+field_type: entity_reference

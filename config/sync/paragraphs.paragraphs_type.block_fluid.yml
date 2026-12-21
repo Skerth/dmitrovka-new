@@ -1,0 +1,10 @@
+uuid: 9be1b05f-0c9b-4b12-ae8e-bdf2e9c52ffc
+langcode: ru
+status: true
+dependencies: {  }
+id: block_fluid
+label: 'Блок на всю ширину'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,19 @@
+uuid: 3cbb0044-010a-4515-bafc-37b09d869800
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_clinic_site
+    - node.type.clinic
+id: node.clinic.field_clinic_site
+field_name: field_clinic_site
+entity_type: node
+bundle: clinic
+label: Сайт
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

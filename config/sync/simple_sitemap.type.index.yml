@@ -1,0 +1,10 @@
+uuid: 9539da6f-43bc-4629-99d0-b83c45200c39
+langcode: ru
+status: true
+dependencies: {  }
+id: index
+label: 'Sitemap Index'
+description: 'The sitemap index sitemap type. A sitemap of this type lists sitemaps of all other types.'
+sitemap_generator: index
+url_generators:
+  - index

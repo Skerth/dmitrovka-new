@@ -1,0 +1,17 @@
+uuid: 1074b7a7-e486-4ceb-823a-27747e419f92
+langcode: ru
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: Заведение
+type: clinic
+description: null
+help: null
+new_revision: false
+preview_mode: 0
+display_submitted: false

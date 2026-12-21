@@ -1,0 +1,13 @@
+uuid: 34fae217-fafa-4886-b969-46767db3c2e5
+langcode: ru
+status: true
+dependencies:
+  module:
+    - user
+_core:
+  default_config_hash: 71CSAr_LNPcgu6D6jI4INl1KATkahmeyUFBETAWya8g
+id: user.compact
+label: Компактный
+description: ''
+targetEntityType: user
+cache: true

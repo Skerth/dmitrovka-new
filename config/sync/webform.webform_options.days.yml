@@ -1,0 +1,21 @@
+uuid: 36db0a33-06b0-4c7b-b119-bfc56c600e64
+langcode: ru
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: YNrKbYrWWjeubUUM8AsQ19KnX7cU1elACR14CZJHmdg
+id: days
+label: Дни
+category: 'Дата и время'
+likert: false
+options: |
+  Sunday: воскресенье
+  Monday: понедельник
+  Tuesday: вторник
+  Wednesday: среда
+  Thursday: четверг
+  Friday: пятница
+  Saturday: суббота

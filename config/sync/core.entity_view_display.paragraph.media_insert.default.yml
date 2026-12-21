@@ -1,0 +1,14 @@
+uuid: 3b4491d5-193f-49e1-bce8-091498fb01a3
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.media_insert.field_media_insert
+    - paragraphs.paragraphs_type.media_insert
+id: paragraph.media_insert.default
+targetEntityType: paragraph
+bundle: media_insert
+mode: default
+content: {  }
+hidden:
+  field_media_insert: true

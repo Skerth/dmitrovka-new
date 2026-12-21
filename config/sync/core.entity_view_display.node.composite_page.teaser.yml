@@ -1,0 +1,27 @@
+uuid: 7ed68d5a-6cdf-4918-827a-dbcdbd04c513
+langcode: ru
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.composite_page.field_meta_tags
+    - field.field.node.composite_page.field_paragraph
+    - field.field.node.composite_page.rabbit_hole__settings
+    - node.type.composite_page
+  module:
+    - user
+id: node.composite_page.teaser
+targetEntityType: node
+bundle: composite_page
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_meta_tags: true
+  field_paragraph: true
+  langcode: true
+  rabbit_hole__settings: true

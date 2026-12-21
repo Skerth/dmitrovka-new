@@ -1,0 +1,22 @@
+uuid: c82a0e54-c0a4-4d07-962e-7f7f6f03ab00
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.doctor
+id: node.doctor.promote
+field_name: promote
+entity_type: node
+bundle: doctor
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

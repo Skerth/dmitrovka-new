@@ -1,0 +1,19 @@
+uuid: a4529e17-12ec-4275-ac28-a1523db3abcb
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_service_price_head
+    - taxonomy.vocabulary.services_kt
+id: taxonomy_term.services_kt.field_service_price_head
+field_name: field_service_price_head
+entity_type: taxonomy_term
+bundle: services_kt
+label: 'Заголовок прайса'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,9 @@
+uuid: ed83f248-aee2-41b6-95f1-bf4a598ad0be
+langcode: ru
+status: true
+dependencies: {  }
+name: Теги
+vid: tags
+description: null
+weight: 0
+new_revision: false

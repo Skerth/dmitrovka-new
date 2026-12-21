@@ -1,0 +1,8 @@
+uuid: ee6d71e4-0f7a-4f5a-af05-31de09cd8386
+langcode: ru
+status: true
+dependencies: {  }
+id: composite_block
+label: 'Составной блок'
+revision: false
+description: ''

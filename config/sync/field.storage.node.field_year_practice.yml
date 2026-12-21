@@ -1,0 +1,20 @@
+uuid: 6f3237df-c0be-445c-a1a4-7101ac0c47e2
+langcode: ru
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_year_practice
+field_name: field_year_practice
+entity_type: node
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

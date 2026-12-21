@@ -1,0 +1,13 @@
+uuid: c3588645-8190-4d8e-8b7b-f632e5fc341f
+langcode: ru
+status: true
+dependencies:
+  module:
+    - webform
+_core:
+  default_config_hash: MKmZlPRk3OJKNcYdYxSeZGQUh7LMah6MRShfkzch4bk
+id: webform_submission_make_lock_action
+label: 'Заблокировать отправление'
+type: webform_submission
+plugin: webform_submission_make_lock_action
+configuration: {  }

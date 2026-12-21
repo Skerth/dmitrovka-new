@@ -1,0 +1,27 @@
+uuid: e923b272-b2c7-4271-a665-ac9ac4769cc1
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_service_main
+    - node.type.service
+id: node.service.field_service_main
+field_name: field_service_main
+entity_type: node
+bundle: service
+label: 'Основная услуга'
+description: 'Если услуга принадлежит к другому городу, например "МРТ в Бирюлево", необходимо выбрать основную услугу, для связи'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      service: service
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

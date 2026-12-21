@@ -1,0 +1,14 @@
+uuid: 68a26904-c2b1-4aa6-b49d-f9f49d73021c
+langcode: ru
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: adQ16YGDPk7QfUKrfrC35o2sKdHEozdNtdpiH7CftQQ
+id: country_codes
+label: 'Коды стран'
+category: Географический
+likert: false
+options: ''

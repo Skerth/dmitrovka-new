@@ -1,0 +1,27 @@
+uuid: bf86c01b-6f69-4554-a7f9-51e3d5989092
+langcode: ru
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_promo_category
+field_name: field_promo_category
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: mrt
+      label: МРТ
+    -
+      value: kt
+      label: КТ
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

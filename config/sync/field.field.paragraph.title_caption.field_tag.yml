@@ -1,0 +1,23 @@
+uuid: 3b52de94-3086-4222-960e-e04c57d569b2
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_tag
+    - paragraphs.paragraphs_type.title_caption
+  module:
+    - options
+id: paragraph.title_caption.field_tag
+field_name: field_tag
+entity_type: paragraph
+bundle: title_caption
+label: 'Тег заголовка'
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: div
+default_value_callback: ''
+settings: {  }
+field_type: list_string

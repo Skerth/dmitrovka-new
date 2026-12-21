@@ -1,0 +1,11 @@
+uuid: b34f5813-d5e9-4f2b-85c5-aaed422de65e
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.clinic
+id: node.clinic
+target_entity_type_id: node
+target_bundle: clinic
+default_langcode: site_default
+language_alterable: false

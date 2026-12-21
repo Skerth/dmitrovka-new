@@ -1,0 +1,13 @@
+uuid: 822ff3ec-7ac5-4fe1-a096-bc7a562b88fe
+langcode: ru
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: nh83qNNrmWE-CDdHz2MdFOAk60T9mzv3R-MaKfZR2jw
+id: media_publish_action
+label: 'Публиковать медиа'
+type: media
+plugin: 'entity:publish_action:media'
+configuration: {  }

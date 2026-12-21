@@ -1,0 +1,10 @@
+uuid: c7d82c7a-0dd0-41d0-a1cc-82da7eb4b3f4
+langcode: ru
+status: true
+dependencies: {  }
+id: advantages
+label: Преимущества
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

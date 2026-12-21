@@ -1,0 +1,21 @@
+uuid: 6a0f85a6-4b61-4f5a-a7fb-6060945e3de4
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_prices
+    - node.type.prays_list
+  module:
+    - text
+id: node.prays_list.field_prices
+field_name: field_prices
+entity_type: node
+bundle: prays_list
+label: Цены
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

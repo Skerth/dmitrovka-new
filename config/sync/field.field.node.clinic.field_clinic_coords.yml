@@ -1,0 +1,19 @@
+uuid: f0bec781-4649-47cd-a63e-3fc1eacd0dc9
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_clinic_coords
+    - node.type.clinic
+id: node.clinic.field_clinic_coords
+field_name: field_clinic_coords
+entity_type: node
+bundle: clinic
+label: Координаты
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

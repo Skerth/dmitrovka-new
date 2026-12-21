@@ -1,0 +1,21 @@
+uuid: 91d169a4-3d5d-4a88-8003-075bf71b93a2
+langcode: ru
+status: true
+dependencies:
+  module:
+    - entity_reference_revisions
+    - node
+    - paragraphs
+id: node.field_service_text
+field_name: field_service_text
+entity_type: node
+type: entity_reference_revisions
+settings:
+  target_type: paragraph
+module: entity_reference_revisions
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

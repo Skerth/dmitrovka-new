@@ -1,0 +1,14 @@
+uuid: 0d280a68-45b0-4d8c-8b54-3f454a22edca
+langcode: ru
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: zsfFP124dAM-sJkuEfnwaA7DN6o3-IsaXLgdNmObbYg
+id: country_names
+label: 'Названия стран'
+category: Географический
+likert: false
+options: ''

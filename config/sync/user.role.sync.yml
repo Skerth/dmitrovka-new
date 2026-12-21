@@ -1,0 +1,12 @@
+uuid: f39e9443-495e-4521-ad6b-61246ae543f2
+langcode: ru
+status: true
+dependencies:
+  module:
+    - entity_share_server
+id: sync
+label: Sync
+weight: 2
+is_admin: null
+permissions:
+  - entity_share_server_access_channels

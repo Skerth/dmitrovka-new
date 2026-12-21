@@ -1,0 +1,24 @@
+uuid: e4608ab8-0a3f-4f5a-adc1-489e002227e4
+langcode: ru
+status: true
+dependencies:
+  config:
+    - block_content.type.custom_block
+    - field.storage.block_content.body
+  module:
+    - text_with_summary
+id: block_content.custom_block.body
+field_name: body
+entity_type: block_content
+bundle: custom_block
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

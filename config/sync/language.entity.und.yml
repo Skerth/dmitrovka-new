@@ -1,0 +1,11 @@
+uuid: 87cd9734-e18e-48bc-9999-490b514ab2b1
+langcode: ru
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: eNX6lLCKDaY83nCMh20My---y03KbiFlv802DKCCpvg
+id: und
+label: 'Не указано'
+direction: ltr
+weight: 2
+locked: true

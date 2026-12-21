@@ -1,0 +1,8 @@
+uuid: c90edf39-cf63-4812-bd3e-e4314022ea4f
+langcode: ru
+status: true
+dependencies: {  }
+id: taxonomy_term__services_kt
+label: 'Taxonomy term: Услуги КТ'
+tags:
+  og_type: product

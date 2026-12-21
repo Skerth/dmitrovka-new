@@ -1,0 +1,29 @@
+uuid: c1c14696-487d-49ed-8e79-c55ff6a26f6b
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.advantages.field_category
+    - field.field.paragraph.advantages.field_price
+    - paragraphs.paragraphs_type.advantages
+id: paragraph.advantages.default
+targetEntityType: paragraph
+bundle: advantages
+mode: default
+content:
+  field_category:
+    type: options_select
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_price:
+    type: number
+    weight: 1
+    region: content
+    settings:
+      placeholder: 'Стоимость от'
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

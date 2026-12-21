@@ -1,0 +1,30 @@
+uuid: 946e9709-36d5-4ede-b928-8dad6cabdfe4
+langcode: ru
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - mri
+id: mri_breadcrumb
+theme: mri
+region: breadcrumb
+weight: -5
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: 'Строка навигации'
+  label_display: '0'
+  provider: system
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    context_mapping: {  }
+    pages: "<front>\r\n/node/72\r\n/node/73\r\n/node/74\r\n/node/75\r\n/node/76\r\n/node/77\r\n/node/78\r\n/node/79\r\n/node/126\r\n/node/128\r\n/node/129\r\n/node/130\r\n/uslugi/kt\r\n/uslugi/mrt\r\n/user/*\r\n/node/475\r\n/node/476"
+  response_status:
+    id: response_status
+    negate: false
+    status_codes:
+      - 200

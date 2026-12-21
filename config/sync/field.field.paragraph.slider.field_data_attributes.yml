@@ -1,0 +1,19 @@
+uuid: de78acb0-0962-436e-9710-407eb6c20cbb
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_data_attributes
+    - paragraphs.paragraphs_type.slider
+id: paragraph.slider.field_data_attributes
+field_name: field_data_attributes
+entity_type: paragraph
+bundle: slider
+label: 'Data атрибуты'
+description: 'HTML data атрибуты используются для тонкой настройки элемента при обработки javascript. Каждый атрибут должен начинаться с data-*="value", где * - название атрибута, value - значение.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

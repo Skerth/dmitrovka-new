@@ -1,0 +1,58 @@
+uuid: 8601b319-b955-49bf-8886-5eafeb84d0a0
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_paragraphs
+    - paragraphs.paragraphs_type.slide
+    - paragraphs.paragraphs_type.slider
+  module:
+    - entity_reference_revisions
+id: paragraph.slider.field_paragraphs
+field_name: field_paragraphs
+entity_type: paragraph
+bundle: slider
+label: Слайды
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      slide: slide
+    negate: 0
+    target_bundles_drag_drop:
+      block_fluid:
+        weight: 10
+        enabled: false
+      block_with_background:
+        weight: 11
+        enabled: false
+      container:
+        weight: 12
+        enabled: false
+      link:
+        weight: 13
+        enabled: false
+      slide:
+        weight: 15
+        enabled: true
+      slider:
+        weight: 14
+        enabled: false
+      text:
+        weight: 15
+        enabled: false
+      text_image:
+        weight: 16
+        enabled: false
+      title_caption:
+        weight: 17
+        enabled: false
+      wrapper:
+        weight: 18
+        enabled: false
+field_type: entity_reference_revisions

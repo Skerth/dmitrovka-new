@@ -1,0 +1,19 @@
+uuid: 00c380e9-b93d-4385-999a-b609d9fbf71e
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_service_icon
+    - taxonomy.vocabulary.services
+id: taxonomy_term.services.field_service_icon
+field_name: field_service_icon
+entity_type: taxonomy_term
+bundle: services
+label: 'ID иконки в SVG спрайте'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

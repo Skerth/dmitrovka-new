@@ -1,0 +1,29 @@
+uuid: fcbd7877-c490-4d33-9ab0-e8b705de1719
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_node
+    - node.type.prays_list
+    - paragraphs.paragraphs_type.node
+id: paragraph.node.field_node
+field_name: field_node
+entity_type: paragraph
+bundle: node
+label: node
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      prays_list: prays_list
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

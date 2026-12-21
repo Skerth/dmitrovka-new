@@ -1,0 +1,21 @@
+uuid: ac5fd5d0-4069-451a-a9ff-c6e00525c3ef
+langcode: ru
+status: true
+dependencies: {  }
+name: pb_service
+label: 'Для верхнего блока услуг'
+effects:
+  54e0b998-9d47-43b0-999a-3b0088dbfc48:
+    uuid: 54e0b998-9d47-43b0-999a-3b0088dbfc48
+    id: image_scale
+    weight: 1
+    data:
+      width: 600
+      height: null
+      upscale: false
+  ff28d4d1-8e09-478a-8b65-092c8457c208:
+    uuid: ff28d4d1-8e09-478a-8b65-092c8457c208
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

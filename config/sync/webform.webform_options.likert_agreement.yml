@@ -1,0 +1,19 @@
+uuid: 6dacd800-48cf-408c-a9fa-778bb3244682
+langcode: ru
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: '-NQROvgYPm-rqn_e6mytSaxmdhSViUinffVfQhp7APs'
+id: likert_agreement
+label: 'Шкала Лайкерта: согласие'
+category: 'Шкала Лайкерта'
+likert: true
+options: |
+  1: Совершенно не согласен
+  2: Не согласен
+  3: Нейтрально
+  4: Согласен
+  5: Полностью согласен

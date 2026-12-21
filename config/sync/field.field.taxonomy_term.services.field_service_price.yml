@@ -1,0 +1,28 @@
+uuid: b4083309-fd16-4403-bd27-d6598ffa2697
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_service_price
+    - node.type.prays_list
+    - taxonomy.vocabulary.services
+id: taxonomy_term.services.field_service_price
+field_name: field_service_price
+entity_type: taxonomy_term
+bundle: services
+label: Прайс
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      prays_list: prays_list
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

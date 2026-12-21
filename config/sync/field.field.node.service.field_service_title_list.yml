@@ -1,0 +1,19 @@
+uuid: b07a8a17-f447-4eaa-99d4-64d64865c23c
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_service_title_list
+    - node.type.service
+id: node.service.field_service_title_list
+field_name: field_service_title_list
+entity_type: node
+bundle: service
+label: 'Название для списков'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

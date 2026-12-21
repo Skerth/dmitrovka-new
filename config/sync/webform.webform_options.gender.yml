@@ -1,0 +1,42 @@
+uuid: 4c880035-db35-4632-8fe5-41698357077d
+langcode: ru
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: K8qTfK5-87DpwTQBkqhgTMR4P0Zz8Z9aNI7OnMlTb0Q
+id: gender
+label: Пол
+category: Демографический
+likert: false
+options: |
+  Man: Мужчина
+  Woman: Женщина
+  Non-binary: Небинарный
+  Agender/Genderless: Агендер/Без гендера
+  Androgyne/Androgynous: Андрогин/Андрогинный
+  Aporagender: Апорагендер
+  Bigender: Бигендер
+  Demi-agender: Деми-агендер
+  Demi-boy: Деми-бой
+  Demi-fluid: Деми-флюид
+  Demi-girl: Деми-гёрл
+  Demi-gender: Деми-гендер
+  Demi-non-binary: Деми-небинарный
+  Genderqueer: Гендерквир
+  Genderflux: Гендерфлюкс
+  Genderfluid: Гендерфлюид
+  Gender-indifferent: Гендерно-безразличный
+  Gender-neutral: Гендерно-нейтральный
+  Graygender: Серый гендер
+  Intergender: Интергендер
+  Maverique: Маверик
+  Maxigender: Максигендер
+  Multigender/Polygender: Мультигендер/Полигендер
+  Neutrois: Нейтройс
+  Pangender/Omnigender: Пангендер/Омнигендер
+  Trigender: Тригендер
+  Two-spirit: Двухдушный
+  'Prefer Not to Answer': 'Предпочитаю не отвечать'

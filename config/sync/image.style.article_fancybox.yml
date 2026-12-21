@@ -1,0 +1,21 @@
+uuid: 8858ea72-c443-4f39-9c32-3f852c8b37d1
+langcode: ru
+status: true
+dependencies: {  }
+name: article_fancybox
+label: 'Article fancybox'
+effects:
+  ecab4166-78f8-45ff-9899-504ea2be16ea:
+    uuid: ecab4166-78f8-45ff-9899-504ea2be16ea
+    id: image_convert
+    weight: 1
+    data:
+      extension: webp
+  02bd347b-d358-404c-b9d3-45717f1d64e5:
+    uuid: 02bd347b-d358-404c-b9d3-45717f1d64e5
+    id: image_scale
+    weight: 2
+    data:
+      width: 540
+      height: null
+      upscale: false

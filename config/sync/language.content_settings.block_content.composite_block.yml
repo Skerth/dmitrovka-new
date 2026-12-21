@@ -1,0 +1,11 @@
+uuid: 94384a6d-bb1e-45a3-be25-69ada951178f
+langcode: ru
+status: true
+dependencies:
+  config:
+    - block_content.type.composite_block
+id: block_content.composite_block
+target_entity_type_id: block_content
+target_bundle: composite_block
+default_langcode: site_default
+language_alterable: false

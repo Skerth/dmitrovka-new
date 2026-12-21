@@ -1,0 +1,22 @@
+uuid: b48daf69-4712-47d5-9d1e-ea3efc55d1d2
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.clinic
+id: node.clinic.promote
+field_name: promote
+entity_type: node
+bundle: clinic
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,23 @@
+uuid: 65ac2c76-97a6-472b-8fd9-b8dea33f9d09
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.service
+  module:
+    - node
+id: node_usluga
+label: '[node] Услуга'
+type: 'canonical_entities:node'
+pattern: '/uslugi/[node:field_category:entity:name]/[node:title]'
+selection_criteria:
+  39df008b-39b6-46e0-87d4-cd22a10e0f03:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      service: service
+selection_logic: and
+weight: -5
+relationships: {  }

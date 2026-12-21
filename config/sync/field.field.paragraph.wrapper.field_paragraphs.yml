@@ -1,0 +1,100 @@
+uuid: 3e37dff4-fe55-42c2-b0a8-6f3fda4fc84d
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_paragraphs
+    - paragraphs.paragraphs_type.block_with_background
+    - paragraphs.paragraphs_type.gallery
+    - paragraphs.paragraphs_type.image
+    - paragraphs.paragraphs_type.slide
+    - paragraphs.paragraphs_type.text_image
+    - paragraphs.paragraphs_type.title_caption
+    - paragraphs.paragraphs_type.webform
+    - paragraphs.paragraphs_type.wrapper
+  module:
+    - entity_reference_revisions
+id: paragraph.wrapper.field_paragraphs
+field_name: field_paragraphs
+entity_type: paragraph
+bundle: wrapper
+label: Содержимое
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      block_with_background: block_with_background
+      text_image: text_image
+      title_caption: title_caption
+      slide: slide
+      gallery: gallery
+      image: image
+      webform: webform
+    negate: 1
+    target_bundles_drag_drop:
+      block_container:
+        weight: 21
+        enabled: false
+      block_fluid:
+        weight: 8
+        enabled: false
+      block_with_background:
+        weight: 9
+        enabled: true
+      container:
+        weight: 10
+        enabled: false
+      gallery:
+        weight: 25
+        enabled: true
+      image:
+        weight: 26
+        enabled: true
+      link:
+        weight: 14
+        enabled: false
+      media_insert:
+        weight: 28
+        enabled: false
+      node:
+        weight: 29
+        enabled: false
+      node_without_title:
+        weight: 30
+        enabled: false
+      slide:
+        weight: 15
+        enabled: true
+      slide_item:
+        weight: 32
+        enabled: false
+      slider:
+        weight: 16
+        enabled: false
+      text:
+        weight: 11
+        enabled: false
+      text_container:
+        weight: 35
+        enabled: false
+      text_image:
+        weight: 12
+        enabled: true
+      title_caption:
+        weight: 13
+        enabled: true
+      views:
+        weight: 38
+        enabled: false
+      webform:
+        weight: 39
+        enabled: true
+      wrapper:
+        weight: 14
+        enabled: false
+field_type: entity_reference_revisions

@@ -1,0 +1,10 @@
+uuid: 85c88bf3-f997-4401-b079-389e42086f3b
+langcode: ru
+status: true
+dependencies: {  }
+id: gallery
+label: Галерея
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

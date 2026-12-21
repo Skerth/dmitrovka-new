@@ -1,0 +1,10 @@
+uuid: f5f1e61e-f866-4c9c-9501-478fa91bf5d7
+langcode: ru
+status: true
+dependencies: {  }
+id: media_insert
+label: 'Media Insert'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

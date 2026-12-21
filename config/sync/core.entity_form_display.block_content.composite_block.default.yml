@@ -1,0 +1,44 @@
+uuid: 931cc36d-58c0-4cec-ae04-3cdf5a53be58
+langcode: ru
+status: true
+dependencies:
+  config:
+    - block_content.type.composite_block
+    - field.field.block_content.composite_block.field_paragraph
+  module:
+    - paragraphs
+id: block_content.composite_block.default
+targetEntityType: block_content
+bundle: composite_block
+mode: default
+content:
+  field_paragraph:
+    type: paragraphs
+    weight: 1
+    region: content
+    settings:
+      title: Параграф
+      title_plural: Параграфы
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: all
+      closed_mode_threshold: 0
+      add_mode: modal
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        add_above: add_above
+        collapse_edit_all: collapse_edit_all
+        convert: '0'
+        duplicate: duplicate
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  langcode: true

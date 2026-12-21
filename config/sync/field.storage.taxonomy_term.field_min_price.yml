@@ -1,0 +1,20 @@
+uuid: f8c4fdf4-aef4-41fd-803b-01b6ab635a38
+langcode: ru
+status: true
+dependencies:
+  module:
+    - taxonomy
+id: taxonomy_term.field_min_price
+field_name: field_min_price
+entity_type: taxonomy_term
+type: decimal
+settings:
+  precision: 10
+  scale: 0
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

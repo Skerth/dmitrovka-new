@@ -1,0 +1,10 @@
+uuid: 22f7bcf6-f9c1-4eeb-883f-d5f7203cad4d
+langcode: ru
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: sapEi2YDGoI9yQIT_WgIV2vUdQ6DScH0V3fAyTadAL0
+id: admin
+label: Администрирование
+description: 'Ссылки административных заданий'
+locked: true

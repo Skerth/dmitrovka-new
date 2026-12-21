@@ -1,0 +1,9 @@
+uuid: 7ef7efe8-8d34-48e3-9668-cae28d8dc4b1
+langcode: ru
+status: true
+dependencies: {  }
+name: 'Услуги КТ'
+vid: services_kt
+description: 'Услуги КТ центра'
+weight: 0
+new_revision: false

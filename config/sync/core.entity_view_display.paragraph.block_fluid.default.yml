@@ -1,0 +1,33 @@
+uuid: f014e84d-91d5-41d1-a628-a07367fff195
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.block_fluid.field_class
+    - field.field.paragraph.block_fluid.field_paragraphs
+    - paragraphs.paragraphs_type.block_fluid
+  module:
+    - entity_reference_revisions
+id: paragraph.block_fluid.default
+targetEntityType: paragraph
+bundle: block_fluid
+mode: default
+content:
+  field_class:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_paragraphs:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

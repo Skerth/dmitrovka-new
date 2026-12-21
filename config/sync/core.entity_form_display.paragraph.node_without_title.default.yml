@@ -1,0 +1,21 @@
+uuid: ceee0ab8-1ec6-4862-8715-5b89e14eb9c7
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.node_without_title.field_node
+    - paragraphs.paragraphs_type.node_without_title
+id: paragraph.node_without_title.default
+targetEntityType: paragraph
+bundle: node_without_title
+mode: default
+content:
+  field_node:
+    type: options_select
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

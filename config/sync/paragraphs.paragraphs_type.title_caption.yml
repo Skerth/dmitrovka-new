@@ -1,0 +1,10 @@
+uuid: 26816902-1bd8-4bcc-a682-68628a7dc71b
+langcode: ru
+status: true
+dependencies: {  }
+id: title_caption
+label: 'Заголовок и подпись'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

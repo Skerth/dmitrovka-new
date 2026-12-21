@@ -1,0 +1,11 @@
+uuid: 4d983559-4ab0-4758-8924-155912983d79
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.prays_list
+id: node.prays_list
+target_entity_type_id: node
+target_bundle: prays_list
+default_langcode: site_default
+language_alterable: false

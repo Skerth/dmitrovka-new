@@ -1,0 +1,11 @@
+uuid: 5b75b3c6-0035-4372-825a-03071f7293f7
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.service
+id: node.service
+target_entity_type_id: node
+target_bundle: service
+default_langcode: site_default
+language_alterable: false

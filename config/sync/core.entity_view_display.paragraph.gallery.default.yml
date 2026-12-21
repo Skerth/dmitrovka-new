@@ -1,0 +1,26 @@
+uuid: c0490bc7-4f3d-4bb2-9816-240acb9b3d5b
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.gallery.field_gallery
+    - paragraphs.paragraphs_type.gallery
+  module:
+    - image
+id: paragraph.gallery.default
+targetEntityType: paragraph
+bundle: gallery
+mode: default
+content:
+  field_gallery:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

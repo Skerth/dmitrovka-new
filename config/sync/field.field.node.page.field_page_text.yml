@@ -1,0 +1,87 @@
+uuid: 38a5a0cb-8aa4-4bec-a780-79ee1e1dbbe7
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_page_text
+    - node.type.page
+    - paragraphs.paragraphs_type.slide_item
+    - paragraphs.paragraphs_type.slider
+  module:
+    - entity_reference_revisions
+id: node.page.field_page_text
+field_name: field_page_text
+entity_type: node
+bundle: page
+label: 'Текст страницы'
+description: Paragraphs
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      slide_item: slide_item
+      slider: slider
+    negate: 1
+    target_bundles_drag_drop:
+      block_container:
+        weight: 6
+        enabled: false
+      block_fluid:
+        weight: 21
+        enabled: false
+      block_with_background:
+        weight: 22
+        enabled: false
+      container:
+        weight: 23
+        enabled: false
+      gallery:
+        weight: 24
+        enabled: false
+      image:
+        weight: 25
+        enabled: false
+      link:
+        weight: 26
+        enabled: false
+      media_insert:
+        weight: 27
+        enabled: false
+      node:
+        weight: 28
+        enabled: false
+      slide:
+        weight: 29
+        enabled: false
+      slide_item:
+        weight: 3
+        enabled: true
+      slider:
+        weight: 4
+        enabled: true
+      text:
+        weight: 9
+        enabled: false
+      text_container:
+        weight: 10
+        enabled: false
+      text_image:
+        weight: 34
+        enabled: false
+      title_caption:
+        weight: 35
+        enabled: false
+      views:
+        weight: 36
+        enabled: false
+      webform:
+        weight: 37
+        enabled: false
+      wrapper:
+        weight: 38
+        enabled: false
+field_type: entity_reference_revisions

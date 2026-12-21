@@ -1,0 +1,11 @@
+uuid: 9881243b-16c2-44a3-9748-f0355bf5cb52
+langcode: ru
+status: true
+dependencies:
+  module:
+    - webform
+id: webform_unarchive_action
+label: 'Restore webform'
+type: webform
+plugin: webform_unarchive_action
+configuration: {  }

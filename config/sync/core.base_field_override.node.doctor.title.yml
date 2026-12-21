@@ -1,0 +1,18 @@
+uuid: ff417c7f-b644-418e-b66e-7ba13fae48a9
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.doctor
+id: node.doctor.title
+field_name: title
+entity_type: node
+bundle: doctor
+label: ФИО
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,25 @@
+uuid: 0b98a3ce-786a-4d55-aa4f-42a27d990307
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.text_container.field_container_text
+    - paragraphs.paragraphs_type.text_container
+  module:
+    - text
+id: paragraph.text_container.default
+targetEntityType: paragraph
+bundle: text_container
+mode: default
+content:
+  field_container_text:
+    type: text_textarea
+    weight: 0
+    region: content
+    settings:
+      rows: 15
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

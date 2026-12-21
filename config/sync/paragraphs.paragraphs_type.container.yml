@@ -1,0 +1,10 @@
+uuid: 91ea8a5e-a3a9-4d44-95bf-f833fb642913
+langcode: ru
+status: true
+dependencies: {  }
+id: container
+label: Контейнер
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

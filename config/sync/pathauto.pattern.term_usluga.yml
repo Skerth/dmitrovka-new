@@ -1,0 +1,23 @@
+uuid: 39e5856e-c1e1-463e-9bc1-44e7a8384209
+langcode: ru
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.services
+  module:
+    - taxonomy
+id: term_usluga
+label: '[term] Услуга'
+type: 'canonical_entities:taxonomy_term'
+pattern: '/uslugi/[term:name]'
+selection_criteria:
+  84d0cfb3-5838-4f8a-910c-4d03461ce563:
+    id: 'entity_bundle:taxonomy_term'
+    negate: false
+    context_mapping:
+      taxonomy_term: taxonomy_term
+    bundles:
+      services: services
+selection_logic: and
+weight: -5
+relationships: {  }

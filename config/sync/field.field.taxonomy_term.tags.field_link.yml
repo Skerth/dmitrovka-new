@@ -1,0 +1,23 @@
+uuid: 5b5f344b-624d-4940-84d5-11f18ef84b8f
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_link
+    - taxonomy.vocabulary.tags
+  module:
+    - link
+id: taxonomy_term.tags.field_link
+field_name: field_link
+entity_type: taxonomy_term
+bundle: tags
+label: Ссылка
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 2
+  link_type: 1
+field_type: link

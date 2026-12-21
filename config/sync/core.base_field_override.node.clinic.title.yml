@@ -1,0 +1,18 @@
+uuid: 4578a19c-bb0e-4922-ac5d-dec662bb7e7c
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.clinic
+id: node.clinic.title
+field_name: title
+entity_type: node
+bundle: clinic
+label: Название
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

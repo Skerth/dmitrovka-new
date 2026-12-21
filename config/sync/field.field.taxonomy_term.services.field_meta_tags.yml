@@ -1,0 +1,21 @@
+uuid: 32a4087c-0532-40a9-932c-498ab0e35e12
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_meta_tags
+    - taxonomy.vocabulary.services
+  module:
+    - metatag
+id: taxonomy_term.services.field_meta_tags
+field_name: field_meta_tags
+entity_type: taxonomy_term
+bundle: services
+label: meta_tags
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

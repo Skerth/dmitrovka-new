@@ -1,0 +1,13 @@
+uuid: a644e11a-5fce-4fa0-9705-640b11a7efa6
+langcode: ru
+status: true
+dependencies:
+  module:
+    - user
+_core:
+  default_config_hash: flXhTcp55yLcyy7ZLOhPGKGZobZQJdkAFVWV3LseiuI
+id: user.register
+label: Регистрация
+description: null
+targetEntityType: user
+cache: true

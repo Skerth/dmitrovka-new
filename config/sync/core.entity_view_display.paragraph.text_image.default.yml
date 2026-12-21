@@ -1,0 +1,55 @@
+uuid: b1bb001e-8f36-45f5-92ed-e82f2dc7675c
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.text_image.field_class
+    - field.field.paragraph.text_image.field_image
+    - field.field.paragraph.text_image.field_paragraphs
+    - field.field.paragraph.text_image.field_side
+    - paragraphs.paragraphs_type.text_image
+  module:
+    - entity_reference_revisions
+    - image
+    - options
+id: paragraph.text_image.default
+targetEntityType: paragraph
+bundle: text_image
+mode: default
+content:
+  field_class:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_paragraphs:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_side:
+    type: list_key
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

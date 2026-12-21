@@ -1,0 +1,14 @@
+_core:
+  default_config_hash: yXadRE77Va-G6dxhd2kPYapAvbnSvTF6hO4oXiOEynI
+langcode: ru
+uuid: 11f2b991-ce16-444d-8300-67dccbddfdbd
+name: 'КТ и МРТ'
+mail: no-reply@xn-----elchgbrrncxccresfaee8k.xn--p1ai
+slogan: 'на Дмитровском шоссе'
+page:
+  403: /node/476
+  404: /node/475
+  front: /node/172
+weight_select_max: 100
+default_langcode: ru
+mail_notification: ''

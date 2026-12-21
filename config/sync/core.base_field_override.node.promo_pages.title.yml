@@ -1,0 +1,18 @@
+uuid: 85abf134-037b-490e-871b-83e6431bab18
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.promo_pages
+id: node.promo_pages.title
+field_name: title
+entity_type: node
+bundle: promo_pages
+label: Название
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

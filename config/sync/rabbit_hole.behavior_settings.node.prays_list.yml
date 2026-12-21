@@ -1,0 +1,13 @@
+uuid: ae624454-d099-4cdf-95e1-fa47bb9413f1
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.prays_list
+id: node.prays_list
+targetEntityType: node
+bundle: prays_list
+action: page_not_found
+no_bypass: false
+bypass_message: false
+configuration: {  }

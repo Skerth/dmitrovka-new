@@ -1,0 +1,11 @@
+uuid: db93ae1e-c623-4cdd-a85c-0d60f2530ea7
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.doctor
+id: node.doctor
+target_entity_type_id: node
+target_bundle: doctor
+default_langcode: site_default
+language_alterable: false

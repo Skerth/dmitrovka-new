@@ -1,0 +1,29 @@
+uuid: b89f2b9b-0cc1-462c-8f87-a87ada5b7d85
+langcode: ru
+status: true
+dependencies:
+  module:
+    - user
+  theme:
+    - mri
+id: mri_tabs
+theme: mri
+region: pre_content
+weight: -1
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Вкладки
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility:
+  user_role:
+    id: user_role
+    negate: false
+    context_mapping:
+      user: '@user.current_user_context:current_user'
+    roles:
+      authenticated: authenticated

@@ -1,0 +1,13 @@
+uuid: a9c4fe08-4e44-43a8-9f7c-4d1726ccf4b0
+langcode: ru
+status: true
+dependencies: {  }
+id: background_images
+label: 'Изображения для фонов'
+description: ''
+source: image
+queue_thumbnail_downloads: false
+new_revision: false
+source_configuration:
+  source_field: field_media_image
+field_map: {  }

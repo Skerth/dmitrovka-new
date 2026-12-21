@@ -1,0 +1,23 @@
+uuid: dc51eb07-dae3-4401-9b96-2ef00d2ffc0e
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_category
+    - paragraphs.paragraphs_type.advantages
+  module:
+    - options
+id: paragraph.advantages.field_category
+field_name: field_category
+entity_type: paragraph
+bundle: advantages
+label: Раздел
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: mrt
+default_value_callback: ''
+settings: {  }
+field_type: list_string

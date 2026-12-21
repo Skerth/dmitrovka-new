@@ -1,0 +1,109 @@
+uuid: c7eee43e-9fb7-46ec-9f07-9db4808837db
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.node.service.field_category
+    - field.field.node.service.field_media_insert
+    - field.field.node.service.field_meta_tags
+    - field.field.node.service.field_serivce_price
+    - field.field.node.service.field_service_any_town
+    - field.field.node.service.field_service_img
+    - field.field.node.service.field_service_main
+    - field.field.node.service.field_service_price_head
+    - field.field.node.service.field_service_text
+    - field.field.node.service.field_service_title_list
+    - field.field.node.service.rabbit_hole__settings
+    - node.type.service
+  module:
+    - entity_reference_revisions
+    - layout_builder
+    - metatag
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+id: node.service.default
+targetEntityType: node
+bundle: service
+mode: default
+content:
+  field_category:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_meta_tags:
+    type: metatag_empty_formatter
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_serivce_price:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: true
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_service_any_town:
+    type: boolean
+    label: hidden
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_service_main:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_service_price_head:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_service_text:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_service_title_list:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_media_insert: true
+  field_service_img: true
+  langcode: true
+  layout_builder__layout: true
+  rabbit_hole__settings: true

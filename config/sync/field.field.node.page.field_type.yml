@@ -1,0 +1,21 @@
+uuid: 19f52df1-0f16-4a4f-9432-d74f473d939e
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_type
+    - node.type.page
+  module:
+    - options
+id: node.page.field_type
+field_name: field_type
+entity_type: node
+bundle: page
+label: type
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

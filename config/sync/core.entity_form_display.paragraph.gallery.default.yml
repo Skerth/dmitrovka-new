@@ -1,0 +1,26 @@
+uuid: 038cfb63-7da4-48e7-9104-65f493c9c1d0
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.gallery.field_gallery
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.gallery
+  module:
+    - image
+id: paragraph.gallery.default
+targetEntityType: paragraph
+bundle: gallery
+mode: default
+content:
+  field_gallery:
+    type: image_image
+    weight: 0
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

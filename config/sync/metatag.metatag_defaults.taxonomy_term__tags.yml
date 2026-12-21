@@ -1,0 +1,14 @@
+uuid: ba6918f6-75fd-44b7-b26a-806864c6c722
+langcode: ru
+status: true
+dependencies: {  }
+id: taxonomy_term__tags
+label: 'Taxonomy term: Теги'
+tags:
+  description: 'На странице представлены все статьи по метке «[term:name]»'
+  keywords: 'статьи по [term:name]'
+  og_image: 'https://xn-----elchgbrrncxccresfaee8k.xn--p1ai/sites/default/files/images/2020-03/gallery-2.jpg'
+  og_image_height: '801'
+  og_image_type: image/jpeg
+  og_image_width: '1200'
+  title: 'Материалы по тегу «[term:name]» | Страница [current-page:page-number]'

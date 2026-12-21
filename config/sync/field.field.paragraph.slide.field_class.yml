@@ -1,0 +1,19 @@
+uuid: 254fd20e-f0b4-4326-a317-aca6774eb3c4
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_class
+    - paragraphs.paragraphs_type.slide
+id: paragraph.slide.field_class
+field_name: field_class
+entity_type: paragraph
+bundle: slide
+label: Class
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

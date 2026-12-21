@@ -1,0 +1,21 @@
+uuid: 54f288b4-3103-4b33-b1c6-04c3d9a4a5e3
+langcode: ru
+status: true
+dependencies: {  }
+name: width_970
+label: 'Width 970'
+effects:
+  fd29f8fc-342d-46e4-8351-92499ea3ca7c:
+    uuid: fd29f8fc-342d-46e4-8351-92499ea3ca7c
+    id: image_scale
+    weight: 1
+    data:
+      width: 970
+      height: null
+      upscale: false
+  8c91c6ea-8888-4074-835f-b7d3c7f314e9:
+    uuid: 8c91c6ea-8888-4074-835f-b7d3c7f314e9
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

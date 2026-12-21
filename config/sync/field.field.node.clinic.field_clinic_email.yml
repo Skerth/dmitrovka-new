@@ -1,0 +1,19 @@
+uuid: 7e49a643-c090-46c2-bcac-1fb1976cc2b9
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_clinic_email
+    - node.type.clinic
+id: node.clinic.field_clinic_email
+field_name: field_clinic_email
+entity_type: node
+bundle: clinic
+label: Email
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,22 @@
+uuid: 6319f1e1-97b2-4f89-a0d3-ae6ac095b848
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.text_container.field_container_text
+    - paragraphs.paragraphs_type.text_container
+  module:
+    - text
+id: paragraph.text_container.default
+targetEntityType: paragraph
+bundle: text_container
+mode: default
+content:
+  field_container_text:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

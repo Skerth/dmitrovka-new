@@ -1,0 +1,19 @@
+uuid: 3d14ff65-91fb-4baa-8db1-d42e1222128f
+langcode: ru
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: PEUoedWrfYEX7oZ8CcOukfBTVxar1cPSROX8534esuU
+id: titles
+label: Названия
+category: Демографический
+likert: false
+options: |
+  Miss: Мисс
+  Ms: Мс
+  Mr: Мистер
+  Mrs: Миссис
+  Dr: Доктор

@@ -1,0 +1,21 @@
+uuid: e193d6b2-3f53-4dca-bfac-980d512cd678
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_tags
+    - node.type.doctor
+  module:
+    - metatag
+id: node.doctor.field_meta_tags
+field_name: field_meta_tags
+entity_type: node
+bundle: doctor
+label: meta_tags
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

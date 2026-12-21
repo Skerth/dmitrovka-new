@@ -1,0 +1,27 @@
+uuid: 02458c47-9fd5-4869-a84b-205715bfd2bb
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.block_container.field_container_block
+    - paragraphs.paragraphs_type.block_container
+id: paragraph.block_container.default
+targetEntityType: paragraph
+bundle: block_container
+mode: default
+content:
+  field_container_block:
+    type: options_select
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

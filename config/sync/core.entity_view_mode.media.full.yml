@@ -1,0 +1,13 @@
+uuid: 6d89a847-1be3-43d6-b9a3-eea0e3db715b
+langcode: ru
+status: false
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: 6NBUEuGmlkClK8Fb76tSMMpO2eZ4LWCBdbUk4z7CuP0
+id: media.full
+label: 'Полная версия'
+description: ''
+targetEntityType: media
+cache: true

@@ -1,0 +1,31 @@
+uuid: f5cf3f82-a8fa-4b22-8cfb-c67d9e1613be
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_category
+    - node.type.prays_list
+    - taxonomy.vocabulary.services
+    - taxonomy.vocabulary.services_kt
+id: node.prays_list.field_category
+field_name: field_category
+entity_type: node
+bundle: prays_list
+label: Раздел
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      services_kt: services_kt
+      services: services
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: services_kt
+field_type: entity_reference

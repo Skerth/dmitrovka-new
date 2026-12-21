@@ -1,0 +1,18 @@
+uuid: 111bdaa4-6c7f-4701-a4fc-088c4ef9fa9a
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.service
+id: node.service.title
+field_name: title
+entity_type: node
+bundle: service
+label: Название
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

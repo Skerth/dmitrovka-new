@@ -1,0 +1,78 @@
+uuid: f4b12a1a-a20b-4f42-bdbf-5f18cef9ce90
+langcode: ru
+status: true
+dependencies:
+  config:
+    - block_content.type.composite_block
+    - field.storage.block_content.field_paragraph
+    - paragraphs.paragraphs_type.slide
+    - paragraphs.paragraphs_type.slide_item
+  module:
+    - entity_reference_revisions
+id: block_content.composite_block.field_paragraph
+field_name: field_paragraph
+entity_type: block_content
+bundle: composite_block
+label: paragraph
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      slide: slide
+      slide_item: slide_item
+    negate: 1
+    target_bundles_drag_drop:
+      block_container:
+        weight: 17
+        enabled: false
+      block_fluid:
+        weight: 18
+        enabled: false
+      block_with_background:
+        weight: 19
+        enabled: false
+      container:
+        weight: 20
+        enabled: false
+      gallery:
+        weight: 21
+        enabled: false
+      image:
+        weight: 22
+        enabled: false
+      link:
+        weight: 23
+        enabled: false
+      slide:
+        weight: 24
+        enabled: true
+      slide_item:
+        weight: 26
+        enabled: true
+      slider:
+        weight: 25
+        enabled: false
+      text:
+        weight: 27
+        enabled: false
+      text_container:
+        weight: 28
+        enabled: false
+      text_image:
+        weight: 29
+        enabled: false
+      title_caption:
+        weight: 30
+        enabled: false
+      webform:
+        weight: 31
+        enabled: false
+      wrapper:
+        weight: 32
+        enabled: false
+field_type: entity_reference_revisions

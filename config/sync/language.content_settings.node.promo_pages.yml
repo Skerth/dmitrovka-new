@@ -1,0 +1,11 @@
+uuid: ab598e70-8ab5-40d3-b2e9-691af61962f6
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.promo_pages
+id: node.promo_pages
+target_entity_type_id: node
+target_bundle: promo_pages
+default_langcode: site_default
+language_alterable: false

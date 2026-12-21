@@ -1,0 +1,25 @@
+uuid: 81cedaaa-1c38-4a1e-b167-60821e0a92d3
+langcode: ru
+status: true
+dependencies:
+  config:
+    - system.menu.main
+  module:
+    - system
+  theme:
+    - mri
+id: mri_main_menu
+theme: mri
+region: nav_main
+weight: -1
+provider: null
+plugin: 'system_menu_block:main'
+settings:
+  id: 'system_menu_block:main'
+  label: ' Основная навигация'
+  label_display: visible
+  provider: system
+  level: 1
+  depth: null
+  expand_all_items: false
+visibility: {  }

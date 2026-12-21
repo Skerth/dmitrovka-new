@@ -1,0 +1,29 @@
+uuid: 36f33a16-18d1-44d9-99e0-9e63139627c3
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_media_insert
+    - media.type.images
+    - node.type.service
+id: node.service.field_media_insert
+field_name: field_media_insert
+entity_type: node
+bundle: service
+label: 'Вставка медиа'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      images: images
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: true
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,13 @@
+uuid: 7af02dfe-aea2-4172-abaa-f4ac39aa3417
+langcode: ru
+status: false
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: ElrtInxGjZd7GaapJ5O9n-ugi2hG2IxFivtgn0tHOsk
+id: node.full
+label: 'Полная версия'
+description: ''
+targetEntityType: node
+cache: true

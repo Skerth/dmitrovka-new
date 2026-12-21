@@ -1,0 +1,18 @@
+uuid: e6f8c2c2-4c00-4668-9174-843cf6fcab78
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.prays_list
+id: node.prays_list.title
+field_name: title
+entity_type: node
+bundle: prays_list
+label: Наименование
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

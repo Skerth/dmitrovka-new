@@ -1,0 +1,7 @@
+uuid: 5f188cd9-13a1-457c-82b7-5e22736f1df1
+langcode: ru
+status: true
+dependencies: {  }
+id: node__doctor
+label: 'Content: Врач'
+tags: {  }

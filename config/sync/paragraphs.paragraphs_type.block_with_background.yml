@@ -1,0 +1,10 @@
+uuid: dab4918c-420c-44ec-a152-f3a3ff27a29f
+langcode: ru
+status: true
+dependencies: {  }
+id: block_with_background
+label: 'Блок с фоном'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

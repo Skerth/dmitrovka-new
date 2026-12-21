@@ -1,0 +1,21 @@
+uuid: 2266104a-ba73-4dfd-adb1-17ef76da096c
+langcode: ru
+status: true
+dependencies: {  }
+name: main_article_image
+label: 'Главное изображение статьи'
+effects:
+  8b31b699-9429-4ba1-90eb-9f154d31a0ae:
+    uuid: 8b31b699-9429-4ba1-90eb-9f154d31a0ae
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 750
+      height: 450
+      anchor: center-center
+  f13975de-2469-4bb1-b8bf-64570fb8ba26:
+    uuid: f13975de-2469-4bb1-b8bf-64570fb8ba26
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

@@ -1,0 +1,26 @@
+uuid: 86144354-7a9f-4fdb-b863-98b854c32564
+langcode: ru
+status: true
+dependencies:
+  enforced:
+    module:
+      - media_library
+_core:
+  default_config_hash: 7qJqToD1OQLAyeswpmg7M0LRxQlw1URQkJDWUJCnmR8
+name: media_library
+label: 'Миниатюра библиотеки медиа (220×220)'
+effects:
+  75b076a8-1234-4b42-85db-bf377c4d8d5f:
+    uuid: 75b076a8-1234-4b42-85db-bf377c4d8d5f
+    id: image_scale
+    weight: 0
+    data:
+      width: 220
+      height: 220
+      upscale: false
+  ae1db89e-13b6-4f2a-932f-78f34c70da46:
+    uuid: ae1db89e-13b6-4f2a-932f-78f34c70da46
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

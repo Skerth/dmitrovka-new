@@ -1,0 +1,10 @@
+uuid: 2e3b8466-dadb-4dc6-83ec-2b4efb532bde
+langcode: ru
+status: true
+dependencies: {  }
+id: block_container
+label: Блок
+icon_uuid: null
+icon_default: null
+description: 'Выводит блок'
+behavior_plugins: {  }

@@ -1,0 +1,23 @@
+uuid: 1339637f-5861-453b-8c54-f4e30bad758f
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.doctor
+  module:
+    - node
+id: node_doctor
+label: '[node] Врач'
+type: 'canonical_entities:node'
+pattern: '/o-nas/vrachi/[node:title]'
+selection_criteria:
+  1f884d26-8d7b-4b40-a052-14af0432dd38:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      doctor: doctor
+selection_logic: and
+weight: -5
+relationships: {  }

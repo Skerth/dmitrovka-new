@@ -1,0 +1,21 @@
+uuid: b9b6177a-40b7-4fd2-b78b-25b12c29d242
+langcode: ru
+status: true
+dependencies: {  }
+name: mini_article_image
+label: 'Мини изображение статьи'
+effects:
+  25ebbbac-06f4-4790-b298-b69288bc45ee:
+    uuid: 25ebbbac-06f4-4790-b298-b69288bc45ee
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 80
+      height: 80
+      anchor: center-center
+  00fb19fa-5a7a-4d46-94a6-d62411465da5:
+    uuid: 00fb19fa-5a7a-4d46-94a6-d62411465da5
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

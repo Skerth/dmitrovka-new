@@ -1,0 +1,29 @@
+uuid: 21415ff7-5531-442b-ba03-2694f850ca2c
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_media_insert
+    - media.type.images
+    - paragraphs.paragraphs_type.media_insert
+id: paragraph.media_insert.field_media_insert
+field_name: field_media_insert
+entity_type: paragraph
+bundle: media_insert
+label: media_insert
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      images: images
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

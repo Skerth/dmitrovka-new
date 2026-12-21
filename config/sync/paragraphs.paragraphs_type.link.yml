@@ -1,0 +1,10 @@
+uuid: cc02ea34-3bc7-4cff-810d-fac70ca5bf71
+langcode: ru
+status: true
+dependencies: {  }
+id: link
+label: Ссылка
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

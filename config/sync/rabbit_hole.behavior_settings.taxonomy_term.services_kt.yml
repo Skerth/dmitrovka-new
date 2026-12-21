@@ -1,0 +1,13 @@
+uuid: 7eb67755-af29-47c0-8571-1177d17c5604
+langcode: ru
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.services_kt
+id: taxonomy_term.services_kt
+targetEntityType: taxonomy_term
+bundle: services_kt
+action: display_page
+no_bypass: false
+bypass_message: false
+configuration: {  }

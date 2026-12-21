@@ -1,0 +1,21 @@
+uuid: 8dec2048-55af-4d07-a0b9-bbb074f71fda
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title
+    - paragraphs.paragraphs_type.slide
+  module:
+    - text
+id: paragraph.slide.field_title
+field_name: field_title
+entity_type: paragraph
+bundle: slide
+label: 'Название слайда'
+description: 'Текст из этого поля будет вставлен в атриубута data-slide-name'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text

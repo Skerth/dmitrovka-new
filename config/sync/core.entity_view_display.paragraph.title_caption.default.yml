@@ -1,0 +1,48 @@
+uuid: 72427a41-8c36-4a9d-b0e6-063214f88ff5
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.title_caption.field_caption
+    - field.field.paragraph.title_caption.field_class
+    - field.field.paragraph.title_caption.field_tag
+    - field.field.paragraph.title_caption.field_title
+    - paragraphs.paragraphs_type.title_caption
+  module:
+    - options
+    - text
+id: paragraph.title_caption.default
+targetEntityType: paragraph
+bundle: title_caption
+mode: default
+content:
+  field_caption:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_class:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_tag:
+    type: list_key
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_title:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden: {  }

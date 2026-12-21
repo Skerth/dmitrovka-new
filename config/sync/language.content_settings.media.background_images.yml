@@ -1,0 +1,11 @@
+uuid: 7a8bf291-1572-4c45-a7d1-74e492385085
+langcode: ru
+status: true
+dependencies:
+  config:
+    - media.type.background_images
+id: media.background_images
+target_entity_type_id: media
+target_bundle: background_images
+default_langcode: site_default
+language_alterable: false

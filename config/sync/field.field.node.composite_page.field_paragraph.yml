@@ -1,0 +1,41 @@
+uuid: 8c21c8a9-051f-405e-a5ab-7b4b9ed2c73d
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_paragraph
+    - node.type.composite_page
+  module:
+    - entity_reference_revisions
+id: node.composite_page.field_paragraph
+field_name: field_paragraph
+entity_type: node
+bundle: composite_page
+label: Содержимое
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles: null
+    negate: 1
+    target_bundles_drag_drop:
+      block_container:
+        weight: 6
+        enabled: false
+      slide_item:
+        weight: 8
+        enabled: false
+      slider:
+        weight: 7
+        enabled: false
+      text:
+        weight: 9
+        enabled: false
+      text_container:
+        weight: 10
+        enabled: false
+field_type: entity_reference_revisions

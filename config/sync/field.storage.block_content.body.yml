@@ -1,0 +1,21 @@
+uuid: 458c4b2b-bab9-4ede-af3a-d3fd57514af6
+langcode: ru
+status: true
+dependencies:
+  module:
+    - block_content
+    - text_with_summary
+_core:
+  default_config_hash: eS0snV_L3dx9shtWRTzm5eblwOJ7qKWC9IE-4GMTDFc
+id: block_content.body
+field_name: body
+entity_type: block_content
+type: text_with_summary
+settings: {  }
+module: text_with_summary
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: true
+custom_storage: false

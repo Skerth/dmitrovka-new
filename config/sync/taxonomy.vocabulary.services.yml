@@ -1,0 +1,9 @@
+uuid: 35b8779c-ba5c-4de0-b557-64e3ac2cf1cd
+langcode: ru
+status: true
+dependencies: {  }
+name: 'Услуги МРТ'
+vid: services
+description: 'Услуги МРТ центра'
+weight: 0
+new_revision: false

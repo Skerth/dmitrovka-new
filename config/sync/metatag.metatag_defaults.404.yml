@@ -1,0 +1,11 @@
+uuid: 4e84b0da-e1ef-48ff-a54b-dec4bbd0452f
+langcode: ru
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: puBstSLDz8mbaWU357zaqQDBGMGsJzG0j-TQNQkjg20
+id: '404'
+label: '404 страница не найдена'
+tags:
+  canonical_url: '<none>'
+  shortlink: '<none>'

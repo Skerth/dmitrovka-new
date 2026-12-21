@@ -1,0 +1,14 @@
+uuid: ad0c1dd8-cb68-4678-a17c-898f53d19e8b
+langcode: ru
+status: true
+dependencies:
+  config:
+    - user.role.sync
+  module:
+    - user
+id: user_remove_role_action.sync
+label: 'Удалить роль Sync из выбранных пользователей'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: sync

@@ -1,0 +1,8 @@
+uuid: 8fcdb2f9-1010-4927-a1cd-028083fedb6f
+langcode: ru
+status: true
+dependencies: {  }
+id: custom_block
+label: 'Произвольный блок'
+revision: false
+description: ''

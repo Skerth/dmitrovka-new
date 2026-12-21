@@ -1,0 +1,47 @@
+uuid: 4ee4a3e3-1ed6-4b18-9c89-7b8eee822d50
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.block_with_background.field_class
+    - field.field.paragraph.block_with_background.field_image
+    - field.field.paragraph.block_with_background.field_paragraphs
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.block_with_background
+  module:
+    - entity_reference_revisions
+    - image
+id: paragraph.block_with_background.default
+targetEntityType: paragraph
+bundle: block_with_background
+mode: default
+content:
+  field_class:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_image:
+    type: image_image
+    weight: 1
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_paragraphs:
+    type: entity_reference_revisions_autocomplete
+    weight: 3
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

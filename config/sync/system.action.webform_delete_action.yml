@@ -1,0 +1,11 @@
+uuid: 942a677f-2628-4ff4-98a5-0c19c6f1d72e
+langcode: ru
+status: true
+dependencies:
+  module:
+    - webform
+id: webform_delete_action
+label: 'Delete webform'
+type: webform
+plugin: webform_delete_action
+configuration: {  }

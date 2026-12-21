@@ -1,0 +1,25 @@
+uuid: 1c0d80ec-ce92-4220-b80b-c1618eedcbc7
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.node.field_node
+    - paragraphs.paragraphs_type.node
+id: paragraph.node.default
+targetEntityType: paragraph
+bundle: node
+mode: default
+content:
+  field_node:
+    type: entity_reference_autocomplete
+    weight: 0
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

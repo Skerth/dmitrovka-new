@@ -1,0 +1,40 @@
+uuid: 4590329a-9678-44ea-af98-31c3af7a690b
+langcode: ru
+status: true
+dependencies:
+  module:
+    - eu_cookie_compliance
+    - media
+    - paragraphs_type_permissions
+    - system
+_core:
+  default_config_hash: j5zLMOdJBqC0bMvSdth5UebkprJB8g_2FXHqhfpJzow
+id: anonymous
+label: 'Анонимный пользователь'
+weight: 0
+is_admin: false
+permissions:
+  - 'access content'
+  - 'display eu cookie compliance popup'
+  - 'view media'
+  - 'view paragraph content advantages'
+  - 'view paragraph content block_container'
+  - 'view paragraph content block_fluid'
+  - 'view paragraph content block_with_background'
+  - 'view paragraph content container'
+  - 'view paragraph content gallery'
+  - 'view paragraph content image'
+  - 'view paragraph content link'
+  - 'view paragraph content media_insert'
+  - 'view paragraph content node'
+  - 'view paragraph content node_without_title'
+  - 'view paragraph content slide'
+  - 'view paragraph content slide_item'
+  - 'view paragraph content slider'
+  - 'view paragraph content text'
+  - 'view paragraph content text_container'
+  - 'view paragraph content text_image'
+  - 'view paragraph content title_caption'
+  - 'view paragraph content views'
+  - 'view paragraph content webform'
+  - 'view paragraph content wrapper'

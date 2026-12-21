@@ -1,0 +1,19 @@
+uuid: fdb31db7-8550-4feb-841f-5cea95400f89
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_class
+    - paragraphs.paragraphs_type.block_fluid
+id: paragraph.block_fluid.field_class
+field_name: field_class
+entity_type: paragraph
+bundle: block_fluid
+label: Class
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,20 @@
+uuid: 91dd1d34-5c43-4f51-80d6-a7b8b4145d73
+langcode: ru
+status: true
+dependencies:
+  module:
+    - media
+    - paragraphs
+id: paragraph.field_media_insert
+field_name: field_media_insert
+entity_type: paragraph
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

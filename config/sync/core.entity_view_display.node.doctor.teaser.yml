@@ -1,0 +1,39 @@
+uuid: a62aac75-9d76-4914-8db6-ecc7465dd65f
+langcode: ru
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.doctor.body
+    - field.field.node.doctor.field_doctor_photo
+    - field.field.node.doctor.field_meta_tags
+    - field.field.node.doctor.field_year_practice
+    - field.field.node.doctor.rabbit_hole__settings
+    - node.type.doctor
+  module:
+    - text_with_summary
+    - user
+id: node.doctor.teaser
+targetEntityType: node
+bundle: doctor
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_doctor_photo: true
+  field_meta_tags: true
+  field_year_practice: true
+  langcode: true
+  rabbit_hole__settings: true

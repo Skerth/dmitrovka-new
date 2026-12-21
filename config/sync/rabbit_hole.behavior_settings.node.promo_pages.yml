@@ -1,0 +1,13 @@
+uuid: 15fea69e-8b5f-4df0-aec5-55b706b4eb37
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.promo_pages
+id: node.promo_pages
+targetEntityType: node
+bundle: promo_pages
+action: display_page
+no_bypass: false
+bypass_message: false
+configuration: {  }

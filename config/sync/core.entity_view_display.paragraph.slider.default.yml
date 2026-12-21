@@ -1,0 +1,28 @@
+uuid: 29880d6b-082c-4d8e-8e51-03808f4079e0
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.slider.field_data_attributes
+    - field.field.paragraph.slider.field_paragraphs
+    - field.field.paragraph.slider.field_slide_item
+    - paragraphs.paragraphs_type.slider
+  module:
+    - entity_reference_revisions
+id: paragraph.slider.default
+targetEntityType: paragraph
+bundle: slider
+mode: default
+content:
+  field_slide_item:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_data_attributes: true
+  field_paragraphs: true

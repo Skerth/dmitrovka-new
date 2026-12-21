@@ -1,0 +1,10 @@
+uuid: 1bbc935b-70db-4d62-8443-df97a34b1e40
+langcode: ru
+status: true
+dependencies: {  }
+id: wrapper
+label: Обертка
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

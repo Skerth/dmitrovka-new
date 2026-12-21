@@ -1,0 +1,33 @@
+uuid: d288cdb7-d829-43f4-9e71-0c1a28db564b
+langcode: ru
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.media_library
+    - field.field.media.background_images.field_media_image
+    - image.style.medium
+    - media.type.background_images
+  module:
+    - image
+id: media.background_images.media_library
+targetEntityType: media
+bundle: background_images
+mode: media_library
+content:
+  thumbnail:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: medium
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  created: true
+  field_media_image: true
+  langcode: true
+  name: true
+  uid: true

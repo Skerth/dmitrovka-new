@@ -1,0 +1,32 @@
+uuid: 24ded8fc-77df-4f54-956b-a19b5ca04019
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.slide_item.field_slide_bg
+    - field.field.paragraph.slide_item.field_slide_text
+    - paragraphs.paragraphs_type.slide_item
+  module:
+    - text
+id: paragraph.slide_item.default
+targetEntityType: paragraph
+bundle: slide_item
+mode: default
+content:
+  field_slide_bg:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_slide_text:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

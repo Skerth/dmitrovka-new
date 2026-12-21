@@ -1,0 +1,23 @@
+uuid: fbcda2ea-07e5-42af-81f3-10090bf03f7f
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_service_any_town
+    - node.type.service
+id: node.service.field_service_any_town
+field_name: field_service_any_town
+entity_type: node
+bundle: service
+label: 'Другой город'
+description: 'Обязательно ставится, если услуга принадлежит к другому городу или району, например "МРТ в Бирюлево". Это необходимо, чтобы соединить услугу с главной страницей "МРТ на Дмитровском шоссе". Чтобы желающие имели возможность увидеть маршрут от Бирюлево.'
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Вкл
+  off_label: Выкл
+field_type: boolean

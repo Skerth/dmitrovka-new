@@ -1,0 +1,17 @@
+uuid: 411f3440-c856-48cb-bcec-5158b65a5637
+langcode: ru
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: Промо-страница
+type: promo_pages
+description: 'Страницы для продвижения сайта по регионам и услугам.'
+help: null
+new_revision: false
+preview_mode: 0
+display_submitted: false

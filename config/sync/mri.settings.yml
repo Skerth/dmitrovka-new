@@ -1,0 +1,53 @@
+features:
+  node_user_picture: false
+  comment_user_picture: true
+  comment_user_verification: true
+  favicon: 1
+logo:
+  use_default: 1
+favicon:
+  use_default: 0
+  path: themes/custom/mri/favicon.svg
+  mimetype: image/svg+xml
+mri_settings:
+  theme_appearance:
+    color_scheme: light
+  site_name: 'на Дмитровском шоссе'
+  company_name: 'ООО «СКАН-Д»'
+  license: '№ Л041-01137-77/00363239 от 18 февраля 2020'
+  how_to_get:
+    value: '<a href="/kontakty#how-to-get" class="how-to-get" title="Как пройти от метро Лианозово">250 м от метро «Лианозово»</a>'
+    format: html
+  footer:
+    nav_site:
+      value: "<ul class=\"footer__menu\">\r\n  <li class=\"footer__menu-item\"><a class=\"footer__menu-link\" href=\"#\">МРТ</a></li>\r\n  <li class=\"footer__menu-item\"><a class=\"footer__menu-link\" href=\"#\">Открытый МРТ</a></li>\r\n  <li class=\"footer__menu-item\"><a class=\"footer__menu-link\" href=\"#\">КТ</a></li>\r\n  <li class=\"footer__menu-item\"><a class=\"footer__menu-link\" href=\"#\">Цены</a></li>\r\n  <li class=\"footer__menu-item\"><a class=\"footer__menu-link\" href=\"#\">Врачи</a></li>\r\n  <li class=\"footer__menu-item\"><a class=\"footer__menu-link\" href=\"#\">О центре</a></li>\r\n  <li class=\"footer__menu-item\"><a class=\"footer__menu-link\" href=\"#\">Контакты</a></li>\r\n</ul>"
+      format: html
+    nav_patients:
+      value: "<ul class=\"footer__menu\">\r\n  <li class=\"footer__menu-item\"><a class=\"footer__menu-link\" href=\"#\">Комплексные программы</a></li>\r\n  <li class=\"footer__menu-item\"><a class=\"footer__menu-link\" href=\"#\">Подготовка и вопросы</a></li>\r\n  <li class=\"footer__menu-item\"><a class=\"footer__menu-link\" href=\"#\">Скидки</a></li>\r\n  <li class=\"footer__menu-item\"><a class=\"footer__menu-link\" href=\"#\">Второе мнение</a></li>\r\n  <li class=\"footer__menu-item\"><a class=\"footer__menu-link\" href=\"#\">ДМС</a></li>\r\n  <li class=\"footer__menu-item\"><a class=\"footer__menu-link\" href=\"#\">Налоговый вычет</a></li>\r\n  <li class=\"footer__menu-item\"><a class=\"footer__menu-link\" href=\"#\">Документы и лицензия</a></li>\r\n</ul>"
+      format: html
+    legal:
+      value: 'Медицинские услуги оказывает ООО «СКАН-Д». ОГРН 1195081053265, ИНН 5017120714. Юридический адрес: 143500, Московская обл., г. Истра, ул. Ленина, д. 6, офис 1/этаж 1.'
+      format: html
+    legal_links:
+      value: "<a href=\"/politika-konfidencialnosti\">Политика конфиденциальности</a>\r\n<a href=\"/soglasie-na-obrabotku-personalnykh-dannykh\">Согласие на обработку персональных данных</a>\r\n<a href=\"/polzovatelskoe-soglashenie\">Пользовательское соглашение</a>\r\n<a href=\"/politika-ispolzovaniya-faylov-cookie\">Файлы cookie</a>\r\n"
+      format: html
+  contacts:
+    tel: '+74950328077'
+    phone: '+7 (495) 032-80-77'
+    email: mrtdegunino@mail.ru
+    max_chat: 'https://max.ru/u/f9LHodD0cOKvQB_kzz2AeMzHiGJCr51iipOVjBVl7UQy09O_353m1I9_PJM'
+    dzen: 'https://dzen.ru/dobroskan'
+    vk: 'https://vk.ru/mrtktdmitr'
+    ok: ''
+  address:
+    postal_code: '127411'
+    addressCountry: RU
+    addressLocality: Москва
+    streetAddress: 'Дмитровское шоссе 157, стр. 5'
+    hours: 'Ежедневно 9:00–22:00'
+  yandex:
+    id_yandex: '57584686'
+    apikey_ya_map: 4dfded66-e697-4d2f-89b6-26227305b99b
+    all_map_objects:
+      value: ''
+      format: html

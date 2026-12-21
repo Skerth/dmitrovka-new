@@ -1,0 +1,58 @@
+uuid: d0b3793c-31bd-45e3-afe2-482d5f9682ad
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_paragraphs
+    - paragraphs.paragraphs_type.block_fluid
+    - paragraphs.paragraphs_type.slide
+  module:
+    - entity_reference_revisions
+id: paragraph.block_fluid.field_paragraphs
+field_name: field_paragraphs
+entity_type: paragraph
+bundle: block_fluid
+label: Содержимое
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      slide: slide
+    negate: 1
+    target_bundles_drag_drop:
+      block_fluid:
+        weight: 7
+        enabled: false
+      block_with_background:
+        weight: 8
+        enabled: false
+      container:
+        weight: 9
+        enabled: false
+      link:
+        weight: 14
+        enabled: false
+      slide:
+        weight: 15
+        enabled: true
+      slider:
+        weight: 16
+        enabled: false
+      text:
+        weight: 10
+        enabled: false
+      text_image:
+        weight: 11
+        enabled: false
+      title_caption:
+        weight: 19
+        enabled: false
+      wrapper:
+        weight: 12
+        enabled: false
+field_type: entity_reference_revisions

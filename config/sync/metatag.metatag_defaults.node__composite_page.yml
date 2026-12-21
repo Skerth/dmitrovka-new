@@ -1,0 +1,7 @@
+uuid: 79bc5925-643b-48ec-9fe1-18a4507f4ce9
+langcode: ru
+status: true
+dependencies: {  }
+id: node__composite_page
+label: 'Content: Составная страница'
+tags: {  }

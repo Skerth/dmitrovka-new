@@ -1,0 +1,79 @@
+uuid: d7e0ff00-8684-458b-8b72-00e71b09c5d3
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_paragraph
+    - node.type.promo_pages
+    - paragraphs.paragraphs_type.slide
+  module:
+    - entity_reference_revisions
+id: node.promo_pages.field_paragraph
+field_name: field_paragraph
+entity_type: node
+bundle: promo_pages
+label: Содержимое
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      slide: slide
+    negate: 1
+    target_bundles_drag_drop:
+      block_container:
+        weight: 18
+        enabled: false
+      block_fluid:
+        weight: 19
+        enabled: false
+      block_with_background:
+        weight: 20
+        enabled: false
+      container:
+        weight: 21
+        enabled: false
+      gallery:
+        weight: 22
+        enabled: false
+      image:
+        weight: 23
+        enabled: false
+      link:
+        weight: 24
+        enabled: false
+      slide:
+        weight: 25
+        enabled: true
+      slide_item:
+        weight: 27
+        enabled: false
+      slider:
+        weight: 26
+        enabled: false
+      text:
+        weight: 28
+        enabled: false
+      text_container:
+        weight: 29
+        enabled: false
+      text_image:
+        weight: 30
+        enabled: false
+      title_caption:
+        weight: 31
+        enabled: false
+      views:
+        weight: 32
+        enabled: false
+      webform:
+        weight: 33
+        enabled: false
+      wrapper:
+        weight: 34
+        enabled: false
+field_type: entity_reference_revisions

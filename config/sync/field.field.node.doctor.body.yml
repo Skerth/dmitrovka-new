@@ -1,0 +1,24 @@
+uuid: 3ab7d2fb-38af-422f-8f50-c6cdef48c3dd
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.doctor
+  module:
+    - text_with_summary
+id: node.doctor.body
+field_name: body
+entity_type: node
+bundle: doctor
+label: 'Описание доктора'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

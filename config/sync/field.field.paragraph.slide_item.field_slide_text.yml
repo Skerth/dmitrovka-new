@@ -1,0 +1,21 @@
+uuid: b5151db1-e8de-4528-bea4-ba06b99fbf87
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_slide_text
+    - paragraphs.paragraphs_type.slide_item
+  module:
+    - text
+id: paragraph.slide_item.field_slide_text
+field_name: field_slide_text
+entity_type: paragraph
+bundle: slide_item
+label: slide_text
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

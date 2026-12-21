@@ -1,0 +1,19 @@
+uuid: 5c8e7e6a-edba-4f75-994d-16863c7f43bf
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_service_price_head
+    - node.type.service
+id: node.service.field_service_price_head
+field_name: field_service_price_head
+entity_type: node
+bundle: service
+label: 'Заголовок прайса'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

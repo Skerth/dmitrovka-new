@@ -1,0 +1,11 @@
+uuid: dcba29d1-6fec-4553-884f-ec9476d5f0e1
+langcode: ru
+status: true
+dependencies:
+  config:
+    - media.type.images
+id: media.images
+target_entity_type_id: media
+target_bundle: images
+default_langcode: site_default
+language_alterable: false

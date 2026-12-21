@@ -1,0 +1,15 @@
+uuid: 5f4969d7-d482-41a1-85cc-1232ad9646c4
+langcode: ru
+status: true
+dependencies: {  }
+name: doctor_photo_list
+label: 'Фото доктора в списке'
+effects:
+  60316e8b-d6d8-4755-bbc5-e57b2e0ba30a:
+    uuid: 60316e8b-d6d8-4755-bbc5-e57b2e0ba30a
+    id: image_scale
+    weight: 1
+    data:
+      width: 190
+      height: null
+      upscale: false

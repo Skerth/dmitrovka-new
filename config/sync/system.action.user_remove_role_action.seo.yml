@@ -1,0 +1,14 @@
+uuid: 9a513d6e-63d7-453c-a9d4-c12fb38b4a69
+langcode: ru
+status: true
+dependencies:
+  config:
+    - user.role.seo
+  module:
+    - user
+id: user_remove_role_action.seo
+label: 'Удалить роль SEO из выбранных пользователей'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: seo

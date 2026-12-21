@@ -1,0 +1,24 @@
+uuid: 6d7cd432-f8e5-4e6d-bfc6-7027689bee13
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.webform.field_webform
+    - paragraphs.paragraphs_type.webform
+  module:
+    - webform
+id: paragraph.webform.default
+targetEntityType: paragraph
+bundle: webform
+mode: default
+content:
+  field_webform:
+    type: webform_entity_reference_entity_view
+    label: hidden
+    settings:
+      source_entity: true
+      lazy: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

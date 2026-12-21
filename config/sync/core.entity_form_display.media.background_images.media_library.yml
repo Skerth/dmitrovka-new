@@ -1,0 +1,38 @@
+uuid: 86779e3f-05db-42b4-93d9-9e2ab73ca210
+langcode: ru
+status: true
+dependencies:
+  config:
+    - core.entity_form_mode.media.media_library
+    - field.field.media.background_images.field_media_image
+    - image.style.thumbnail
+    - media.type.background_images
+  module:
+    - image
+id: media.background_images.media_library
+targetEntityType: media
+bundle: background_images
+mode: media_library
+content:
+  field_media_image:
+    type: image_image
+    weight: 5
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  name:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  langcode: true
+  path: true
+  status: true
+  uid: true

@@ -1,0 +1,22 @@
+uuid: e3bb124c-6294-414a-8603-fc029a47c8ff
+langcode: ru
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: pIPgrAC82wE2GAk1mOv2UvMYv71YQe4VT8667QIYdvI
+id: ethnicity
+label: 'Этническая принадлежность'
+category: Демографический
+likert: false
+options: |
+  Caucasian: Европеоид
+  'Latino/Hispanic': 'Латиноамериканец/испаноязычный'
+  'Middle Eastern': 'Ближневосточное происхождение'
+  African: Африканец
+  Caribbean: Выходец с Карибских островов
+  'South Asian': 'Выходец из Южной Азии'
+  'East Asian': 'Выходец из Восточной Азии'
+  Mixed: Смешанное происхождение

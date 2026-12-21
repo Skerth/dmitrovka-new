@@ -1,0 +1,19 @@
+uuid: 8327fe0b-e9ef-4503-841a-faddf5b2cc46
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_class
+    - paragraphs.paragraphs_type.container
+id: paragraph.container.field_class
+field_name: field_class
+entity_type: paragraph
+bundle: container
+label: Class
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

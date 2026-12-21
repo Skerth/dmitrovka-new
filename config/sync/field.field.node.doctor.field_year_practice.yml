@@ -1,0 +1,23 @@
+uuid: 2d4bc0d8-deeb-4c25-9ab7-339ddc45e5a3
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_year_practice
+    - node.type.doctor
+id: node.doctor.field_year_practice
+field_name: field_year_practice
+entity_type: node
+bundle: doctor
+label: 'Год начала практики'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

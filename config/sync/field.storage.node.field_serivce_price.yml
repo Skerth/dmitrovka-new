@@ -1,0 +1,19 @@
+uuid: 0f4c4112-b3fa-4fed-84b5-d0058c294a68
+langcode: ru
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_serivce_price
+field_name: field_serivce_price
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

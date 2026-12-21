@@ -1,0 +1,53 @@
+uuid: 5499211d-f775-4840-bab3-1ebf8684c9a8
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.services_kt.field_meta_tags
+    - field.field.taxonomy_term.services_kt.field_min_price
+    - field.field.taxonomy_term.services_kt.field_service_icon
+    - field.field.taxonomy_term.services_kt.field_service_price
+    - field.field.taxonomy_term.services_kt.field_service_price_head
+    - field.field.taxonomy_term.services_kt.field_service_text
+    - field.field.taxonomy_term.services_kt.field_service_title_list
+    - field.field.taxonomy_term.services_kt.rabbit_hole__settings
+    - taxonomy.vocabulary.services_kt
+  module:
+    - entity_reference_revisions
+    - layout_builder
+    - metatag
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+id: taxonomy_term.services_kt.default
+targetEntityType: taxonomy_term
+bundle: services_kt
+mode: default
+content:
+  field_meta_tags:
+    type: metatag_empty_formatter
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_service_text:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  description: true
+  field_min_price: true
+  field_service_icon: true
+  field_service_price: true
+  field_service_price_head: true
+  field_service_title_list: true
+  langcode: true
+  layout_builder__layout: true
+  rabbit_hole__settings: true

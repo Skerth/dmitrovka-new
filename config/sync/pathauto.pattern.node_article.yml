@@ -1,0 +1,23 @@
+uuid: 7a447fb4-f961-4ea3-a187-66e729d603ca
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.article
+  module:
+    - node
+id: node_article
+label: '[node] Статья'
+type: 'canonical_entities:node'
+pattern: '/stati/[node:title]'
+selection_criteria:
+  50f5294f-2e63-4c8b-a1c6-b7962649809b:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      article: article
+selection_logic: and
+weight: -5
+relationships: {  }

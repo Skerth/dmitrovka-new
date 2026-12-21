@@ -1,0 +1,21 @@
+uuid: 365503ba-446b-4b41-8fe8-4c13990d94e7
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_tags
+    - node.type.promo_pages
+  module:
+    - metatag
+id: node.promo_pages.field_meta_tags
+field_name: field_meta_tags
+entity_type: node
+bundle: promo_pages
+label: meta_tags
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

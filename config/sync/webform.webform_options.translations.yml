@@ -1,0 +1,14 @@
+uuid: 780dde43-d844-467f-9ea8-10aef1866f10
+langcode: ru
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: Mb_L3vE-0IBZH5s2rjpk2LNn0QHClQP9AARQdCmVLt4
+id: translations
+label: Переводы
+category: Язык
+likert: false
+options: ''

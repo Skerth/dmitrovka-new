@@ -1,0 +1,19 @@
+uuid: 8ee46246-0d71-44e6-8337-a7738fb742db
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_class
+    - paragraphs.paragraphs_type.title_caption
+id: paragraph.title_caption.field_class
+field_name: field_class
+entity_type: paragraph
+bundle: title_caption
+label: Class
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

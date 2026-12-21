@@ -1,0 +1,40 @@
+uuid: 2c62f264-ef6b-4091-9e01-d4ea7cc762db
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.slide_item.field_slide_bg
+    - field.field.paragraph.slide_item.field_slide_text
+    - paragraphs.paragraphs_type.slide_item
+  module:
+    - media_library
+    - text
+id: paragraph.slide_item.default
+targetEntityType: paragraph
+bundle: slide_item
+mode: default
+content:
+  field_slide_bg:
+    type: media_library_widget
+    weight: 1
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_slide_text:
+    type: text_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 15
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

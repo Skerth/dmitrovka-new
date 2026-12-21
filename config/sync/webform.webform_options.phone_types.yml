@@ -1,0 +1,17 @@
+uuid: 0cd83970-6859-498a-94fc-01410128edc2
+langcode: ru
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: LkO63Zl2cP_l9YdjzWI8dWoD9uD0pytkPiUiUM2bo9A
+id: phone_types
+label: 'Тип телефона'
+category: Демографический
+likert: false
+options: |
+  Home: Домашний
+  Office: Рабочий
+  Cell: Мобильный

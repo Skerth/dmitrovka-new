@@ -1,0 +1,19 @@
+uuid: ec2435af-d35a-4808-9e4b-c955b26b3979
+langcode: ru
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: 8MCmsz_csdJkVItxI8g_s4zp2PM285YqCy_gWTzOLPw
+id: employment_status
+label: 'Статус занятости'
+category: Демографический
+likert: false
+options: |
+  'Full Time': 'Полная занятость'
+  'Part Time': 'Частичная занятость'
+  'Military': 'Военная служба'
+  Unemployed: Безработный
+  Retired: Пенсионер

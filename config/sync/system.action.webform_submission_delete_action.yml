@@ -1,0 +1,13 @@
+uuid: 5020df07-6fed-493f-b5f1-61079de5871d
+langcode: ru
+status: true
+dependencies:
+  module:
+    - webform
+_core:
+  default_config_hash: TBnl4vapW7sy5bRi7TcF-ueJnvz7aZNLif95ifvhfTQ
+id: webform_submission_delete_action
+label: 'Удалить отправление'
+type: webform_submission
+plugin: webform_submission_delete_action
+configuration: {  }

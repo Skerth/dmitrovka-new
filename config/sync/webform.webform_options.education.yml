@@ -1,0 +1,18 @@
+uuid: f70c3cf9-e8b0-4dda-9643-8d77fdef010d
+langcode: ru
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: mII4acOv33s-j8PINywrCag4OITbeJGxdPO373dnHHw
+id: education
+label: Обучение
+category: Демографический
+likert: false
+options: |
+  High School: Средняя школа
+  Associate Degree: Ассоциированная степень
+  Graduate or Professional Degree: Степень магистра или профессиональная степень
+  Some College: Незаконченное высшее образование

@@ -1,0 +1,10 @@
+uuid: 407223d7-2360-4644-82a9-5a32c2ba5f1c
+langcode: ru
+status: true
+dependencies: {  }
+id: text_image
+label: 'Текст и изображение'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

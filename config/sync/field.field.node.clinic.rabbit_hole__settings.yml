@@ -1,0 +1,21 @@
+uuid: 839eed29-5b55-49dc-8409-216b4c2b00e0
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.rabbit_hole__settings
+    - node.type.clinic
+  module:
+    - rabbit_hole
+id: node.clinic.rabbit_hole__settings
+field_name: rabbit_hole__settings
+entity_type: node
+bundle: clinic
+label: 'Rabbit Hole settings'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: rabbit_hole

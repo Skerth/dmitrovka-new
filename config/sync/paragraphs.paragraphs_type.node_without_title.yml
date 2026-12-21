@@ -1,0 +1,10 @@
+uuid: 61f9efe2-5f6e-4a3a-bd71-752e274de87c
+langcode: ru
+status: true
+dependencies: {  }
+id: node_without_title
+label: 'Node без заголовка'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

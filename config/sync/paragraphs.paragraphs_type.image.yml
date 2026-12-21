@@ -1,0 +1,10 @@
+uuid: eb04aaf6-4814-47fa-9bd7-734f708d2758
+langcode: ru
+status: true
+dependencies: {  }
+id: image
+label: Изображение
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

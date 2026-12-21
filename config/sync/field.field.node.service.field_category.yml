@@ -1,0 +1,31 @@
+uuid: 1694c4ef-122a-4462-93d9-33eb5a1deefc
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_category
+    - node.type.service
+    - taxonomy.vocabulary.services
+    - taxonomy.vocabulary.services_kt
+id: node.service.field_category
+field_name: field_category
+entity_type: node
+bundle: service
+label: Раздел
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      services_kt: services_kt
+      services: services
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: services_kt
+field_type: entity_reference

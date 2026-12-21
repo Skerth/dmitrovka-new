@@ -1,0 +1,23 @@
+uuid: c51d984c-c35d-4e70-8877-7a3190908412
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.promo_pages
+  module:
+    - node
+id: node_promo_pages
+label: '[node] Страницы для продвижения'
+type: 'canonical_entities:node'
+pattern: '/uslugi/[node:title]'
+selection_criteria:
+  126b4e1c-7b7c-4e2c-8514-5721eb8c518b:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      promo_pages: promo_pages
+selection_logic: and
+weight: -5
+relationships: {  }

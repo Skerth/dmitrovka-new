@@ -1,0 +1,35 @@
+uuid: b5fa2a09-394a-444a-a6c5-ba97cde540a1
+langcode: ru
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.clinic.field_clinic_address
+    - field.field.node.clinic.field_clinic_coords
+    - field.field.node.clinic.field_clinic_email
+    - field.field.node.clinic.field_clinic_phones
+    - field.field.node.clinic.field_clinic_site
+    - field.field.node.clinic.field_meta_tags
+    - field.field.node.clinic.rabbit_hole__settings
+    - node.type.clinic
+  module:
+    - user
+id: node.clinic.teaser
+targetEntityType: node
+bundle: clinic
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_clinic_address: true
+  field_clinic_coords: true
+  field_clinic_email: true
+  field_clinic_phones: true
+  field_clinic_site: true
+  field_meta_tags: true
+  langcode: true
+  rabbit_hole__settings: true

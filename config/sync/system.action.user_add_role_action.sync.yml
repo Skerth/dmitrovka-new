@@ -1,0 +1,14 @@
+uuid: f2ed4c83-a568-4894-b16b-b908c9012d87
+langcode: ru
+status: true
+dependencies:
+  config:
+    - user.role.sync
+  module:
+    - user
+id: user_add_role_action.sync
+label: 'Добавьте роль Sync выбранным пользователям'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: sync

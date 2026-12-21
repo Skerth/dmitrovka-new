@@ -1,0 +1,15 @@
+uuid: 566d485b-f6c2-4a2d-9eba-4c3baf44088b
+langcode: ru
+status: true
+dependencies: {  }
+name: doctor_photo
+label: 'Фото доктора'
+effects:
+  c9958da1-6c03-4751-a4a9-ef895f8c5a35:
+    uuid: c9958da1-6c03-4751-a4a9-ef895f8c5a35
+    id: image_scale
+    weight: 1
+    data:
+      width: 320
+      height: null
+      upscale: false

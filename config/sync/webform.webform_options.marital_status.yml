@@ -1,0 +1,18 @@
+uuid: 072e5bd9-b7c6-4049-aaba-f295956c9c13
+langcode: ru
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: cjVDbAE5BlopGrY-tfxsxMoyEibwBBNgdQwDdxOSkow
+id: marital_status
+label: 'Семейное положение'
+category: Демографический
+likert: false
+options: |
+  Single: Не женат/не замужем
+  Married: Женат/замужем
+  Divorced: В разводе
+  Widowed: Вдовец/вдова

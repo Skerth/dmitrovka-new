@@ -1,0 +1,34 @@
+uuid: 4108ae59-73ea-4d0b-ac6d-ad28476932f6
+langcode: ru
+status: true
+dependencies:
+  config:
+    - block_content.type.custom_block
+    - field.storage.block_content.field_block_text
+    - paragraphs.paragraphs_type.slider
+  module:
+    - entity_reference_revisions
+id: block_content.custom_block.field_block_text
+field_name: field_block_text
+entity_type: block_content
+bundle: custom_block
+label: block_text
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      slider: slider
+    negate: 0
+    target_bundles_drag_drop:
+      slide_item:
+        weight: 4
+        enabled: false
+      slider:
+        weight: 3
+        enabled: true
+field_type: entity_reference_revisions

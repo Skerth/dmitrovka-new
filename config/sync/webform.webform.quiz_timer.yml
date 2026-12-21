@@ -1,0 +1,649 @@
+uuid: af07587d-1b05-40ce-ba01-8498bc1df7b9
+langcode: ru
+status: open
+dependencies:
+  module:
+    - max_webform_handler
+weight: 0
+open: null
+close: null
+uid: 1
+template: false
+archive: false
+id: quiz_timer
+title: 'Квиз - выбор МРТ [по таймеру]'
+description: ''
+categories:
+  - quiz
+elements: |-
+  start:
+    '#type': webform_wizard_page
+    '#title': Start
+    '#next_button_label': Начать
+    start_info:
+      '#type': webform_markup
+      '#markup': '<div class="quiz-row"><div class="quiz-leftcol"><img src="/themes/custom/mri/images/quiz-mri.png" alt="Не знаете, какое исследование МРТ выбрать?"></div><div class="quiz-rightcol"><div class="fieldset-legend">Не знаете, какое исследование МРТ выбрать?</div><p>Поможем понять, какое МРТ лучше сделать и в каком центре за 3 простых шага.</p></div></div>'
+  step_1:
+    '#type': webform_wizard_page
+    '#title': 'Шаг 1'
+    '#prev_button_label': Назад
+    '#next_button_label': Далее
+    kakaya_oblast_bespokoit:
+      '#type': radios
+      '#title': 'Какая область Вас беспокоит?'
+      '#options':
+        Голова: Голова
+        Шея: Шея
+        Спина: Спина
+        'Внутренние органы': 'Внутренние органы'
+        Суставы: Суставы
+        'Органы малого таза': 'Органы малого таза'
+        'Я не знаю': 'Я не знаю'
+      '#required': true
+      '#wrapper_attributes':
+        class:
+          - organ-radios
+  step_2:
+    '#type': webform_wizard_page
+    '#title': 'Шаг 2'
+    '#prev_button_label': Назад
+    '#next_button_label': Далее
+    golova:
+      '#type': checkboxes
+      '#title': 'Что вас беспокоит сильнее всего?'
+      '#options':
+        'Головная боль': 'Головная боль'
+        Головокружение: Головокружение
+        Шум: Шум
+        Травма: Травма
+        'Подозрение на инсульт': 'Подозрение на инсульт'
+        'Подозрение на новообразование': 'Подозрение на новообразование'
+        Другое: Другое
+      '#required': true
+      '#states':
+        visible:
+          ':input[name="kakaya_oblast_bespokoit"]':
+            value: Голова
+      '#wrapper_attributes':
+        class:
+          - pain-checkbox
+    sheya:
+      '#type': checkboxes
+      '#title': 'Что вас беспокоит сильнее всего?'
+      '#options':
+        'Болевые ощущения': 'Болевые ощущения'
+        Головокружение: Головокружение
+        'Онемение рук/пальцев': 'Онемение рук/пальцев'
+        Травма: Травма
+        Другое: Другое
+      '#required': true
+      '#states':
+        visible:
+          ':input[name="kakaya_oblast_bespokoit"]':
+            value: Шея
+      '#wrapper_attributes':
+        class:
+          - pain-checkbox
+    spina:
+      '#type': checkboxes
+      '#title': 'Что вас беспокоит сильнее всего?'
+      '#options':
+        'Болевые ощущения': 'Болевые ощущения'
+        Скованность: Скованность
+        'Нарушение подвижности ног': 'Нарушение подвижности ног'
+        Травма: Травма
+        'Подозрение на новообразование': 'Подозрение на новообразование'
+        Другое: Другое
+      '#required': true
+      '#states':
+        visible:
+          ':input[name="kakaya_oblast_bespokoit"]':
+            value: Спина
+      '#wrapper_attributes':
+        class:
+          - pain-checkbox
+    vnutrennii_organy:
+      '#type': checkboxes
+      '#title': 'Что вас беспокоит сильнее всего?'
+      '#options':
+        'Болевые ощущения': 'Болевые ощущения'
+        Тошнота: Тошнота
+        'Подозрение на новообразование': 'Подозрение на новообразование'
+        Другое: Другое
+      '#required': true
+      '#states':
+        visible:
+          ':input[name="kakaya_oblast_bespokoit"]':
+            value: 'Внутренние органы'
+      '#wrapper_attributes':
+        class:
+          - pain-checkbox
+    sustavy:
+      '#type': checkboxes
+      '#title': 'Что вас беспокоит сильнее всего?'
+      '#options':
+        'Болевые ощущения': 'Болевые ощущения'
+        Травма: Травма
+        'Отёк или припухлость': 'отёк или припухлость'
+        Артрит: Артрит
+        Артроз: Артроз
+        Другое: Другое
+      '#required': true
+      '#states':
+        visible:
+          ':input[name="kakaya_oblast_bespokoit"]':
+            value: Суставы
+      '#wrapper_attributes':
+        class:
+          - pain-checkbox
+    organy_malogo_taza:
+      '#type': checkboxes
+      '#title': 'Что вас беспокоит сильнее всего?'
+      '#options':
+        'Проблемы с мочеиспусканием': 'Проблемы с мочеиспусканием'
+        'Подозрение на новообразование': 'Подозрение на новообразование'
+        Другое: Другое
+      '#required': true
+      '#states':
+        visible:
+          ':input[name="kakaya_oblast_bespokoit"]':
+            value: 'Органы малого таза'
+      '#wrapper_attributes':
+        class:
+          - pain-checkbox
+    ne_znau:
+      '#type': checkboxes
+      '#title': 'Что вас беспокоит сильнее всего?'
+      '#options':
+        'Головная боль': 'Головная боль'
+        Головокружение: Головокружение
+        'Шум в ушах': 'Шум в ушах'
+        'Подозрение на инсульт': 'Подозрение на инсульт'
+        'Онемение рук/пальцев': 'Онемение рук/пальцев'
+        'Боль/скованность в шее': 'Боль/скованность в шее'
+        'Боль/скованность в спине': 'Боль/скованность в спине'
+        'Нарушение подвижности ног': 'Нарушение подвижности ног'
+        Тошнота: Тошнота
+        'Боль в области живота': 'Боль в области живота'
+        'Отёк или припухлость суставов': 'Отёк или припухлость суставов'
+        'Артрит или артроз': 'Артрит или артроз'
+        'Боль в области суставов': 'Боль в области суставов'
+        'Проблемы с мочеиспусканием': 'Проблемы с мочеиспусканием'
+        Другое: Другое
+      '#required': true
+      '#states':
+        visible:
+          ':input[name="kakaya_oblast_bespokoit"]':
+            value: 'Я не знаю'
+      '#wrapper_attributes':
+        class:
+          - pain-checkbox
+    quiz_mri:
+      '#type': container
+      '#attributes':
+        class:
+          - quiz-mri
+      markup:
+        '#type': webform_markup
+        '#markup': '<div class="fieldset-legend">Возможно вам подойдет:</div>'
+      issledovanie_golova:
+        '#type': webform_markup
+        '#states':
+          visible:
+            ':input[name="kakaya_oblast_bespokoit"]':
+              value: Голова
+        '#markup': '<div class="service-name">МРТ головного мозга. <span class="service-price">Стоимость </span><span class="service-price service-price--val">от&nbsp;5800&nbsp;₽</span></div>'
+      issledovanie_sheya:
+        '#type': webform_markup
+        '#states':
+          visible:
+            ':input[name="kakaya_oblast_bespokoit"]':
+              value: Шея
+        '#markup': '<div class="service-name">МРТ шейного отдела. <span class="service-price">Стоимость </span><span class="service-price service-price--val">от&nbsp;5800&nbsp;₽</span></div>'
+      issledovanie_spina:
+        '#type': webform_markup
+        '#states':
+          visible:
+            - ':input[name="kakaya_oblast_bespokoit"]':
+                value: Спина
+            - or
+            - ':input[name="ne_znau[Боль/скованность в спине]"]':
+                checked: true
+            - or
+            - ':input[name="ne_znau[Нарушение подвижности ног]"]':
+                checked: true
+        '#markup': '<div class="service-name">МРТ отдела позвоночника. <span class="service-price">Стоимость </span><span class="service-price service-price--val">от&nbsp;5800&nbsp;₽</span></div>'
+      issledovanie_organy:
+        '#type': webform_markup
+        '#states':
+          visible:
+            - ':input[name="kakaya_oblast_bespokoit"]':
+                value: 'Внутренние органы'
+            - or
+            - ':input[name="ne_znau[Тошнота]"]':
+                checked: true
+            - or
+            - ':input[name="ne_znau[Боль в области живота]"]':
+                checked: true
+        '#markup': '<div class="service-name">МРТ брюшной полости. <span class="service-price">Стоимость </span><span class="service-price service-price--val">от&nbsp;9500&nbsp;₽</span></div>'
+      issledovanie_sustavy:
+        '#type': webform_markup
+        '#states':
+          visible:
+            - ':input[name="kakaya_oblast_bespokoit"]':
+                value: Суставы
+            - or
+            - ':input[name="ne_znau[Отёк или припухлость суставов]"]':
+                checked: true
+            - or
+            - ':input[name="ne_znau[Артрит или артроз]"]':
+                checked: true
+            - or
+            - ':input[name="ne_znau[Боль в области суставов]"]':
+                checked: true
+        '#markup': '<div class="service-name">МРТ сустава. <span class="service-price">Стоимость </span><span class="service-price service-price--val">от&nbsp;5800&nbsp;₽</span></div>'
+      issledovanie_taz:
+        '#type': webform_markup
+        '#states':
+          visible:
+            - ':input[name="kakaya_oblast_bespokoit"]':
+                value: 'Органы малого таза'
+            - or
+            - ':input[name="ne_znau[Проблемы с мочеиспусканием]"]':
+                checked: true
+        '#markup': '<div class="service-name">МРТ органов малого таза. <span class="service-price">Стоимость </span><span class="service-price service-price--val">от&nbsp;7500&nbsp;₽</span></div>'
+      issledovanie_golova_sheya:
+        '#type': webform_markup
+        '#states':
+          visible:
+            - ':input[name="ne_znau[Головная боль]"]':
+                checked: true
+            - or
+            - ':input[name="ne_znau[Головокружение]"]':
+                checked: true
+            - or
+            - ':input[name="ne_znau[Шум в ушах]"]':
+                checked: true
+            - or
+            - ':input[name="ne_znau[Подозрение на инсульт]"]':
+                checked: true
+            - or
+            - ':input[name="ne_znau[Онемение рук/пальцев]"]':
+                checked: true
+            - or
+            - ':input[name="ne_znau[Боль/скованность в шее]"]':
+                checked: true
+        '#markup': '<div class="service-name">МРТ головного мозга или МРТ шейного отдела. <span class="service-price">Стоимость </span><span class="service-price service-price--val">от&nbsp;5800&nbsp;₽</span></div>'
+      etc:
+        '#type': webform_markup
+        '#states':
+          visible:
+            ':input[name="ne_znau[Другое]"]':
+              checked: true
+        '#markup': '<div class="service-name">Оставьте нам заявку на обратный звонок, Вам помогут подобрать нужное исследование.</div>'
+  kontakts:
+    '#type': webform_wizard_page
+    '#title': Контакты
+    '#prev_button_label': Назад
+    quiz_row_kontakts:
+      '#type': container
+      '#attributes':
+        class:
+          - quiz-row
+      quiz_leftcol_kontakts:
+        '#type': webform_markup
+        '#wrapper_attributes':
+          class:
+            - quiz-leftcol
+        '#markup': '<div class="fieldset-legend">Отлично!<br>Остался последний шаг!</div><p>Осталось только заполнить форму обратной связи и наш администратор свяжется с Вами для записи на необходимое исследование МРТ.</p>'
+      quiz_rightcol_kontakts:
+        '#type': container
+        '#attributes':
+          class:
+            - quiz-rightcol
+        name:
+          '#type': textfield
+          '#title': Имя
+          '#title_display': invisible
+          '#maxlength': 20
+          '#placeholder': 'Ваше имя'
+        phone:
+          '#type': tel
+          '#title': Телефон
+          '#title_display': invisible
+          '#placeholder': '+7 925 123-45-67'
+          '#required': true
+          '#required_error': 'Введите свой номер телефона'
+          '#telephone_validation_format': '2'
+          '#telephone_validation_country': RU
+        page:
+          '#type': hidden
+          '#title': Страница
+          '#prepopulate': true
+        agreement:
+          '#type': webform_markup
+          '#markup': '<div class="user-safety">Ваши данные в безопасности - никакого спама.<br>Только ответ по Вашему запросу.</div><div class="user-agreement">Нажимая на кнопку «Отправить заявку» я даю свое согласие на обработку моих персональных данных, в соответствии с Федеральным законом от 27.07.2006 года № 152-ФЗ «О персональных данных», на условиях и для целей, определенных в Согласии на обработку персональных данных.</div>'
+  actions:
+    '#type': webform_actions
+    '#title': 'Submit button(s)'
+    '#submit__label': 'Отправить заявку'
+    '#submit__attributes':
+      class:
+        - btn-primary
+    '#wizard_prev__attributes':
+      class:
+        - btn-secondary
+    '#wizard_next__attributes':
+      class:
+        - btn-primary
+css: ''
+javascript: ''
+settings:
+  ajax: true
+  ajax_scroll_top: ''
+  ajax_progress_type: throbber
+  ajax_effect: ''
+  ajax_speed: null
+  page: true
+  page_submit_path: ''
+  page_confirm_path: ''
+  page_theme_name: ''
+  form_title: source_entity_webform
+  form_submit_once: false
+  form_open_message: ''
+  form_close_message: ''
+  form_exception_message: ''
+  form_previous_submissions: false
+  form_confidential: false
+  form_confidential_message: ''
+  form_disable_remote_addr: false
+  form_convert_anonymous: false
+  form_prepopulate: false
+  form_prepopulate_source_entity: false
+  form_prepopulate_source_entity_required: false
+  form_prepopulate_source_entity_type: ''
+  form_unsaved: false
+  form_disable_back: false
+  form_submit_back: false
+  form_disable_autocomplete: false
+  form_novalidate: false
+  form_disable_inline_errors: false
+  form_required: false
+  form_autofocus: false
+  form_details_toggle: false
+  form_reset: false
+  form_access_denied: default
+  form_access_denied_title: ''
+  form_access_denied_message: ''
+  form_access_denied_attributes: {  }
+  form_file_limit: ''
+  form_file_limit_message: ''
+  form_attributes:
+    class:
+      - quiz
+  form_method: ''
+  form_action: ''
+  share: false
+  share_node: false
+  share_theme_name: ''
+  share_title: true
+  share_page_body_attributes: {  }
+  submission_label: ''
+  submission_exception_message: ''
+  submission_locked_message: ''
+  submission_log: false
+  submission_excluded_elements: {  }
+  submission_exclude_empty: false
+  submission_exclude_empty_checkbox: false
+  submission_views: {  }
+  submission_views_replace: {  }
+  submission_user_columns: {  }
+  submission_user_duplicate: false
+  submission_access_denied: default
+  submission_access_denied_title: ''
+  submission_access_denied_message: ''
+  submission_access_denied_attributes: {  }
+  previous_submission_message: ''
+  previous_submissions_message: ''
+  autofill: false
+  autofill_message: ''
+  autofill_excluded_elements: {  }
+  wizard_progress_bar: true
+  wizard_progress_pages: false
+  wizard_progress_percentage: false
+  wizard_progress_link: false
+  wizard_progress_states: false
+  wizard_start_label: ''
+  wizard_preview_link: false
+  wizard_confirmation: false
+  wizard_confirmation_label: ''
+  wizard_auto_forward: true
+  wizard_auto_forward_hide_next_button: false
+  wizard_keyboard: true
+  wizard_track: ''
+  wizard_prev_button_label: ''
+  wizard_next_button_label: ''
+  wizard_toggle: false
+  wizard_toggle_show_label: ''
+  wizard_toggle_hide_label: ''
+  wizard_page_type: container
+  wizard_page_title_tag: h2
+  preview: 0
+  preview_label: ''
+  preview_title: ''
+  preview_message: ''
+  preview_attributes: {  }
+  preview_excluded_elements: {  }
+  preview_exclude_empty: true
+  preview_exclude_empty_checkbox: false
+  draft: none
+  draft_multiple: false
+  draft_auto_save: false
+  draft_saved_message: ''
+  draft_loaded_message: ''
+  draft_pending_single_message: ''
+  draft_pending_multiple_message: ''
+  confirmation_type: modal
+  confirmation_url: ''
+  confirmation_title: ''
+  confirmation_message: '<h3>Благодарим за вашу заявку!&nbsp;</h3><p>Администратор центра уже получил оповещение. Он свяжется с Вами в течение 15 минут в рабочее время.</p>'
+  confirmation_attributes: {  }
+  confirmation_back: true
+  confirmation_back_label: ''
+  confirmation_back_attributes: {  }
+  confirmation_exclude_query: false
+  confirmation_exclude_token: false
+  confirmation_update: false
+  limit_total: null
+  limit_total_interval: null
+  limit_total_message: ''
+  limit_total_unique: false
+  limit_user: null
+  limit_user_interval: null
+  limit_user_message: ''
+  limit_user_unique: false
+  entity_limit_total: null
+  entity_limit_total_interval: null
+  entity_limit_user: null
+  entity_limit_user_interval: null
+  purge: none
+  purge_days: null
+  results_disabled: false
+  results_disabled_ignore: false
+  results_customize: false
+  token_view: false
+  token_update: false
+  token_delete: false
+  serial_disabled: false
+access:
+  create:
+    roles:
+      - anonymous
+      - authenticated
+    users: {  }
+    permissions: {  }
+  view_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  update_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  delete_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  purge_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  view_own:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  update_own:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  delete_own:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  administer:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  test:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  configuration:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+handlers:
+  remote_post:
+    id: remote_post
+    handler_id: remote_post
+    label: 'Remote post'
+    notes: ''
+    status: false
+    conditions: {  }
+    weight: -48
+    settings:
+      method: POST
+      type: x-www-form-urlencoded
+      excluded_data:
+        serial: serial
+        sid: sid
+        uuid: uuid
+        token: token
+        uri: uri
+        created: created
+        completed: completed
+        changed: changed
+        in_draft: in_draft
+        current_page: current_page
+        remote_addr: remote_addr
+        uid: uid
+        langcode: langcode
+        webform_id: webform_id
+        entity_type: entity_type
+        entity_id: entity_id
+        locked: locked
+        sticky: sticky
+        notes: notes
+        metatag: metatag
+      custom_data: ''
+      custom_options: ''
+      file_data: true
+      cast: false
+      check_access: false
+      debug: false
+      completed_url: 'https://api.telegram.org/bot7853323436:AAH3g5Y6H7MCi6xNkDbFwFWoCHkLODlgi2w/sendMessage?chat_id=-4559048023&text=[webform:title]%0A[webform_submission:values:urlencode]'
+      completed_custom_data: ''
+      updated_url: ''
+      updated_custom_data: ''
+      deleted_url: ''
+      deleted_custom_data: ''
+      draft_created_url: ''
+      draft_created_custom_data: ''
+      draft_updated_url: ''
+      draft_updated_custom_data: ''
+      converted_url: ''
+      converted_custom_data: ''
+      message: ''
+      messages: {  }
+      error_url: ''
+  email:
+    id: email
+    handler_id: email
+    label: Email
+    notes: ''
+    status: false
+    conditions: {  }
+    weight: -49
+    settings:
+      states:
+        - completed
+      to_mail: mrt.degunino@gmail.com
+      to_options: {  }
+      bcc_mail: ''
+      bcc_options: {  }
+      cc_mail: ''
+      cc_options: {  }
+      from_mail: no-reply@xn-----elchgbrrncxccresfaee8k.xn--p1ai
+      from_options: {  }
+      from_name: 'Сайт МРТ на Дмитровском шоссе'
+      reply_to: ''
+      return_path: ''
+      sender_mail: ''
+      sender_name: ''
+      subject: _default
+      body: _default
+      excluded_elements: {  }
+      ignore_access: false
+      exclude_empty: true
+      exclude_empty_checkbox: false
+      exclude_attachments: false
+      html: false
+      attachments: false
+      twig: false
+      theme_name: ''
+      langcode: ''
+      parameters: {  }
+      debug: false
+  max_webhook:
+    id: max_bot_post
+    handler_id: max_webhook
+    label: 'Max Webhook'
+    notes: ''
+    status: true
+    conditions: {  }
+    weight: -50
+    settings:
+      bot_token: f9LHodD0cOLBYZ-yCyuI_5GaDzU5a3eSg7zS1JxhKKVoHF556mP2seqZESVqHvYucEA4xU_Y1_3ZCWZAp124
+      chat_id: '-72682587564684'
+      excluded_data:
+        serial: serial
+        sid: sid
+        uuid: uuid
+        token: token
+        uri: uri
+        created: created
+        completed: completed
+        changed: changed
+        in_draft: in_draft
+        current_page: current_page
+        remote_addr: remote_addr
+        uid: uid
+        langcode: langcode
+        webform_id: webform_id
+        entity_type: entity_type
+        entity_id: entity_id
+        locked: locked
+        sticky: sticky
+        notes: notes
+        metatag: metatag
+variants: {  }

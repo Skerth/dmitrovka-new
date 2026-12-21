@@ -1,0 +1,10 @@
+uuid: b5be6816-8cc8-4913-9f36-07bd841f7559
+langcode: ru
+status: true
+dependencies: {  }
+id: slider
+label: Слайдер
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

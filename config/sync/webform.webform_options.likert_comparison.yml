@@ -1,0 +1,19 @@
+uuid: 8a206f83-b049-4bcd-8b75-0e07bfd22f6e
+langcode: ru
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: gZCLESMdXmEZxHqnQFx7a0rUefrkVuFzHSMnWe0qioM
+id: likert_comparison
+label: 'Шкала Лайкерта: сравнение'
+category: 'Шкала Лайкерта'
+likert: true
+options: |
+  1: Гораздо хуже
+  2: Несколько хуже
+  3: Примерно так же
+  4: Несколько лучше
+  5: Гораздо лучше

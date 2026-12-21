@@ -1,0 +1,23 @@
+uuid: abc22e2f-5c0e-4bb2-922e-7264007ced4f
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.page
+  module:
+    - node
+id: node_page
+label: '[node] Страница'
+type: 'canonical_entities:node'
+pattern: '/[node:title]'
+selection_criteria:
+  1d0ef695-041d-4cc2-b3cc-2d1945253c01:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      page: page
+selection_logic: and
+weight: -5
+relationships: {  }

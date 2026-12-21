@@ -1,0 +1,18 @@
+uuid: 09523d18-4c05-4500-b26a-1cee1e9950a1
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.composite_page
+id: node.composite_page.title
+field_name: title
+entity_type: node
+bundle: composite_page
+label: Заголовок
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

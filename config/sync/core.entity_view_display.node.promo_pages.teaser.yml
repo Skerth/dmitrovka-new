@@ -1,0 +1,29 @@
+uuid: 08f84e80-73a6-4b15-9183-6bf9396f9a2a
+langcode: ru
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.promo_pages.field_meta_tags
+    - field.field.node.promo_pages.field_paragraph
+    - field.field.node.promo_pages.field_promo_category
+    - field.field.node.promo_pages.rabbit_hole__settings
+    - node.type.promo_pages
+  module:
+    - user
+id: node.promo_pages.teaser
+targetEntityType: node
+bundle: promo_pages
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_meta_tags: true
+  field_paragraph: true
+  field_promo_category: true
+  langcode: true
+  rabbit_hole__settings: true

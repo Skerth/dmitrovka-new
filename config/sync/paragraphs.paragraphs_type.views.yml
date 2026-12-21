@@ -1,0 +1,10 @@
+uuid: 4ec2bd3d-84c8-4d83-b71e-6200fd17d7b9
+langcode: ru
+status: true
+dependencies: {  }
+id: views
+label: Views
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

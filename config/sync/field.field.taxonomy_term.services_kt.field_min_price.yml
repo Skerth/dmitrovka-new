@@ -1,0 +1,23 @@
+uuid: 8e674f63-b202-4297-8442-3c718766c9ee
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_min_price
+    - taxonomy.vocabulary.services_kt
+id: taxonomy_term.services_kt.field_min_price
+field_name: field_min_price
+entity_type: taxonomy_term
+bundle: services_kt
+label: 'Цена от'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ₽
+field_type: decimal

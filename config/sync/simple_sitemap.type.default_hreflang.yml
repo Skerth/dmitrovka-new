@@ -1,0 +1,13 @@
+uuid: ba22dceb-5d6f-4421-9fae-45f7a02da1ff
+langcode: ru
+status: true
+dependencies: {  }
+id: default_hreflang
+label: 'Default hreflang'
+description: 'The default hreflang sitemap type.'
+sitemap_generator: clean
+url_generators:
+  entity: entity
+  entity_menu_link_content: entity_menu_link_content
+  custom: custom
+  arbitrary: arbitrary

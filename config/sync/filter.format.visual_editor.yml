@@ -1,0 +1,55 @@
+uuid: 2c0fe281-c8e9-4ea3-9f66-820166f64618
+langcode: ru
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.article_fancybox
+    - core.entity_view_mode.media.service
+  module:
+    - editor
+    - media
+    - token_filter
+name: CKEditor
+format: visual_editor
+weight: -9
+filters:
+  editor_file_reference:
+    id: editor_file_reference
+    provider: editor
+    status: true
+    weight: 0
+    settings: {  }
+  filter_html:
+    id: filter_html
+    provider: filter
+    status: false
+    weight: -10
+    settings:
+      allowed_html: '<p class="lead small"> <span class="fw-bold">'
+      filter_html_help: true
+      filter_html_nofollow: false
+  filter_image_lazy_load:
+    id: filter_image_lazy_load
+    provider: filter
+    status: true
+    weight: 1
+    settings: {  }
+  media_embed:
+    id: media_embed
+    provider: media
+    status: true
+    weight: 100
+    settings:
+      default_view_mode: service
+      allowed_view_modes:
+        article_fancybox: article_fancybox
+        service: service
+      allowed_media_types:
+        images: images
+  token_filter:
+    id: token_filter
+    provider: token_filter
+    status: true
+    weight: 0
+    settings:
+      replace_empty: true

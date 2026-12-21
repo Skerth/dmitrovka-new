@@ -1,0 +1,9 @@
+uuid: 785738e7-0beb-4668-9962-682315741b81
+langcode: ru
+status: true
+dependencies: {  }
+id: text_container
+label: 'Контейнер с текстом'
+icon_uuid: null
+description: 'Ограничен по ширине'
+behavior_plugins: {  }

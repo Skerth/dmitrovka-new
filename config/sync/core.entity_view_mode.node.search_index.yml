@@ -1,0 +1,13 @@
+uuid: 8e881bf8-28bc-4b29-b295-1cfa2ccd740c
+langcode: ru
+status: false
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: fVFfJv_GzBRE-wpRHbfD5a3VjnhbEOXG6lvRd3uaccY
+id: node.search_index
+label: 'Поисковый индекс'
+description: ''
+targetEntityType: node
+cache: true

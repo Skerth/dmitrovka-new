@@ -1,0 +1,30 @@
+uuid: 226731dc-20ad-4849-bb2f-41cbb34386fd
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.advantages.field_category
+    - field.field.paragraph.advantages.field_price
+    - paragraphs.paragraphs_type.advantages
+  module:
+    - options
+id: paragraph.advantages.default
+targetEntityType: paragraph
+bundle: advantages
+mode: default
+content:
+  field_category:
+    type: list_key
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_price:
+    type: number_unformatted
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

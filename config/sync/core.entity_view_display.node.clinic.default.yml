@@ -1,0 +1,76 @@
+uuid: c0811969-1a41-46ce-9721-b0b5609c42bc
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.node.clinic.field_clinic_address
+    - field.field.node.clinic.field_clinic_coords
+    - field.field.node.clinic.field_clinic_email
+    - field.field.node.clinic.field_clinic_phones
+    - field.field.node.clinic.field_clinic_site
+    - field.field.node.clinic.field_meta_tags
+    - field.field.node.clinic.rabbit_hole__settings
+    - node.type.clinic
+  module:
+    - metatag
+    - user
+id: node.clinic.default
+targetEntityType: node
+bundle: clinic
+mode: default
+content:
+  field_clinic_address:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_clinic_coords:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_clinic_email:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_clinic_phones:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_clinic_site:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_meta_tags:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true
+  rabbit_hole__settings: true

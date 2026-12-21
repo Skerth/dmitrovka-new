@@ -1,0 +1,19 @@
+uuid: b572c543-a4d1-4920-8ad9-8a1c21107793
+langcode: ru
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: 4J2RPG4JmsD4Fm1NlIQY0JHkrJ08UUl0qTF0_EjUxvw
+id: relationship
+label: Связь
+category: Демографический
+likert: false
+options: |
+  Parent: Родитель
+  'Significant Other': 'Партнёр'
+  Sibling: Брат или сестра
+  Child: Ребёнок
+  Friend: Друг

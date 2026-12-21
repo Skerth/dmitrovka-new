@@ -1,0 +1,21 @@
+uuid: 45322e97-f612-45f8-baa1-4f9fb705500a
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_container_text
+    - paragraphs.paragraphs_type.text_container
+  module:
+    - text
+id: paragraph.text_container.field_container_text
+field_name: field_container_text
+entity_type: paragraph
+bundle: text_container
+label: Текст
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

@@ -1,0 +1,44 @@
+uuid: 4461a9c8-65aa-44b7-bd2d-9bd9e2d0d2f6
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.node.promo_pages.field_meta_tags
+    - field.field.node.promo_pages.field_paragraph
+    - field.field.node.promo_pages.field_promo_category
+    - field.field.node.promo_pages.rabbit_hole__settings
+    - node.type.promo_pages
+  module:
+    - entity_reference_revisions
+    - metatag
+    - user
+id: node.promo_pages.default
+targetEntityType: node
+bundle: promo_pages
+mode: default
+content:
+  field_meta_tags:
+    type: metatag_empty_formatter
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_paragraph:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_promo_category: true
+  langcode: true
+  rabbit_hole__settings: true

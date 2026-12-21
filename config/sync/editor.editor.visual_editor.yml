@@ -1,0 +1,78 @@
+uuid: 6b4007fa-a4eb-4773-8347-2292cfe342ca
+langcode: ru
+status: true
+dependencies:
+  config:
+    - filter.format.visual_editor
+  module:
+    - ckeditor5
+format: visual_editor
+editor: ckeditor5
+settings:
+  toolbar:
+    items:
+      - sourceEditing
+      - '|'
+      - undo
+      - redo
+      - heading
+      - style
+      - template
+      - bold
+      - italic
+      - superscript
+      - subscript
+      - '-'
+      - bulletedList
+      - numberedList
+      - '|'
+      - link
+      - blockQuote
+      - drupalMedia
+      - tokenBrowser
+      - '|'
+      - specialCharacters
+  plugins:
+    ckeditor5_heading:
+      enabled_headings:
+        - heading1
+        - heading2
+        - heading3
+        - heading4
+        - heading5
+        - heading6
+    ckeditor5_list:
+      properties:
+        reversed: true
+        startIndex: true
+        styles: true
+      multiBlock: true
+    ckeditor5_sourceEditing:
+      allowed_tags: {  }
+    ckeditor5_style:
+      styles:
+        -
+          label: Lead
+          element: '<p class="lead">'
+        -
+          label: Small
+          element: '<p class="small">'
+        -
+          label: 'font Bold'
+          element: '<span class="fw-bold">'
+    ckeditor5_template_template:
+      file_path: /themes/custom/mri/templates/ckeditor/ckeditor5_template.json
+      custom_toolbar_text: Шаблоны
+      show_toolbar_text: 1
+    media_media:
+      allow_view_mode_override: true
+    token_filter_token_browser:
+      token_types: {  }
+image_upload:
+  status: true
+  scheme: public
+  directory: inline-images
+  max_size: null
+  max_dimensions:
+    width: null
+    height: null

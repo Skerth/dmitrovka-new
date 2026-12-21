@@ -1,0 +1,22 @@
+uuid: d23cc745-8551-42a3-83c2-4ac4508a3608
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.node_without_title.field_node
+    - paragraphs.paragraphs_type.node_without_title
+id: paragraph.node_without_title.default
+targetEntityType: paragraph
+bundle: node_without_title
+mode: default
+content:
+  field_node:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: full
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

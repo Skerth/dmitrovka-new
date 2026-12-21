@@ -1,0 +1,23 @@
+uuid: a6c8e475-e4b9-4880-9234-fb39f9e4fca1
+langcode: ru
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 1noCXlegCr5HFehQRF1ViXy1jhU1jZ_sNN99a8Sj5jo
+id: front
+label: 'Главная страница'
+tags:
+  canonical_url: '[site:url]'
+  description: 'Исследование МРТ на Дмитровском шоссе является самым современным и точным способом исследования мягких тканей и органов внутренней системы'
+  keywords: 'сделать мрт в Тушино Дмитровское шоссе'
+  og_description: '[current-page:metatag:description:value]'
+  og_image: 'https://xn-----elchgbrrncxccresfaee8k.xn--p1ai/sites/default/files/images/2020-03/gallery-2.jpg'
+  og_image_alt: 'Центр МРТ на Дмитровском шоссе'
+  og_image_height: '801'
+  og_image_type: image/jpeg
+  og_image_width: '1200'
+  og_site_name: 'Диагностический центр «МРТ на Дмитровском шоссе»'
+  og_title: 'МРТ на Дмитровском шоссе'
+  og_url: 'https://xn-----elchgbrrncxccresfaee8k.xn--p1ai'
+  shortlink: '[site:url]'
+  title: '«МРТ на Дмитровском шоссе» диагностика в Москве Дмитровское шоссе 157с5,'

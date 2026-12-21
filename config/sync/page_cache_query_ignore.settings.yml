@@ -1,0 +1,54 @@
+_core:
+  default_config_hash: HWu31YEeuREHEzXkgrSotrHU1ju7RCsieTqT8yhswjM
+query_parameters:
+  - calltouch_tm
+  - ysclid
+  - ctime
+  - etext
+  - 'y'
+  - yc
+  - ybaip
+  - utm_source
+  - utm_medium
+  - utm_campaign
+  - utm_term
+  - utm_content
+  - utm_id
+  - gclid
+  - gclsrc
+  - dclid
+  - yclid
+  - ymclid
+  - fbclid
+  - msclkid
+  - ttclid
+  - twclid
+  - srsltid
+  - _ga
+  - _gl
+  - gcl_au
+  - gbraid
+  - wbraid
+  - gad_source
+  - gad_campaignid
+  - gad_name
+  - gad_content
+  - gad_term
+  - roistat
+  - roistat_visit
+  - callibri_id
+  - mc_cid
+  - mc_eid
+  - igshid
+  - li_fat_id
+  - openstat
+  - _openstat
+  - mtm_source
+  - mtm_medium
+  - mtm_campaign
+  - mtm_content
+  - mtm_term
+  - pk_campaign
+  - pk_source
+ignore_action: exclude
+ignore_redirects: false

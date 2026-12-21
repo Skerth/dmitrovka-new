@@ -1,0 +1,11 @@
+uuid: f510d792-8952-47db-84c0-c36a83bb5de5
+langcode: ru
+status: true
+dependencies:
+  module:
+    - media
+id: media.article_fancybox
+label: 'Article Fancybox'
+description: ''
+targetEntityType: media
+cache: true

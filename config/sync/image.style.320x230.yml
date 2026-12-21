@@ -1,0 +1,21 @@
+uuid: 1f21010d-f162-4839-ba58-4b7a5c41fd23
+langcode: ru
+status: true
+dependencies: {  }
+name: 320x230
+label: 320x230
+effects:
+  b5c42e50-e27d-40de-b223-4e5911ee761a:
+    uuid: b5c42e50-e27d-40de-b223-4e5911ee761a
+    id: image_scale_and_crop
+    weight: -9
+    data:
+      width: 320
+      height: 230
+      anchor: center-center
+  dd32a970-8af8-494a-914e-df93b207bf7b:
+    uuid: dd32a970-8af8-494a-914e-df93b207bf7b
+    id: image_convert
+    weight: -10
+    data:
+      extension: webp

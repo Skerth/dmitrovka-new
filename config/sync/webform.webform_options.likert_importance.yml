@@ -1,0 +1,19 @@
+uuid: 5f46a7a9-8ef7-445f-ade8-0df8b9709338
+langcode: ru
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: Hbc8n5HtVZVs5fSBSpSbuY07CVvqkKP76csvRHN9pK8
+id: likert_importance
+label: 'Шкала Лайкерта: важность'
+category: 'Шкала Лайкерта'
+likert: true
+options: |
+  1: Совсем не важно
+  2: Не очень важно
+  3: Нейтрально
+  4: Важно
+  5: Очень важно

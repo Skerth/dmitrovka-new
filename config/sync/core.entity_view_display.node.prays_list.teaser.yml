@@ -1,0 +1,25 @@
+uuid: 1169c409-4063-49b4-acff-8779d4b4279c
+langcode: ru
+status: false
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.prays_list.field_category
+    - field.field.node.prays_list.field_prices
+    - node.type.prays_list
+  module:
+    - user
+id: node.prays_list.teaser
+targetEntityType: node
+bundle: prays_list
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_category: true
+  field_prices: true
+  langcode: true

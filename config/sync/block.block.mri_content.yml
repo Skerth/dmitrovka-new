@@ -1,0 +1,20 @@
+uuid: 8244c962-851a-4a7e-a3eb-0f98dcf29fba
+langcode: ru
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - mri
+id: mri_content
+theme: mri
+region: content
+weight: -2
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Содержимое страницы'
+  label_display: '0'
+  provider: system
+visibility: {  }

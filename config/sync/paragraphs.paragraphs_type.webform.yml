@@ -1,0 +1,10 @@
+uuid: 975a7c7a-f8ec-4d1e-9c50-e7c688afa636
+langcode: ru
+status: true
+dependencies: {  }
+id: webform
+label: Webform
+icon_uuid: null
+icon_default: null
+description: 'Вывод формы'
+behavior_plugins: {  }

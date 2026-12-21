@@ -1,0 +1,10 @@
+uuid: 16fff65b-b211-4331-96f6-ff88897d8693
+langcode: ru
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: AlzeyytA8InBgxIG9H2UDJYs3CG98Zj6yRsDKmlbZwA
+id: short
+label: 'Короткая дата по умолчанию'
+locked: false
+pattern: 'd/m/Y - H:i'

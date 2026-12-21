@@ -1,0 +1,11 @@
+uuid: e646df08-f4c8-4d49-87ab-0f21d1bb0ac3
+langcode: ru
+status: true
+dependencies:
+  config:
+    - simple_sitemap.type.default_hreflang
+id: default
+label: Default
+description: null
+type: default_hreflang
+weight: 0

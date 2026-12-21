@@ -1,0 +1,19 @@
+uuid: a0d67d78-4360-4dab-bcbf-70b359a0c585
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_clinic_address
+    - node.type.clinic
+id: node.clinic.field_clinic_address
+field_name: field_clinic_address
+entity_type: node
+bundle: clinic
+label: Адрес
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

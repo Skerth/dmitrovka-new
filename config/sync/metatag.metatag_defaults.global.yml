@@ -1,0 +1,26 @@
+uuid: 052d5383-5290-4b97-bbeb-c5373bcbce2d
+langcode: ru
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: sL588ui1E_8-2c_UupwyYxcqX2OVyMFp3HTLbbFqvPc
+id: global
+label: Глобальный
+tags:
+  canonical_url: '[current-page:url]'
+  og_country_name: Россия
+  og_description: '[current-page:metatag:description:value]'
+  og_email: mrt.degunino@gmail.com
+  og_latitude: '55.900097'
+  og_locale: ru_RU
+  og_locality: 157с5
+  og_longitude: '37.541512'
+  og_phone_number: '+7(495) 055-25-65'
+  og_postal_code: '127411'
+  og_region: Москва
+  og_site_name: 'Диагностический центр «МРТ на Дмитровском шоссе»'
+  og_street_address: 'Дмитровское шоссе'
+  og_title: '[node:title]'
+  og_type: website
+  og_url: '[node:url:relative]'
+  title: '[current-page:title] | [site:name]'

@@ -1,0 +1,10 @@
+uuid: 2057c9dd-6e56-47a5-845d-677a0b7c7dae
+langcode: ru
+status: true
+dependencies: {  }
+id: slide
+label: Слайд
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

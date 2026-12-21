@@ -1,0 +1,14 @@
+uuid: 70892fa0-a780-4db1-b906-ca64a79a2a1a
+langcode: ru
+status: true
+dependencies:
+  config:
+    - user.role.seo
+  module:
+    - user
+id: user_add_role_action.seo
+label: 'Добавьте роль SEO выбранным пользователям'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: seo

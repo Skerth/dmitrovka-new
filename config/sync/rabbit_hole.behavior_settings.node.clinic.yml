@@ -1,0 +1,13 @@
+uuid: 088f9e68-6527-48d5-a276-5424635d65e2
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.clinic
+id: node.clinic
+targetEntityType: node
+bundle: clinic
+action: page_not_found
+no_bypass: false
+bypass_message: false
+configuration: {  }

@@ -1,0 +1,10 @@
+uuid: b04ac2d5-2288-4a21-abb8-4f1b0ada88d1
+langcode: ru
+status: true
+dependencies: {  }
+id: node
+label: Node
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

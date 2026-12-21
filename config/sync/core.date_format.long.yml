@@ -1,0 +1,10 @@
+uuid: 8a8eb90b-1111-49e0-9d71-996b6b6cc11f
+langcode: ru
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: og8sWXhBuHbLMw3CoiBEZjgqSyhFBFmcbUW_wLcfNbo
+id: long
+label: 'Длинная дата по умолчанию'
+locked: false
+pattern: 'l, j F, Y - H:i'

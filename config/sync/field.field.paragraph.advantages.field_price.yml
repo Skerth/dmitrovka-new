@@ -1,0 +1,25 @@
+uuid: cd2ba44b-9060-4766-a1df-88655c691c0a
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_price
+    - paragraphs.paragraphs_type.advantages
+id: paragraph.advantages.field_price
+field_name: field_price
+entity_type: paragraph
+bundle: advantages
+label: Стоимость
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 5800
+default_value_callback: ''
+settings:
+  min: 2900
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

@@ -1,0 +1,9 @@
+uuid: 7040f3ce-d258-4add-af5c-ccca89924f99
+langcode: ru
+status: true
+dependencies: {  }
+id: slide_item
+label: Слайд
+icon_uuid: null
+description: ''
+behavior_plugins: {  }

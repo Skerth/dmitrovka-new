@@ -1,0 +1,27 @@
+uuid: 6080af1d-80ce-4938-9060-91bfcec8e607
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.node.prays_list.field_category
+    - field.field.node.prays_list.field_prices
+    - node.type.prays_list
+  module:
+    - text
+    - user
+id: node.prays_list.default
+targetEntityType: node
+bundle: prays_list
+mode: default
+content:
+  field_prices:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_category: true
+  langcode: true
+  links: true

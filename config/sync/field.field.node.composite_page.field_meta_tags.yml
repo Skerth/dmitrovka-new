@@ -1,0 +1,21 @@
+uuid: 3e88ef72-4caa-461f-b728-5d60708309bd
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_tags
+    - node.type.composite_page
+  module:
+    - metatag
+id: node.composite_page.field_meta_tags
+field_name: field_meta_tags
+entity_type: node
+bundle: composite_page
+label: meta_tags
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

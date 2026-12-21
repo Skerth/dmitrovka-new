@@ -1,0 +1,33 @@
+uuid: 2791fc37-ca29-4a95-868e-e8a47ab7fd6e
+langcode: ru
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_side
+field_name: field_side
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: left
+      label: 'Изображение слева'
+    -
+      value: right
+      label: 'Изображение справа'
+    -
+      value: top
+      label: 'Изображение сверху'
+    -
+      value: bottom
+      label: 'Изображение снизу'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
