@@ -4,4 +4,4 @@ type: module
 core_version_requirement: ^11
 dependencies:
   - webform
-  - telephone_validation
+  - telephone (^2.0)

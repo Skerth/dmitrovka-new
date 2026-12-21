@@ -4,6 +4,7 @@ use Drupal\webform\WebformSubmissionInterface;
 use libphonenumber\NumberParseException;
 use libphonenumber\PhoneNumberFormat;
 use libphonenumber\PhoneNumberUtil;
+use Drupal\Core\Form\FormStateInterface;
 
 /**
  * Implements hook_ENTITY_TYPE_presave() for webform_submission.
@@ -22,4 +23,13 @@ function phone_normalize_webform_submission_presave(WebformSubmissionInterface $
   catch (NumberParseException $e) {
     \Drupal::logger('phone_normalize')->error('Parse failed: @msg', ['@msg' => $e->getMessage()]);
   }
+}
+
+/**
+ * Implements hook_webform_element_tel_alter().
+ */
+function phone_normalize_webform_element_tel_alter(array &$element, FormStateInterface $form_state, array $context): void {
+  $element['#element_validate'][] = ['\Drupal\phone_normalize\TelephoneValidator', 'validate'];
+  $element['#phone_normalize_format'] ??= 'national';
+  $element['#phone_normalize_countries'] ??= ['RU'];
 }
