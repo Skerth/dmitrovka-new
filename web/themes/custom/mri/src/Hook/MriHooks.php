@@ -107,10 +107,6 @@ class MriHooks implements ContainerInjectionInterface {
    */
   #[Hook('form_system_theme_settings_alter')]
   public function formSystemThemeSettingsAlter(array &$form, FormStateInterface $form_state, ?string $form_id = NULL): void {
-    // Раньше здесь стоял work-around из Bootstrap-темы для бага ядра #943212
-    // (ранний return при isset($form_id)). В современном ядре хук всегда
-    // вызывается с заполненным $form_id, поэтому ранний return делал так,
-    // что наши поля вообще никогда не попадали в форму. Убран.
     $theme = $form_state->getBuildInfo()['args'][0] ?? NULL;
     $settings = $this->settingsProvider->getSetting('mri_settings', $theme) ?? [];
 
@@ -135,42 +131,27 @@ class MriHooks implements ContainerInjectionInterface {
         '#title' => 'Site name',
         '#default_value' => $settings['site_name'] ?? '',
       ],
-      'email' => [
+      'company_name' => [
         '#type' => 'textfield',
-        '#title' => 'Email',
-        '#default_value' => $settings['email'] ?? '',
+        '#title' => 'Название организации',
+        '#default_value' => $settings['company_name'] ?? '',
       ],
-      'address' => [
+      'license' => [
         '#type' => 'textfield',
-        '#title' => 'Address',
-        '#default_value' => $settings['address'] ?? '',
+        '#title' => 'Лицензия организации',
+        '#default_value' => $settings['license'] ?? '',
       ],
-      'max_chat' => [
-        '#type' => 'textfield',
-        '#title' => 'Ссылка на чат MAX',
-        '#default_value' => $settings['max_chat'] ?? '',
-      ],
-      'phone' => [
-        '#type' => 'textfield',
-        '#title' => 'Номер телефона',
-        '#description' => 'Оформленный номер телефона',
-        '#default_value' => $settings['phone'] ?? '',
-      ],
-      'tel' => [
-        '#type' => 'textfield',
-        '#title' => 'Номер телефона для ссылок <i>tel:</i>',
-        '#description' => 'Используется в href="tel:"',
-        '#default_value' => $settings['tel'] ?? '',
-      ],
-      'topbar_addr' => [
+      'how_to_get' => [
         '#type' => 'text_format',
-        '#title' => 'Адрес в topbar',
-        '#format' => $settings['topbar_addr']['format'] ?? 'html',
+        '#title' => 'Как пройти к центру',
+        '#format' => $settings['how_to_get']['format'] ?? 'html',
         '#allowed_formats' => ['html'],
-        '#default_value' => $settings['topbar_addr']['value'] ?? '',
+        '#default_value' => $settings['how_to_get']['value'] ?? '',
       ],
+      'footer' => $this->buildFooterFieldset($settings['footer'] ?? []),
+      'contacts' => $this->buildContactsFieldset($settings['contacts'] ?? []),
+      'address' => $this->buildAddressFieldset($settings['address'] ?? []),
       'yandex' => $this->buildYandexFieldset($settings['yandex'] ?? []),
-      'schema' => $this->buildSchemaFieldset($settings['schema'] ?? []),
     ];
   }
 
@@ -187,6 +168,123 @@ class MriHooks implements ContainerInjectionInterface {
         '#default_value' => $settings['color_scheme'] ?? 'auto',
       ],
     ];
+  }
+
+  private function buildFooterFieldset(array $settings): array {
+    return [
+      '#type' => 'fieldset',
+      '#title' => 'Подвал',
+      '#open' => TRUE,
+    ]+ [
+        'nav_site' => [
+          '#type' => 'text_format',
+          '#title' => 'Меню - разделы сайта',
+          '#format' => $settings['nav_site']['format'] ?? 'html',
+          '#allowed_formats' => ['html'],
+          '#default_value' => $settings['nav_site']['value'] ?? '',
+        ],
+        'nav_patients' => [
+          '#type' => 'text_format',
+          '#title' => 'Меню - пациентам',
+          '#format' => $settings['nav_patients']['format'] ?? 'html',
+          '#allowed_formats' => ['html'],
+          '#default_value' => $settings['nav_patients']['value'] ?? '',
+        ],
+        'legal' => [
+          '#type' => 'text_format',
+          '#title' => 'Описание организации',
+          '#format' => $settings['legal']['format'] ?? 'html',
+          '#allowed_formats' => ['html'],
+          '#default_value' => $settings['legal']['value'] ?? '',
+        ],
+        'legal_links' => [
+          '#type' => 'text_format',
+          '#title' => 'Ссылки на политики',
+          '#format' => $settings['legal_links']['format'] ?? 'html',
+          '#allowed_formats' => ['html'],
+          '#default_value' => $settings['legal_links']['value'] ?? '',
+        ],
+      ];
+  }
+
+  private function buildContactsFieldset(array $settings): array {
+    return [
+        '#type' => 'fieldset',
+        '#title' => 'Контакты',
+        '#open' => TRUE,
+      ] + [
+        'tel' => [
+          '#type' => 'textfield',
+          '#title' => 'Номер телефона для ссылок <i>tel:</i>',
+          '#description' => 'Используется в href="tel:"',
+          '#default_value' => $settings['tel'] ?? '',
+        ],
+        'phone' => [
+          '#type' => 'textfield',
+          '#title' => 'Номер телефона',
+          '#description' => 'Оформленный номер телефона',
+          '#default_value' => $settings['phone'] ?? '',
+        ],
+        'email' => [
+          '#type' => 'textfield',
+          '#title' => 'Email',
+          '#default_value' => $settings['email'] ?? '',
+        ],
+        'max_chat' => [
+          '#type' => 'textfield',
+          '#title' => 'Ссылка на чат MAX',
+          '#default_value' => $settings['max_chat'] ?? '',
+        ],
+        'dzen' => [
+          '#type' => 'textfield',
+          '#title' => 'Dzen',
+          '#default_value' => $settings['dzen'] ?? '',
+        ],
+        'vk' => [
+          '#type' => 'textfield',
+          '#title' => 'VK',
+          '#default_value' => $settings['vk'] ?? '',
+        ],
+        'ok' => [
+          '#type' => 'textfield',
+          '#title' => 'Одноклассники',
+          '#default_value' => $settings['ok'] ?? '',
+        ]
+      ];
+  }
+
+  private function buildAddressFieldset(array $settings): array {
+    return [
+      '#type' => 'fieldset',
+      '#title' => 'Address',
+      '#open' => TRUE,
+    ] + [
+        'postal_code' => [
+          '#type' => 'textfield',
+          '#title' => 'Индекс',
+          '#default_value' => $settings['postal_code'] ?? '',
+        ],
+        'addressCountry' => [
+          '#type' => 'textfield',
+          '#title' => 'Страна',
+          '#default_value' => $settings['addressCountry'] ?? 'RU',
+        ],
+        'addressLocality' => [
+          '#type' => 'textfield',
+          '#title' => 'Город',
+          '#default_value' => $settings['addressLocality'] ?? 'Москва',
+        ],
+        'streetAddress' => [
+          '#type' => 'textfield',
+          '#title' => 'Адрес',
+          '#default_value' => $settings['streetAddress'] ?? '',
+        ],
+        'hours' => [
+          '#type' => 'textfield',
+          '#title' => 'Часы работы',
+          '#default_value' => $settings['hours'] ?? '',
+        ],
+      ];
   }
 
   private function buildYandexFieldset(array $settings): array {
@@ -213,31 +311,6 @@ class MriHooks implements ContainerInjectionInterface {
           '#default_value' => $settings['all_map_objects']['value'] ?? '',
         ],
       ];
-  }
-
-  private function buildSchemaFieldset(array $settings): array {
-    return [
-        '#type' => 'fieldset',
-        '#title' => 'Schema',
-      ] + $this->buildTextFormats([
-        'provider' => 'Provider',
-        'phones' => 'Phones',
-        'address' => 'Address',
-      ], $settings);
-  }
-
-  private function buildTextFormats(array $fields, array $settings): array {
-    $elements = [];
-    foreach ($fields as $key => $title) {
-      $elements[$key] = [
-        '#type' => 'text_format',
-        '#title' => $title,
-        '#format' => $settings[$key]['format'] ?? 'html',
-        '#allowed_formats' => ['html'],
-        '#default_value' => $settings[$key]['value'] ?? '',
-      ];
-    }
-    return $elements;
   }
 
   /**
