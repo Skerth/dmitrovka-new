@@ -7,7 +7,9 @@ $black: #000000;
 $dark: #12273a;
 $light: #a9bed0;
 $light-100: #f6f9fb;
+$light-150: #e2ecf4;
 $light-200: #e3f6fd;
+$light-600: #9DB4C7;
 
 $font-family-sans-serif: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 $font-family-plex: 'IBM Plex Sans Variable', $font-family-sans-serif;
@@ -21,6 +23,8 @@ $transition-text-decoration-color: text-decoration-color .2s ease-in-out;
 $transition-box-shadow: box-shadow .2s ease-in-out;
 
 $body-color: $dark;
+
+$font-weight-base: 500;
 
 $spacer: 1rem;
 

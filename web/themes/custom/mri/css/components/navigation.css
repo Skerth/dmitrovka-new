@@ -25,3 +25,19 @@ html[data-bs-theme='dark'] {
   --drupal-admin-color-blue-700: #2a4a9e;
   --drupal-admin-color-blue-800: #0b1a3a;  /* текст на светло-синих подложках */
 }
+
+:root:has(aside.top-bar) .top-bar:is(#extra-specificity-hack, [data-drupal-admin-styles]) {
+  position: static;
+  width: auto;
+  block-size: auto;
+}
+
+@media (min-width: 64rem) {
+  :root:has(aside.top-bar) .top-bar:is(#extra-specificity-hack, [data-drupal-admin-styles]) {
+    padding-block: var(--admin-toolbar-space-4, 1rem);
+  }
+}
+
+:root:has(aside.top-bar) .top-bar:is(#extra-specificity-hack, [data-drupal-admin-styles]) ~ .dialog-off-canvas-main-canvas {
+  margin-block-start: 0;
+}

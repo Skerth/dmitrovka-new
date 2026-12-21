@@ -8,7 +8,7 @@
     display: block;
   }
 
-  &__wrap {
+  &__inner {
     display: flex;
     gap: $spacer * 2;
     align-items: center;
@@ -31,7 +31,7 @@
   }
 
   &__messenger,
-  &__text-link {
+  .how-to-get {
     color: var(--bs-white);
     text-decoration: none;
 
@@ -50,7 +50,7 @@
     }
   }
 
-  &__text-link {
+  .how-to-get {
     // подтягиваем ссылку к разделителю «·» — компенсируем половину gap в __item
     margin-left: -$icon-link-gap * 0.5;
   }
