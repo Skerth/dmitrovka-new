@@ -43,73 +43,69 @@
 #}
 {{ page.system_top }}
 <div class="topbar">
-  <div class="container">
-    <div class="topbar__wrap">
-      <div class="topbar__item">
-        <svg class="topbar__icon" aria-hidden="true" width="15" height="15">
-          <use href="{{ base_path ~ directory }}/images/icons/sprite.svg#location"></use>
-        </svg>
-        {{ mri_settings.topbar_addr.value | check_markup(mri_settings.topbar_addr.format) }}
-      </div>
-
-      <div class="topbar__item topbar__item--hours">
-        <svg class="topbar__icon" aria-hidden="true" width="15" height="15">
-          <use href="{{ base_path ~ directory }}/images/icons/sprite.svg#clock"></use>
-        </svg>
-        Ежедневно 9:00-22:00
-      </div>
-
-      <a href="{{ mri_settings.max_chat }}" class="topbar__messenger">
-        <svg class="topbar__icon" aria-hidden="true" width="15" height="15">
-          <use href="{{ base_path ~ directory }}/images/icons/sprite.svg#chat"></use>
-        </svg>
-        Написать в MAX
-      </a>
+  <div class="topbar__inner container">
+    <div class="topbar__item">
+      <svg class="topbar__icon" aria-hidden="true" width="15" height="15">
+        <use href="{{ base_path ~ directory }}/images/icons/sprite.svg#location"></use>
+      </svg>
+      {{ mri_settings.address.addressLocality }}, {{ mri_settings.address.streetAddress }} · {{ mri_settings.how_to_get.value | check_markup(mri_settings.how_to_get.format) }}
     </div>
+
+    <div class="topbar__item topbar__item--hours">
+      <svg class="topbar__icon" aria-hidden="true" width="15" height="15">
+        <use href="{{ base_path ~ directory }}/images/icons/sprite.svg#clock"></use>
+      </svg>
+      {{ mri_settings.address.hours }}
+    </div>
+
+    <a href="{{ mri_settings.max_chat }}" class="topbar__messenger">
+      <svg class="topbar__icon" aria-hidden="true" width="15" height="15">
+        <use href="{{ base_path ~ directory }}/images/icons/sprite.svg#chat"></use>
+      </svg>
+      Написать в MAX
+    </a>
   </div>
 </div>
 
 <header class="header">
-  <div class="container">
-    <div class="header__inner">
-      <a class="logo header__logo" href="/" title="Центр КТ и МРТ {{ mri_settings.site_name }} — на главную">
-        <svg class="logo__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214.48 188.5" width="45" height="40" aria-hidden="true" focusable="false">
-          <g class="logo__mark" fill="currentColor">
-            <path d="M53.26 73.5 A54.5 54.5 0 0 1 161.22 73.5 L146.02 73.5 A39.5 39.5 0 0 0 68.46 73.5 Z"/>
-            <path d="M26.59 73.5 A81 81 0 0 1 187.89 73.5 L172.81 73.5 A66 66 0 0 0 41.67 73.5 Z"/>
-          </g>
-          <g class="logo__mark-accent" fill="currentColor">
-            <path d="M214.48 88.5 A107.5 107.5 0 0 1 0 88.5 L15.04 88.5 A92.5 92.5 0 0 0 199.44 88.5 Z"/>
-            <path d="M85.24 81 A22 22 0 1 0 129.24 81 A22 22 0 1 0 85.24 81 Z"/>
-          </g>
-        </svg>
+  <div class="header__inner container">
+    <a class="logo header__logo" href="/" title="Центр КТ и МРТ {{ mri_settings.site_name }} — на главную">
+      <svg class="logo__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214.48 188.5" width="45" height="40" aria-hidden="true" focusable="false">
+        <g class="logo__mark" fill="currentColor">
+          <path d="M53.26 73.5 A54.5 54.5 0 0 1 161.22 73.5 L146.02 73.5 A39.5 39.5 0 0 0 68.46 73.5 Z"/>
+          <path d="M26.59 73.5 A81 81 0 0 1 187.89 73.5 L172.81 73.5 A66 66 0 0 0 41.67 73.5 Z"/>
+        </g>
+        <g class="logo__mark-accent" fill="currentColor">
+          <path d="M214.48 88.5 A107.5 107.5 0 0 1 0 88.5 L15.04 88.5 A92.5 92.5 0 0 0 199.44 88.5 Z"/>
+          <path d="M85.24 81 A22 22 0 1 0 129.24 81 A22 22 0 1 0 85.24 81 Z"/>
+        </g>
+      </svg>
 
-        <span class="logo__text">
+      <span class="logo__text">
         <span class="logo__name">КТ и МРТ</span>
         <span class="logo__desc">{{ mri_settings.site_name }}</span>
       </span>
-      </a>
-      {% if page.nav_main %}
-        {{ page.nav_main }}
-      {% endif %}
-      <div class="header__cta">
-        <a class="header__phone" href="tel:{{ mri_settings.tel }}"
-           title="Позвонить нам"><span class="header__phone-label">Запись на МРТ и КТ</span>{{ mri_settings.phone }}</a>
-        <button data-dialog-url="/form/appointment" title="Онлайн-запись на МРТ и КТ"
-                type="button" class="btn btn--cta header__action">Записаться</button>
-      </div>
-      <a class="header__btn header__btn--call" href="tel:{{ mri_settings.tel }}"
-         title="Позвонить нам"
-         aria-label="Позвонить нам"><svg class="header__icon"
-                                                                        aria-hidden="true" width="20" height="20">
-          <use href="{{ base_path ~ directory }}/images/icons/sprite.svg#phone"></use>
-        </svg></a>
-      <button class="header__btn header__btn--burger" type="button" title="Открыть меню" aria-label="Открыть меню"
-              aria-expanded="false" aria-controls="mnav"><svg class="header__icon"
-                                                              aria-hidden="true" width="20" height="20">
-          <use href="{{ base_path ~ directory }}/images/icons/sprite.svg#burger"></use>
-        </svg></button>
+    </a>
+    {% if page.nav_main %}
+      {{ page.nav_main }}
+    {% endif %}
+    <div class="header__cta">
+      <a class="header__phone" href="tel:{{ mri_settings.contacts.tel }}"
+         title="Позвонить нам"><span class="header__phone-label">Запись на МРТ и КТ</span>{{ mri_settings.contacts.phone }}</a>
+      <button data-dialog-url="/form/appointment" title="Онлайн-запись на МРТ и КТ"
+              type="button" class="btn btn--cta header__action">Записаться</button>
     </div>
+    <a class="header__btn header__btn--call" href="tel:{{ mri_settings.contacts.tel }}"
+       title="Позвонить нам"
+       aria-label="Позвонить нам"><svg class="header__icon"
+                                       aria-hidden="true" width="20" height="20">
+        <use href="{{ base_path ~ directory }}/images/icons/sprite.svg#phone"></use>
+      </svg></a>
+    <button class="header__btn header__btn--burger" type="button" title="Открыть меню" aria-label="Открыть меню"
+            aria-expanded="false" aria-controls="mnav"><svg class="header__icon"
+                                                            aria-hidden="true" width="20" height="20">
+        <use href="{{ base_path ~ directory }}/images/icons/sprite.svg#burger"></use>
+      </svg></button>
   </div>
 </header>
 
@@ -127,3 +123,97 @@
   <div class="visually-hidden"><span id="main-content" tabindex="-1"></span></div>
   {{ page.content }}
 </main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__inner">
+      <div class="footer__about">
+        <a class="logo footer__logo" href="/" title="Центр КТ и МРТ {{ mri_settings.site_name }} — на главную">
+          <svg class="logo__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214.48 188.5" width="45" height="40" aria-hidden="true" focusable="false">
+            <g class="logo__mark" fill="currentColor">
+              <path d="M53.26 73.5 A54.5 54.5 0 0 1 161.22 73.5 L146.02 73.5 A39.5 39.5 0 0 0 68.46 73.5 Z"/>
+              <path d="M26.59 73.5 A81 81 0 0 1 187.89 73.5 L172.81 73.5 A66 66 0 0 0 41.67 73.5 Z"/>
+            </g>
+            <g class="logo__mark-accent" fill="currentColor">
+              <path d="M214.48 88.5 A107.5 107.5 0 0 1 0 88.5 L15.04 88.5 A92.5 92.5 0 0 0 199.44 88.5 Z"/>
+              <path d="M85.24 81 A22 22 0 1 0 129.24 81 A22 22 0 1 0 85.24 81 Z"/>
+            </g>
+          </svg>
+          <span class="logo__text">
+            <span class="logo__name">КТ и МРТ</span>
+            <span class="logo__desc">{{ mri_settings.site_name }}</span>
+          </span>
+        </a>
+
+        <address class="footer__address">
+          {{ mri_settings.address.postal_code }}, {{ mri_settings.address.addressLocality }}, {{ mri_settings.address.streetAddress }}<br />
+          {{ mri_settings.how_to_get.value | check_markup(mri_settings.how_to_get.format) }}, территория бизнес-центра «Гефест»
+        </address>
+
+        <p class="footer__hours">{{ mri_settings.address.hours }}</p>
+        {% set socials = [
+          { url: mri_settings.contacts.max_chat|default(''), label: 'MAX' },
+          { url: mri_settings.contacts.dzen|default(''), label: 'Дзен' },
+          { url: mri_settings.contacts.vk|default(''), label: 'ВКонтакте' },
+          { url: mri_settings.contacts.ok|default(''), label: 'Одноклассники' }
+        ] %}
+
+        <ul class="footer__socials">
+          {% for item in socials %}
+            {% if item.url %}
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="{{ item.url }}">{{ item.label }}</a>
+              </li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+
+      </div>
+
+      <nav class="footer__nav" aria-label="Разделы сайта">
+        {{ mri_settings.footer.nav_site.value | check_markup(mri_settings.footer.nav_site.format) }}
+      </nav>
+
+      <nav class="footer__nav" aria-label="Пациентам">
+        {{ mri_settings.footer.nav_patients.value | check_markup(mri_settings.footer.nav_patients.format) }}
+      </nav>
+
+      <div class="footer__contacts">
+        <a class="footer__phone" href="tel:{{ mri_settings.contacts.tel }}"
+           title="Позвонить нам">
+          <span class="footer__phone-label">Запись на МРТ и КТ</span>
+          {{ mri_settings.contacts.phone }}</a>
+        <a class="footer__email" href="mailto:{{ mri_settings.contacts.email }}"
+           title="Написать нам">{{ mri_settings.contacts.email }}</a>
+      </div>
+    </div>
+
+    <div class="footer__warn">
+      <a href="/protivopokazaniya" class="footer__warn-link">Имеются противопоказания. Необходима консультация специалиста.</a>
+    </div>
+
+    <div class="footer__legal">
+      <p>
+        {{ mri_settings.footer.legal.value | check_markup(mri_settings.footer.legal.format) }}
+        Лицензия на медицинскую деятельность {{ mri_settings.license }}.
+      </p>
+      <p>Информация на сайте носит ознакомительный характер и не является публичной офертой. Стоимость уточняйте по телефону.</p>
+      <p class="footer__legal-links">
+        {{ mri_settings.footer.legal_links.value | check_markup(mri_settings.footer.legal_links.format) }}
+      </p>
+      <p class="footer__legal-links">
+        <a href="/sitemap">Карта сайта</a>
+        <a href="/sitemap/tags">Список тегов</a>
+      </p>
+    </div>
+
+    <div class="footer__grid">
+      <div class="footer__copyright">
+        © {{ mri_settings.company_name }}, {{ "now"|date("Y") }} г.
+      </div>
+      <div class="footer__developer">
+        Сделано в <a href="https://do-sites.ru" rel="nofollow noopener noreferrer" target="_blank" title="Do Sites: полный цикл работ с сайтом от запуска до продвижения">Do&nbsp;Sites</a>
+      </div>
+    </div>
+  </div>
+</footer>
