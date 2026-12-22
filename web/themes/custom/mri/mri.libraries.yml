@@ -9,7 +9,8 @@ global-scripts:
   js:
     js/main.min.js: { minified: true }
     js/main-menu.min.js: { minified: true }
-    js/messages.js: { minified: true }
+    js/messages.min.js: { minified: true }
+    js/map.min.js: { minified: true }
   dependencies:
     - core/drupal
     - core/once

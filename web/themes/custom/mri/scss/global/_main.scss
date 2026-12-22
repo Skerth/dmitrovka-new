@@ -11,3 +11,16 @@ button {
   font-family: $font-family-base;
   font-size: $font-size-base;
 }
+
+.tone-tint {
+  background: var(--bs-light-100);
+}
+
+.sec {
+  padding: 96px 0;
+  position: relative;
+
+  + .sec {
+    border-top: 1px solid darken($gray-200, 5%);
+  }
+}

@@ -2,21 +2,14 @@
 
 /**
  * @file
- * Custom token hooks: node teaser output and schema info from theme settings.
+ * Custom token hooks: node teaser output and mri_settings tokens.
  */
 
 declare(strict_types=1);
 
 use Drupal\Core\Render\BubbleableMetadata;
 use Drupal\Core\Extension\ThemeSettingsProvider;
-use Drupal\Core\Render\Markup;
 use Drupal\node\NodeInterface;
-
-// Имя старого типа токенов — опечатка от «schema». Оставлен как алиас:
-// обработка работает, но каждая замена пишет deprecation в лог.
-// После вычистки старых токенов из контента удалить ветку из обоих хуков.
-const CUSTOM_TOKENS_LEGACY_SCHEMA_TYPE = 'shema';
-const CUSTOM_TOKENS_SCHEMA_TYPE = 'schema';
 
 /**
  * Implements hook_token_info().
@@ -27,29 +20,9 @@ function custom_tokens_token_info(): array {
       'name' => t('Node output'),
       'description' => t('Outputs the node content by ID.'),
     ],
-    CUSTOM_TOKENS_SCHEMA_TYPE => [
-      'name' => t('Schema'),
-      'description' => t('Contact information from the theme settings.'),
-    ],
-    CUSTOM_TOKENS_LEGACY_SCHEMA_TYPE => [
-      'name' => t('Schema (deprecated)'),
-      'description' => t('Deprecated alias of [schema:*]. Use [schema:provider], [schema:phones], [schema:address] instead.'),
-    ],
-  ];
-
-  // Токены обоих типов совпадают — соберём один массив и переиспользуем.
-  $schema_tokens = [
-    'provider' => [
-      'name' => t('Provider'),
-      'description' => t('Displays the provider.'),
-    ],
-    'phones' => [
-      'name' => t('Phones'),
-      'description' => t('Displays the phones.'),
-    ],
-    'address' => [
-      'name' => t('Address'),
-      'description' => t('Displays the address.'),
+    'mri_settings' => [
+      'name' => t('MRI settings'),
+      'description' => t('Values from the theme settings. Usage: [mri_settings:license], [mri_settings:contacts:email], [mri_settings:address:addressLocality].'),
     ],
   ];
 
@@ -63,8 +36,9 @@ function custom_tokens_token_info(): array {
           'dynamic' => TRUE,
         ],
       ],
-      CUSTOM_TOKENS_SCHEMA_TYPE => $schema_tokens,
-      CUSTOM_TOKENS_LEGACY_SCHEMA_TYPE => $schema_tokens,
+      // Дочерние токены не перечисляем: любой путь внутри массива
+      // настроек разрешается динамически в custom_tokens_tokens().
+      'mri_settings' => [],
     ],
   ];
 }
@@ -83,53 +57,73 @@ function custom_tokens_tokens(string $type, array $tokens, array $data, array $o
       }
 
       $node = \Drupal::entityTypeManager()->getStorage('node')->load($nid);
-      if (!$node instanceof NodeInterface) {
+      if (!$node instanceof NodeInterface || !$node->access('view')) {
         continue;
       }
 
       // Зависимость — на сущность, а не на отрендеренный markup:
       // иначе токен не сбросится при изменении ноды.
       $bubbleable_metadata->addCacheableDependency($node);
+      // Доступ зависит от прав пользователя — учитываем это в кэше.
+      $bubbleable_metadata->addCacheContexts(['user.permissions']);
 
       $build = \Drupal::entityTypeManager()
         ->getViewBuilder('node')
         ->view($node, 'teaser');
-      $replacements[$original] = \Drupal::service('renderer')->render($build);
+      $replacements[$original] = \Drupal::service('renderer')->renderInIsolation($build);
     }
   }
 
-  // Старый и новый типы обрабатываются одним и тем же кодом:
-  // различается только deprecation-лог для legacy.
-  if ($type === CUSTOM_TOKENS_SCHEMA_TYPE || $type === CUSTOM_TOKENS_LEGACY_SCHEMA_TYPE) {
-    if ($type === CUSTOM_TOKENS_LEGACY_SCHEMA_TYPE) {
-      foreach ($tokens as $name => $original) {
-        @trigger_error(
-          sprintf('Token type "%s" is deprecated in custom_tokens and will be removed. Use "[schema:%s]" instead of "[%s:%s]".', $type, $name, $type, $original),
-          E_USER_DEPRECATED
-        );
-      }
+  if ($type === 'mri_settings') {
+    $theme = \Drupal::service('theme.manager')->getActiveTheme()->getName();
+    $settings = \Drupal::service(ThemeSettingsProvider::class)
+        ->getSetting('mri_settings', $theme) ?? [];
 
-      \Drupal::logger('custom_tokens')->warning('Deprecated [shema:*] tokens found. Replace with [schema:*]. Originals: @originals', [
-        '@originals' => implode(', ', array_values($tokens)),
-      ]);
-    }
+    // Настройки лежат в конфиге темы (mri.settings, ключ mri_settings).
+    $bubbleable_metadata->addCacheableDependency(\Drupal::config($theme . '.settings'));
 
-    $schema_settings = \Drupal::service(ThemeSettingsProvider::class)
-        ->getSetting('mri_settings')['shema'] ?? [];
-
-    foreach ($tokens as $name => $original) {
-      $value = $schema_settings[$name]['value'] ?? NULL;
-      if ($value !== NULL && $value !== '') {
-        // Значение приходит из text_format в настройках темы и уже
-        // отфильтровано — оборачиваем в Markup, чтобы не пройти
-        // санитизацию повторно.
-        $replacements[$original] = Markup::create((string) $value);
+    foreach ($tokens as $path => $original) {
+      $value = mri_settings_token_resolve($settings, $path);
+      if ($value !== NULL) {
+        $replacements[$original] = $value;
       }
     }
-
-    // Токен зависит от конфига темы: правка настроек сбросит кэш.
-    $bubbleable_metadata->addCacheableDependency(\Drupal::config('mri.settings'));
   }
 
   return $replacements;
+}
+
+/**
+ * Resolves a colon-separated path in mri_settings, e.g. "contacts:email".
+ *
+ * Unresolvable paths return NULL, leaving the token intact in the text.
+ */
+function mri_settings_token_resolve(array $settings, string $path): ?string {
+  // Защита от обхода фильтров формата: срезаем прямые запросы к сырым
+  // полям text_format (":value", ":format").
+  $path = preg_replace('/:(value|format)$/', '', $path);
+
+  $value = $settings;
+  foreach (explode(':', $path) as $part) {
+    if (!is_array($value) || !array_key_exists($part, $value)) {
+      return NULL;
+    }
+    $value = $value[$part];
+  }
+
+  if (is_array($value)) {
+    // Значение из text_format: рендерим с учётом фильтров формата.
+    if (isset($value['value'], $value['format'])) {
+      $build = [
+        '#type' => 'processed_text',
+        '#text' => (string) $value['value'],
+        '#format' => (string) $value['format'],
+      ];
+      return (string) \Drupal::service('renderer')->renderInIsolation($build);
+    }
+    // Промежуточная группа — строкового представления нет.
+    return NULL;
+  }
+
+  return ($value === NULL || $value === '') ? NULL : (string) $value;
 }

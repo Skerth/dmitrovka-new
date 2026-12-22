@@ -154,8 +154,8 @@
         {% set socials = [
           { url: mri_settings.contacts.max_chat|default(''), label: 'MAX' },
           { url: mri_settings.contacts.dzen|default(''), label: 'Дзен' },
-          { url: mri_settings.contacts.vk|default(''), label: 'ВКонтакте' },
-          { url: mri_settings.contacts.ok|default(''), label: 'Одноклассники' }
+          { url: mri_settings.contacts.vk|default(''), label: 'ВК' },
+          { url: mri_settings.contacts.ok|default(''), label: 'ОК' }
         ] %}
 
         <ul class="footer__socials">
@@ -167,7 +167,6 @@
             {% endif %}
           {% endfor %}
         </ul>
-
       </div>
 
       <nav class="footer__nav" aria-label="Разделы сайта">

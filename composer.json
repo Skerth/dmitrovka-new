@@ -25,7 +25,7 @@
         "drupal/core-recommended": "^11",
         "drupal/ctools": "^4.1",
         "drupal/entity_clone": "^2.0@beta",
-        "drupal/entity_reference_revisions": "^1.2",
+        "drupal/entity_reference_revisions": "^1.15",
         "drupal/entity_share": "^3.0",
         "drupal/eu_cookie_compliance": "^1.28",
         "drupal/field_group": "^4.0",
