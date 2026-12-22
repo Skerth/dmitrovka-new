@@ -17,6 +17,7 @@ $font-family-sans-serif: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto
 $font-family-plex: 'IBM Plex Sans Variable', $font-family-sans-serif;
 
 $btn-transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out, transform .15s ease-in-out;
+$transition-transform: transform .15s ease-in-out;
 $transition-border-color: border-color .2s ease-in-out;
 $transition-bg-color: background-color .2s ease-in-out;
 $transition-box-shadow: box-shadow .2s ease-in-out;
@@ -36,3 +37,5 @@ $form-label-margin-bottom: $spacer * .25;      // 6px вместо дефолт�
 $form-label-font-size:     .9375rem;           // 15px
 $form-label-font-weight:   700;  // 700
 $form-label-color:         var(--bs-dark);
+
+$box-shadow: 0 2px 12px 0 rgba($dark, 0.05);

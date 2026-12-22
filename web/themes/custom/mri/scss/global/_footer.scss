@@ -4,16 +4,14 @@
   padding: 64px 0 110px;
   font-size: 15px;
 
-  a:not(.logo):not(.footer__warn-link) {
+  a:not(.logo) {
     color: var(--bs-light-150);
-    text-decoration-line: underline;
-    text-decoration-color: transparent;
-    text-underline-offset: 3px;
-    transition: $transition-color, $transition-text-decoration-color;
+    transition: $transition-color;
+    text-decoration: none;
 
-    &:hover {
-      color: var(--bs-white);
-      text-decoration-color: var(--bs-white);
+    &:hover,
+    &:focus {
+      color: var(--bs-yellow);
     }
   }
 
@@ -113,6 +111,7 @@
       font-size: 12.5px;
       font-weight: 600;
       color: var(--bs-light-600);
+      transition: $transition-color;
     }
 
     &:hover {
@@ -134,16 +133,6 @@
     font-weight: 800;
     line-height: 1.1;
     letter-spacing: -.02em;
-
-    &-link {
-      color: var(--bs-white);
-      text-decoration-color: transparent;
-      transition: $transition-text-decoration-color;
-
-      &:hover {
-        text-decoration-color:  var(--bs-white);
-      }
-    }
   }
 
   &__legal {

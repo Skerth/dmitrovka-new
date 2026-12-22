@@ -11,16 +11,17 @@
 
   &__inner {
     position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
     background:
       radial-gradient(500px 260px at 0% 100%, rgba(19,194,179,.35), transparent 60%),
       radial-gradient(600px 300px at 100% 0%, rgba(0,174,239,.45), transparent 60%),
       var(--bs-dark);
     color: #fff;
     padding: $spacer*1.5 $spacer;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 30px;
+    box-shadow: $box-shadow;
 
     @include media-breakpoint-up(sm) {
       border-radius: $border-radius-xl;
@@ -53,7 +54,7 @@
 
   &__text-desc {
     color: $light-600;
-    max-width: 560px;
+    max-width: 680px;
 
     @include media-breakpoint-up(md) {
       font-size: 18px;
