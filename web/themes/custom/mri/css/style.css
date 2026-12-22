@@ -4391,6 +4391,13 @@ button {
   transition: transform 0.15s ease-in-out;
 }
 
+.col-grid--2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
 @keyframes btn-spin {
   to {
     transform: rotate(360deg);
@@ -5426,6 +5433,66 @@ label.error {
 .cookie-banner__btn:focus-visible {
   outline: 0.25rem solid rgba(0, 114, 168, 0.25);
   outline-offset: 0.25rem;
+}
+
+.faq {
+  display: grid;
+  gap: 10px;
+}
+
+.faq__item {
+  border: 1px solid var(--bs-gray-200);
+  border-radius: 1rem;
+  background: var(--bs-white);
+  color: var(--bs-dark);
+}
+
+.faq__item[open] .faq__icon::after {
+  transform: rotate(0);
+}
+
+.faq__icon {
+  position: relative;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  flex: none;
+  background: var(--bs-light-200);
+}
+
+.faq__icon::before,
+.faq__icon::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  right: 7px;
+  top: 12px;
+  height: 2px;
+  background: var(--bs-primary);
+  border-radius: 2px;
+  transition: transform 0.15s ease-in-out;
+}
+
+.faq__icon::after {
+  transform: rotate(90deg);
+}
+
+.faq__question {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  font-weight: 800;
+}
+
+.faq__answer {
+  padding: 0 1.25rem;
+}
+
+.faq__answer-text {
+  color: var(--bs-secondary);
 }
 
 .how-to-get__card {
@@ -7700,6 +7767,11 @@ label.error {
 
   .sec__subtitle {
     font-size: 13.5px;
+  }
+
+  .col-grid--2 {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
   }
 
   .topbar__messenger {

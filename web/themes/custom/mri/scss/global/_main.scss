@@ -99,3 +99,15 @@ button {
     }
   }
 }
+
+.col-grid--2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $spacer *2;
+  align-items: start;
+
+  @include media-breakpoint-up(md) {
+    grid-template-columns: 1fr 1fr;
+    gap: $spacer *4;
+  }
+}
