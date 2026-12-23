@@ -249,7 +249,27 @@ class MriHooks implements ContainerInjectionInterface {
           '#type' => 'textfield',
           '#title' => 'Одноклассники',
           '#default_value' => $settings['ok'] ?? '',
-        ]
+        ],
+        'ya_map' => [
+          '#type' => 'textfield',
+          '#title' => 'Яндекс Карты',
+          '#default_value' => $settings['ya_map'] ?? '',
+        ],
+        '2gis' => [
+          '#type' => 'textfield',
+          '#title' => '2ГИС',
+          '#default_value' => $settings['2gis'] ?? '',
+        ],
+        'zoon' => [
+          '#type' => 'textfield',
+          '#title' => 'Zoon',
+          '#default_value' => $settings['zoon'] ?? '',
+        ],
+        'doctu' => [
+          '#type' => 'textfield',
+          '#title' => 'Докту',
+          '#default_value' => $settings['doctu'] ?? '',
+        ],
       ];
   }
 

@@ -1,0 +1,52 @@
+.reviews {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $spacer;
+
+  @include media-breakpoint-up(lg) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  &__item {
+    margin: 0;
+    background: var(--bs-white);
+    border-radius: $border-radius-xl;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    color: var(--bs-dark);
+    border: 1px solid var(--bs-gray-200);
+  }
+
+  &__stars {
+    margin-bottom: 12px;
+    font-size: 16px;
+    line-height: 1;
+    letter-spacing: 1px;
+    color: $gold;
+  }
+
+  &__text {
+    margin: 0 0 16px;
+    flex: 1;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    overflow: hidden;
+  }
+
+  &__footer {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__author {
+    font-size: 15px;
+    font-weight: 700;
+  }
+
+  &__meta {
+    font-size: 13px;
+    color: var(--bs-muted);
+  }
+}

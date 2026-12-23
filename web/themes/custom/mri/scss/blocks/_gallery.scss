@@ -1,0 +1,69 @@
+.gallery-section {
+  padding: 10px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+
+  @include media-breakpoint-up(lg) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  &__link {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    border-radius: $border-radius-xl;
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(var(--bs-black-rgb), 0);
+      transition: background 0.3s ease;
+    }
+
+    &:hover::after,
+    &:focus-visible::after {
+      background: rgba(var(--bs-black-rgb), 0.25);
+    }
+
+    &:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 3px;
+    }
+  }
+
+  &__image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    transform-origin: 50% 80%;
+    transition: transform 0.3s ease;
+  }
+
+  &__link:hover &__image,
+  &__link:focus-visible &__image {
+    transform: scale(1.05);
+  }
+
+  // уважаем настройку «уменьшить движение»
+  @media (prefers-reduced-motion: reduce) {
+    &__link::after {
+      transition: none;
+    }
+
+    &__image {
+      transition: none;
+    }
+
+    &__link:hover &__image,
+    &__link:focus-visible &__image {
+      transform: none;
+    }
+  }
+}

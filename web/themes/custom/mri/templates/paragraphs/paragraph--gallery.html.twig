@@ -1,0 +1,30 @@
+{% set p_class = paragraph.field_class.value|default('')|trim %}
+
+{%
+  set classes = [
+  'gallery',
+  not paragraph.isPublished() ? 'paragraph--unpublished',
+  p_class,
+]
+%}
+
+<div{{ attributes.addClass(classes) }}>
+  {% for item in paragraph.field_media_insert %}
+    {% set image = item.entity.field_media_image %}
+
+    <div class="gallery__item">
+      <a
+        href="{{ image.entity.fileuri|image_style('fullscreen') }}"
+        class="gallery__link"
+        data-popup-gallery="gallery-{{ paragraph.id.value }}"
+      >
+        {{ drupal_image(image.entity.fileuri, 'gallery_preview', {
+          alt: image.alt,
+          class: 'gallery__image',
+          loading: 'lazy',
+        }) }}
+      </a>
+    </div>
+
+  {% endfor %}
+</div>
