@@ -10,7 +10,6 @@
     grid-template-columns: minmax(0, 1fr);
     background-color: var(--bs-white);
     padding: 0 $spacer;
-    overflow: hidden;
 
     @include media-breakpoint-up(sm) {
       border: 1px solid var(--bs-gray-200);
@@ -46,16 +45,16 @@
     align-items: start;
     gap: 12px;
 
-    /* вытягиваем на всю ширину карточки, поверх её боковых полей */
     margin-left: -$spacer;
     margin-right: -$spacer;
-    padding: $spacer ($spacer*2) 60px;
+    padding: $spacer $spacer 60px;
     background: var(--bs-primary);
     color: var(--bs-white);
 
     @include media-breakpoint-up(md) {
       margin-left: (-$spacer *2);
       margin-right: (-$spacer *2);
+      padding: $spacer ($spacer *2) 60px;
     }
 
     @include media-breakpoint-up(lg) {
@@ -263,22 +262,17 @@
     }
   }
 
-  /* ===== Футер ===== */
   &__footer {
     grid-area: footer;
     margin: 20px (-$spacer) 0;
-    padding: 15px;
+    padding: $spacer;
     border-top: 1px solid var(--bs-gray-200);
     color: var(--bs-gray-600);
 
-    @include media-breakpoint-up(md) {
+    @include media-breakpoint-up(sm) {
       margin-left: (-$spacer *2);
       margin-right: (-$spacer *2);
-    }
-
-    @include media-breakpoint-up(lg) {
-      margin: 30px (-$spacer *2) 0;
-      padding: ($spacer *1.5) ($spacer *2) ($spacer *1.5);
+      padding: $spacer $spacer*2;
     }
   }
 }

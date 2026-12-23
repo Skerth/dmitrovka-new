@@ -45,11 +45,6 @@
     color: transparent;
     transition: border-color .15s ease-in-out;
 
-    &:focus {
-      outline: 2px solid var(--bs-secondary);
-      outline-offset: 1;
-    }
-
     &:hover:not(:focus) {
       color: transparent;
       border-color: rgba(var(--bs-dark-rgb), 0.75);
@@ -80,7 +75,7 @@
 
 // Светлая тема — как было: плотный текст shade-color, пастельная подложка.
 .messages--error {
-  color: $form-invalid-color;
+  color: var(--bs-red-dark);
   background-color: rgba($form-invalid-color, .075);
 
   &::before {

@@ -21,11 +21,6 @@ $cta-shadow-hover: 0 14px 30px rgba(224, 70, 78, 0.36);
     transform: translateY(0);
   }
 
-  &:focus-visible {
-    outline: 2px solid var(--bs-red);
-    outline-offset: 3px;
-  }
-
   &--lg {
     min-height: 56px;
     padding: 0 28px;

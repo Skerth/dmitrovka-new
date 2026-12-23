@@ -136,12 +136,6 @@ $cookie-banner-shadow-down:  0  .25rem  .5rem rgba($black, 0.15);
       text-decoration-color: currentcolor;
     }
   }
-
-  // Фокус только по клавиатуре — tabindex JS переключает по состоянию.
-  &__btn:focus-visible {
-    outline: $focus-ring-width solid $focus-ring-color;
-    outline-offset: $focus-ring-width;
-  }
 }
 
 // --- Десктоп (sm и шире) ----------------------------------------------------

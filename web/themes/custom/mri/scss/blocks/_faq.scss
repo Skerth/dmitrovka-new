@@ -20,6 +20,7 @@
     height: 26px;
     flex: none;
     background: var(--bs-light-200);
+    transition: $transition-transform;
 
     &::before,
     &::after {
@@ -47,6 +48,17 @@
     gap: $spacer;
     padding: $spacer ($spacer *1.25);
     font-weight: 800;
+    transition: $transition-color;
+
+    @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+      &:hover {
+        color: var(--bs-primary);
+
+        .faq__icon {
+          transform: rotate(8deg);
+        }
+      }
+    }
   }
 
   &__answer {

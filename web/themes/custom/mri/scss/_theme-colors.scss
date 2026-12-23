@@ -3,7 +3,10 @@ $custom-colors: (
   "light-100": $light-100,
   "light-150": $light-150,
   "light-200": $light-200,
+  "light-300": $light-300,
   "light-600": $light-600,
+  "light-800": $light-800,
+  "muted": $muted,
 );
 
 $theme-colors: map-merge($theme-colors, $custom-colors);

@@ -1,0 +1,48 @@
+.info-card {
+  display: block;
+  margin-top: 16px;
+  background: var(--bs-dark);
+  color: var(--bs-white);
+  border-radius: $border-radius-xl;
+  padding: $spacer ($spacer *1.25);
+  text-decoration: none;
+
+  @include media-breakpoint-up(md) {
+    padding: ($spacer*1.5) ($spacer *1.75);
+  }
+
+  &__eyebrow {
+    color: var(--bs-cyan);
+  }
+
+  &__title {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -.012em;
+    line-height: 1.22;
+    margin: 0 0 .5em;
+
+    @include media-breakpoint-up(md) {
+      font-size: 24px;
+    }
+  }
+
+  &__text {
+    color: var(--bs-light-300);
+
+    @include media-breakpoint-up(md) {
+      font-size: 17px;
+    }
+  }
+
+  &__more {
+    color: var(--bs-white);
+
+
+    @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+      &:hover {
+        color: var(--bs-cyan);
+      }
+    }
+  }
+}
