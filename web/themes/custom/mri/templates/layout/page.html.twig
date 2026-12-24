@@ -109,9 +109,13 @@
   </div>
 </header>
 
-{{ page.breadcrumb }}
+{% if page.breadcrumb %}
+  {{ page.breadcrumb }}}}
+{% endif %}
 
-{{ page.highlighted }}
+{% if page.highlighted %}
+  {{ page.highlighted }}
+{% endif %}
 
 {% if page.help %}
   <div class="help">

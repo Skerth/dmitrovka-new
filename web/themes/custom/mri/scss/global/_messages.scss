@@ -139,3 +139,7 @@
     }
   }
 }
+
+.messages-layout:has([data-drupal-messages-fallback]:only-child) {
+  display: none;
+}

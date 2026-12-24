@@ -69,6 +69,19 @@ $cta-shadow-hover: 0 14px 30px rgba(224, 70, 78, 0.36);
     }
   }
 
+  &--ghost {
+    border-color: $gray-200;
+    background: rgba($white, .25);
+    color: var(--bs-dark);
+
+    @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+      &:hover {
+        border-color: rgba($secondary, 0.55);
+        background: rgba($white, 1);
+      }
+    }
+  }
+
   &--glass {
     background: rgba(255, 255, 255, 0.05);
     border-color: rgba(255, 255, 255, 0.45);
@@ -87,7 +100,6 @@ $cta-shadow-hover: 0 14px 30px rgba(224, 70, 78, 0.36);
     width: 18px;
     height: 18px;
     flex-shrink: 0;
-    fill: currentColor;
   }
 }
 

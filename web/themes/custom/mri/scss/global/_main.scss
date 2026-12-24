@@ -4,6 +4,12 @@
   border-radius: 8px;
 }
 
+h1 {
+  font-size: clamp(34px, 4.6vw, 58px);
+  font-weight: 800;
+  letter-spacing: -.03em;
+}
+
 a {
   transition: $transition-color;
 }
@@ -85,9 +91,26 @@ button {
     width: 28px;
     height: 2px;
     border-radius: 2px;
-    background: linear-gradient(90deg, var(--bs-primary) , var(--bs-blue));
+    background: linear-gradient(90deg, $primary, $teal);
     flex: none;
   }
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #23C47E;
+  box-shadow: 0 0 0 4px rgba(35, 196, 126, .18);
+  flex-shrink: 0; // точка внутри inline-flex eyebrow не сплющится
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: pulse 2.5s ease-in-out infinite;
+  }
+}
+
+@keyframes pulse {
+  50% { box-shadow: 0 0 0 7px rgba(35, 196, 126, .06); }
 }
 
 .more-link {

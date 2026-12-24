@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-<title>иконка</title>
-<rect x="0" y="0" width="512" height="512" rx="102.4" fill="#12273A"/>
-<g fill="#FFFFFF"><path transform="translate(256 218.82) scale(1.86)" d="M110.17 8.5 A110.5 110.5 0 0 1 -110.17 8.5 L-89.1 8.5 A89.5 89.5 0 0 0 89.1 8.5 Z"/><path transform="translate(256 218.82) scale(1.86)" d="M-27 0 A27 27 0 1 0 27 0 A27 27 0 1 0 -27 0 Z"/></g>
-<g fill="#00AEEF"><path transform="translate(256 218.82) scale(1.86)" d="M-69.99 -8.5 A70.5 70.5 0 0 1 69.99 -8.5 L48.76 -8.5 A49.5 49.5 0 0 0 -48.76 -8.5 Z"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="102" fill="#fff"/><path fill="#0072a8" d="M135 226A121 121 0 0 1 377 226H343A87 87 0 0 0 169 226ZM75 226A181 181 0 0 1 437 226H403A147 147 0 0 0 109 226Z"/><path fill="#12273a" d="M497 226A241 241 0 0 1 15 226H49A207 207 0 0 0 463 226Z"/><circle cx="256" cy="226" r="49" fill="#12273a"/></svg>

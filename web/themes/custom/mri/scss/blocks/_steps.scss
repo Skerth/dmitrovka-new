@@ -42,7 +42,10 @@
       font-weight: 800;
       letter-spacing: -.05em;
       line-height: 1;
-      color: var(--bs-blue);
+      background: linear-gradient(135deg, $blue, $teal);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
 
       @include media-breakpoint-up(md) {
         margin-bottom: $spacer;
