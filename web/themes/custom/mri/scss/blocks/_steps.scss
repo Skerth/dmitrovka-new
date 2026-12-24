@@ -1,0 +1,72 @@
+.steps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $spacer;
+  counter-reset: steps;
+
+  @include media-breakpoint-up(md) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include media-breakpoint-up(xl) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  &__item {
+    position: relative;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 16px;
+    background: var(--bs-white);
+    border-radius: $border-radius-xl;
+    padding: 22px;
+    border: 1px solid var(--bs-gray-200);
+    counter-increment: steps;
+
+    @include media-breakpoint-up(md) {
+      display: block;
+    }
+
+    @include media-breakpoint-up(xl) {
+      padding: 28px;
+    }
+
+    &::before {
+      content: counter(steps);
+      display: block;
+      grid-row: span 2;
+      font-size: 40px;
+      font-weight: 800;
+      letter-spacing: -.05em;
+      line-height: 1;
+      color: var(--bs-blue);
+
+      @include media-breakpoint-up(md) {
+        margin-bottom: $spacer;
+      }
+
+      @include media-breakpoint-up(xl) {
+        margin-bottom: 20px;
+        font-size: 56px;
+      }
+    }
+  }
+
+  &__title {
+    display: block;
+    margin: 0 0 ($spacer *0.5);
+    font-size: 20px;
+    letter-spacing: -.012em;
+    line-height: 1.22;
+    font-weight: 800;
+  }
+
+  &__text {
+    margin: 0;
+    color: var(--bs-muted);
+    font-size: 15.5px;
+  }
+}

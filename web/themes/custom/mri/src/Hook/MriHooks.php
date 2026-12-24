@@ -265,6 +265,11 @@ class MriHooks implements ContainerInjectionInterface {
           '#title' => 'Zoon',
           '#default_value' => $settings['zoon'] ?? '',
         ],
+        'docdoc' => [
+          '#type' => 'textfield',
+          '#title' => 'Сбер Здоровье (DocDoc)',
+          '#default_value' => $settings['docdoc'] ?? '',
+        ],
         'doctu' => [
           '#type' => 'textfield',
           '#title' => 'Докту',

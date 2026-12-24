@@ -35,7 +35,7 @@ button {
   }
 
   + .sec {
-    border-top: 1px solid darken($gray-200, 5%);
+    border-top: 1px solid var(--bs-gray-200);
   }
 
   &__head {

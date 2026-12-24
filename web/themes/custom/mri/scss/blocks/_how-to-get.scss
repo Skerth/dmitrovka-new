@@ -10,7 +10,7 @@
     grid-template-columns: minmax(0, 1fr);
     background-color: var(--bs-white);
     padding: 0 $spacer;
-    overflow: hidden;
+    overflow: hidden; // нужен для закругления углов
 
     @include media-breakpoint-up(sm) {
       border: 1px solid var(--bs-gray-200);

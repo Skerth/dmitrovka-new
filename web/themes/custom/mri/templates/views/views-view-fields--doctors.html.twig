@@ -1,0 +1,25 @@
+{%- set name = fields.title.content -%}
+{%- set photo = fields.field_doctor_photo.content -%}
+{%- set practice = fields.field_year_practice.content|striptags|trim -%}
+{%- set years = "now"|date("Y") - practice -%}
+
+{%- set regalia = fields.field_regalia is defined
+  ? fields.field_regalia.content|striptags|trim|split(';;')|filter(v => v|trim is not empty)
+  : [] -%}
+
+<div class="doctor__photo">
+  {{ photo }}
+</div>
+
+<div class="doctor__info">
+  <div class="doctor__name">{{ name }}</div>
+  <div class="doctor__role">Врач-рентгенолог</div>
+
+  <div class="doctor__meta">
+    <span class="doctor__experience">Стаж {{ years }}&nbsp;{{ plural(years, ['год', 'года', 'лет']) }}</span>
+
+    {% for item in regalia %}
+      <span class="doctor__regalia">{{ item }}</span>
+    {% endfor %}
+  </div>
+</div>
