@@ -17,6 +17,7 @@
     position: absolute;
     inset: 0;
     z-index: 0;
+    overflow: hidden;
 
     &-img {
       display: block;
@@ -73,12 +74,6 @@
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
-  }
-
-  &__lead {
-    max-width: 640px;
-    font-size: 19px;
-    color: var(--bs-secondary);
   }
 
   &__actions {

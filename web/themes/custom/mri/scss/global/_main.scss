@@ -15,6 +15,7 @@ a {
 }
 
 img {
+  display: block;
   max-width: 100%;
   height: auto;
 }
@@ -65,11 +66,16 @@ button {
   }
 
   &__title {
+    margin: 0 0 .5em;
     font-size: clamp(28px, 3.4vw, 44px);
     letter-spacing: -.028em;
     line-height: 1.1;
     font-weight: 800;
   }
+}
+
+.sec__head .sec_title {
+  margin-bottom: 0;
 }
 
 .eyebrow {
@@ -138,6 +144,37 @@ button {
         transform: translateX(4px);
       }
     }
+  }
+}
+
+.lead {
+  max-width: 640px;
+  font-size: 19px;
+  color: var(--bs-secondary);
+}
+
+.tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 999px;
+  vertical-align: middle;
+
+  &--new {
+    background: var(--bs-red);
+    color: $white;
+  }
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+
+  &--flag {
+    border-radius: 3px;
   }
 }
 

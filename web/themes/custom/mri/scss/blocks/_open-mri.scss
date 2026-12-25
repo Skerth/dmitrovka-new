@@ -1,0 +1,145 @@
+.open-mri {
+  &__inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+    align-items: center;
+  }
+
+  &__new {
+    margin-right: 4px;
+  }
+
+  &__features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 10px;
+    max-width: 680px;
+    margin: 26px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__feature {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    min-width: 0;
+
+    &-icon {
+      width: 46px;
+      height: 46px;
+      border: 1px solid var(--bs-gray-200);
+      border-radius: 15px;
+      box-shadow: 0 6px 16px rgba(18,39,58,.06);
+      background: var(--bs-white);
+      color: var(--bs-primary);
+      display: grid;
+      place-items: center;
+      flex: none;
+      position: relative;
+
+      .icon {
+        width: 24px;
+        height: 24px;
+
+        &--flag {
+          width: 26px;
+          height: auto;
+          box-shadow: 0 1px 3px rgba(0,0,0,.12);
+        }
+      }
+    }
+
+    &-text {
+      display: grid;
+      line-height: 1.2;
+      min-width: 0;
+    }
+
+    &-name {
+      letter-spacing: -.01em;
+      font-weight: 800;
+    }
+
+    &-note {
+      font-size: 13.5px;
+      color: var(--bs-muted);
+      font-weight: 600;
+    }
+
+    &:first-child {
+      .open-mri__feature-icon {
+        background: linear-gradient(135deg, $blue, $teal);
+        border-color: transparent;
+        color: #fff;
+      }
+    }
+  }
+
+  &__actions {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 28px;
+  }
+
+  &__media {
+    position: relative;
+    margin: 0;
+    border-radius: 50% 50% 28px 28px / 36% 36% 28px 28px;
+    box-shadow: 0 30px 70px rgba(18,39,58,.14);
+    overflow: hidden;
+    background: var(--bs-white);
+  }
+
+  &__image {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+  }
+
+  &__badge {
+    position: absolute;
+    top: auto;
+    bottom: 62px;
+    right: 18px;
+    display: grid;
+    background: #fff;
+    border-radius: 18px;
+    padding: 12px 16px;
+    box-shadow: 0 12px 30px rgba(18,39,58,.16);
+    line-height: 1.1;
+    background: rgba(255,255,255,.8);
+    backdrop-filter: blur(12px);
+
+    &-value {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -.03em;
+      color: var(--bs-primary);
+    }
+
+    &-label {
+      font-size: 12.5px;
+      color: var(--bs-muted);
+      font-weight: 700;
+    }
+  }
+
+  &__caption {
+    position: absolute;
+    left: 14px;
+    bottom: 14px;
+    right: 14px;
+    width: fit-content;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--bs-secondary);
+    background: rgba(255,255,255,.88);
+    backdrop-filter: blur(8px);
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+}
