@@ -1,0 +1,116 @@
+.bento {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto;
+  gap: 16px;
+
+
+  @include media-breakpoint-up(sm) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  @include media-breakpoint-up(lg) {
+    grid-template-columns: 1.3fr 1fr 1fr;
+  }
+
+  &__label {
+    margin-bottom: auto;
+    font-size: 12.5px;
+    font-weight: 800;
+    color: var(--bs-muted);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+
+  &__value {
+    display: block;
+    font-size: clamp(34px, 4.2vw, 58px);
+    font-weight: 700;
+    letter-spacing: -.04em;
+    line-height: 1;
+    margin: 8px 0 5px;
+
+    @include media-breakpoint-up(sm) {
+      margin: 16px 0 8px;
+    }
+
+    @include media-breakpoint-up(md) {
+      margin: 28px 0 12px;
+    }
+  }
+
+  &__text {
+    margin-bottom: 0;
+    color: $secondary;
+    font-size: 15px;
+
+    @include media-breakpoint-up(md) {
+      font-size: 16px;
+    }
+
+    @include media-breakpoint-up(lg) {
+      font-size: 18px;
+    }
+  }
+
+  &__card {
+    background: var(--bs-white);
+    border: 1px solid var(--bs-gray-200);
+    border-radius: $border-radius-xl;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+
+    @include media-breakpoint-up(sm) {
+      padding: 20px;
+    }
+
+    @include media-breakpoint-up(md) {
+      padding: 28px;
+    }
+
+    &--big {
+      grid-column: 1 / -1;
+      grid-row: auto;
+      border: none;
+      background: linear-gradient(160deg, #E6F7FD, #E8FAF7);
+
+      @include media-breakpoint-up(lg) {
+        grid-column: 1;
+        grid-row: span 2;
+      }
+
+      .bento__value {
+        background: linear-gradient(90deg, $primary, $teal);
+        background-clip: text;
+        color: transparent;
+        font-size: clamp(46px, 6vw, 86px);
+      }
+    }
+
+    &--dark {
+      border: none;
+      background: linear-gradient(150deg, $dark, #1A3A57);
+      color: $white;
+
+      .bento__label {
+        color: #7F99AF;
+      }
+
+      .bento__text {
+        color: $light-300;
+      }
+    }
+
+    &--accent {
+      border: none;
+      background: linear-gradient(150deg, $red, #EC6A5E);
+      color: $white;
+
+      .bento__label,
+      .bento__text {
+        color: #FFE3E4;
+      }
+    }
+  }
+}

@@ -1,9 +1,14 @@
 .open-mri {
   &__inner {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 56px;
+    grid-template-columns: 1fr;
+    gap: 40px;
     align-items: center;
+
+    @include media-breakpoint-up(lg) {
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+    }
   }
 
   &__new {

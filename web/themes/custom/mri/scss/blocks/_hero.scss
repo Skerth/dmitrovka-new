@@ -41,10 +41,18 @@
     position: relative;
     z-index: 1;
     display: grid;
-    grid-template-columns: 1.12fr .88fr;
-    gap: 56px;
+    grid-template-columns: 1fr;
+    gap: 40px;
     align-items: center;
 
+    @include media-breakpoint-up(lg) {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    @include media-breakpoint-up(xxl) {
+      grid-template-columns: 1fr .88fr;
+      gap: 56px;
+    }
   }
 
   &__eyebrow {
